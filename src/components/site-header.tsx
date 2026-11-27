@@ -3,31 +3,6 @@ import { Link, useRouterState } from "@tanstack/react-router";
 import { ChevronDown, Menu, X } from "lucide-react";
 import logo from "@/assets/shorecrest-logo-white-gold-transparent.png";
 
-const services: {
-  to: string;
-  product: string;
-  phase: string;
-  revenue: string;
-  description: string;
-}[] = [
-  {
-    to: "/services/starter",
-    product: "LeadFirm AI",
-    phase: "Starter Phase",
-    revenue: "$50K+",
-    description:
-      "For firms that have the time to run their own marketing without needing to hire an agency.",
-  },
-  {
-    to: "/services/growth",
-    product: "ClientSurge",
-    phase: "Growth Phase",
-    revenue: "$500K+",
-    description:
-      "For firms that want a predictable flow of new client engagements every month via advertising.",
-  },
-];
-
 const marketingServices: { to: string; name: string; description: string }[] = [
   {
     to: "/services/google-ads",
@@ -54,20 +29,31 @@ const caseStudies: { to: string; name: string; description: string }[] = [
     to: "/results/mybookly",
     name: "MyBookly Accounting",
     description:
-      "See how this firm generated a 462% ROI in the first 90 days by focusing on SEO & Google Ads",
+      "See how this firm saw a 4.2x return in 90 days from Google Ads and SEO, signing 18 new clients.",
   },
   {
     to: "/results/streamline-accounting",
     name: "Streamline Accounting",
     description:
-      "See how this firm saw a 183% increase in qualified tax consultations in 90 days through SEO alone.",
+      "See how this firm saw a 3.9x return in 90 days from Google Ads, signing 7 new clients.",
+  },
+  {
+    to: "/results/t-ledger-accounting",
+    name: "T-Ledger Accounting",
+    description:
+      "See how this firm saw a 3.6x return in 90 days from Facebook ads, signing 11 new clients.",
+  },
+  {
+    to: "/results/hoang-dieu-cpa",
+    name: "Hoang Dieu CPA",
+    description:
+      "See how this firm saw a 3.2x return in 30 days from Google Ads, signing 4 new clients.",
   },
 ];
 
 export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [resultsOpen, setResultsOpen] = useState(false);
-  const [servicesOpen, setServicesOpen] = useState(false);
   const [mktOpen, setMktOpen] = useState(false);
   const pathname = useRouterState({ select: (st) => st.location.pathname });
   const onServicePage = marketingServices.some((m) =>
@@ -75,7 +61,7 @@ export function SiteHeader() {
   );
 
   // The header floats over each page's navy hero: transparent at the top,
-  // solid navy once the page scrolls (or the mobile menu is open).
+  // solid navy (fully opaque) once the page scrolls (or the mobile menu is open).
   const [scrolled, setScrolled] = useState(false);
   useEffect(() => {
     const update = () => setScrolled(window.scrollY > 24);
@@ -89,7 +75,7 @@ export function SiteHeader() {
     <header
       className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-300 ${
         solid
-          ? "border-border/60 bg-navy-deep/90 backdrop-blur"
+          ? "border-border/60 bg-navy-deep shadow-[0_8px_24px_-12px_rgba(0,0,0,0.6)]"
           : "border-transparent bg-transparent"
       }`}
     >
@@ -113,39 +99,6 @@ export function SiteHeader() {
               >
                 About
               </Link>
-            </li>
-            <li className="group relative">
-              <Link
-                to="/services"
-                className="flex items-center gap-1 text-foreground/80 transition-colors hover:text-gold"
-                activeProps={{ className: "text-gold" }}
-                activeOptions={{ exact: true }}
-              >
-                Products
-                <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
-              </Link>
-              <div className="invisible absolute left-1/2 top-full -translate-x-1/2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
-                <ul className="w-96 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
-                  {services.map((svc) => (
-                    <li key={svc.to}>
-                      <Link
-                        to={svc.to as any}
-                        className="block rounded-md px-4 py-3 transition-colors hover:bg-navy-soft"
-                      >
-                        <span className="block text-sm font-bold text-foreground">
-                          {svc.product}{" "}
-                          <span className="text-foreground/40">|</span>{" "}
-                          {svc.phase}{" "}
-                          <span className="text-gold">({svc.revenue})</span>
-                        </span>
-                        <span className="mt-1 block text-xs font-normal leading-relaxed tracking-normal text-foreground/60">
-                          {svc.description}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
             </li>
             <li className="group relative">
               <button
@@ -250,53 +203,6 @@ export function SiteHeader() {
               >
                 About
               </Link>
-            </li>
-            <li>
-              <div className="flex items-center">
-                <Link
-                  to="/services"
-                  activeProps={{ className: "text-gold" }}
-                  className="flex-1 py-2.5 text-foreground/80 transition-colors hover:text-gold"
-                  activeOptions={{ exact: true }}
-                  onClick={() => setMobileOpen(false)}
-                >
-                  Products
-                </Link>
-                <button
-                  type="button"
-                  aria-label={
-                    servicesOpen ? "Collapse products" : "Expand products"
-                  }
-                  aria-expanded={servicesOpen}
-                  onClick={() => setServicesOpen((o) => !o)}
-                  className="flex h-10 w-10 items-center justify-center text-foreground/80 transition-colors hover:text-gold"
-                >
-                  <ChevronDown
-                    className={`h-4 w-4 transition-transform duration-200 ${servicesOpen ? "rotate-180" : ""}`}
-                  />
-                </button>
-              </div>
-              {servicesOpen && (
-                <ul className="space-y-1 pb-2 pl-4">
-                  {services.map((svc) => (
-                    <li key={svc.to} className="border-l border-border/40">
-                      <Link
-                        to={svc.to as any}
-                        className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
-                        onClick={() => setMobileOpen(false)}
-                      >
-                        {svc.product}{" "}
-                        <span className="text-foreground/40">|</span>{" "}
-                        {svc.phase}{" "}
-                        <span className="text-gold">({svc.revenue})</span>
-                        <span className="mt-1 block text-xs font-normal tracking-normal text-foreground/50">
-                          {svc.description}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
             </li>
             <li>
               <button

@@ -436,7 +436,7 @@ function PrivacyPolicyPage() {
               </p>
             </article>
 
-            <div className="mt-14 rounded-lg bg-navy-deep p-8 text-center text-foreground sm:p-10">
+            <div className="mt-14 rounded-lg hero-bg p-8 text-center text-foreground sm:p-10">
               <h2 className="text-2xl">Questions About Your Privacy?</h2>
               <p className="mt-3 text-base text-muted-foreground">
                 Reach out and we&apos;ll respond as soon as possible.

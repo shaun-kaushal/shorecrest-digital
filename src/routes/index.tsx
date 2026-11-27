@@ -218,19 +218,20 @@ function Home() {
     <main>
       {/* Hero: the header floats over this on the homepage */}
       <section className="bg-[linear-gradient(135deg,#12274a_0%,#0b1a33_45%,#050f1f_100%)] pt-40 pb-24 text-center md:pt-56 md:pb-[152px]">
-        <div className="mx-auto max-w-5xl px-6">
+        <div className="mx-auto max-w-6xl px-6">
           <span className="inline-block rounded-full bg-[linear-gradient(135deg,#f3d488_0%,#e3b24e_50%,#b98a2c_100%)] px-[18px] py-2 text-xs font-bold tracking-[0.08em] text-navy-deep shadow-[0_8px_24px_-10px_rgba(227,178,78,0.6)]">
-            Accounting Marketing Agency
+            Accountant Marketing Agency
           </span>
-          <h1 className="mx-auto mt-[26px] text-[clamp(36px,5.6vw,72px)] max-sm:text-[clamp(34px,10.6vw,46px)] leading-[1.05] font-bold tracking-[-0.02em] text-balance text-foreground">
-            Get More <span className="whitespace-nowrap">Pre-Qualified</span>{" "}
-            Tax Engagements
+          <h1 className="mx-auto mt-[26px] text-[clamp(36px,5.6vw,64px)] max-sm:text-[clamp(34px,10.6vw,46px)] leading-[1.05] font-bold tracking-[-0.02em] text-balance text-foreground">
+            Get <span className="whitespace-nowrap">Pre-Qualified</span>{" "}
+            <br className="hidden sm:block" />
+            Tax Engagements Every Month
             <span className="text-gold">.</span>
           </h1>
-          <p className="mx-auto mt-6 max-w-[620px] text-lg leading-relaxed text-muted-foreground">
-            We help Enrolled Agents, tax firms, CPA firms and accounting firms
-            across the US and Canada book the right clients, not just more of
-            them.
+          <p className="mx-auto mt-6 max-w-[820px] text-lg leading-relaxed text-pretty text-muted-foreground">
+            We help accounting firms, tax firms, CPA firms, RPAs and Enrolled
+            Agents across the US &amp; Canada book the right type of tax
+            clients, not just more of them.
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <Link to="/strategy" className="btn-gold">
@@ -346,7 +347,7 @@ function Home() {
                   {f.body}
                 </p>
                 <Link
-                  to="/services"
+                  to="/strategy"
                   className="mt-5 inline-block text-[13px] font-extrabold text-gold hover:underline"
                 >
                   Learn more
@@ -545,7 +546,7 @@ function Home() {
 
       {/* Founder */}
       <section className="bg-navy py-[104px]">
-        <div className="mx-auto grid max-w-[1120px] items-center gap-10 px-6 md:grid-cols-[1.1fr_0.9fr] md:gap-[72px]">
+        <div className="mx-auto grid max-w-[1120px] items-center gap-10 px-6 md:grid-cols-[1fr_340px] md:gap-16">
           <div>
             <p className="text-sm font-bold text-gold">
               A message from our founder
@@ -574,17 +575,23 @@ function Home() {
               Let’s work together
             </Link>
           </div>
-          <div className="overflow-hidden rounded-[14px] border border-border">
-            <img
-              src={shaun}
-              alt="Shaun Kaushal, Founder of Shorecrest Digital"
-              width={720}
-              height={1280}
-              loading="lazy"
-              decoding="async"
-              className="h-[460px] w-full object-cover object-[50%_68%] md:h-[560px]"
-            />
-          </div>
+          <figure className="mx-auto w-full max-w-[340px]">
+            <div className="overflow-hidden rounded-[14px] border border-border">
+              <img
+                src={shaun}
+                alt="Shaun Kaushal, Growth Partner at Shorecrest Digital"
+                width={720}
+                height={1280}
+                loading="lazy"
+                decoding="async"
+                className="h-[400px] w-full object-cover object-[50%_45%] md:h-[440px]"
+              />
+            </div>
+            <figcaption className="mt-4 text-center text-[13px] whitespace-nowrap text-muted-foreground">
+              <span className="font-bold text-foreground">Shaun Kaushal</span>{" "}
+              | Growth Partner @ Shorecrest Digital
+            </figcaption>
+          </figure>
         </div>
       </section>
     </main>

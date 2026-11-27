@@ -21,8 +21,10 @@ import { Route as AuthorShaunKaushalRouteImport } from './routes/author.shaun-ka
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ResultsIndexRouteImport } from './routes/results.index'
+import { Route as ResultsHoangDieuCpaRouteImport } from './routes/results.hoang-dieu-cpa'
 import { Route as ResultsMybooklyRouteImport } from './routes/results.mybookly'
 import { Route as ResultsStreamlineAccountingRouteImport } from './routes/results.streamline-accounting'
+import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t-ledger-accounting'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesFacebookAdsRouteImport } from './routes/services.facebook-ads'
 import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
@@ -91,6 +93,11 @@ const ResultsIndexRoute = ResultsIndexRouteImport.update({
   path: '/results/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResultsHoangDieuCpaRoute = ResultsHoangDieuCpaRouteImport.update({
+  id: '/results/hoang-dieu-cpa',
+  path: '/results/hoang-dieu-cpa',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResultsMybooklyRoute = ResultsMybooklyRouteImport.update({
   id: '/results/mybookly',
   path: '/results/mybookly',
@@ -100,6 +107,12 @@ const ResultsStreamlineAccountingRoute =
   ResultsStreamlineAccountingRouteImport.update({
     id: '/results/streamline-accounting',
     path: '/results/streamline-accounting',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ResultsTLedgerAccountingRoute =
+  ResultsTLedgerAccountingRouteImport.update({
+    id: '/results/t-ledger-accounting',
+    path: '/results/t-ledger-accounting',
     getParentRoute: () => rootRouteImport,
   } as any)
 const ServicesIndexRoute = ServicesIndexRouteImport.update({
@@ -149,8 +162,10 @@ export interface FileRoutesByFullPath {
   '/thank-you': typeof ThankYouRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
+  '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/growth': typeof ServicesGrowthRoute
@@ -172,8 +187,10 @@ export interface FileRoutesByTo {
   '/thank-you': typeof ThankYouRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
+  '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/growth': typeof ServicesGrowthRoute
@@ -196,8 +213,10 @@ export interface FileRoutesById {
   '/thank-you': typeof ThankYouRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
+  '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
+  '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/growth': typeof ServicesGrowthRoute
@@ -221,8 +240,10 @@ export interface FileRouteTypes {
     | '/thank-you'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
+    | '/results/hoang-dieu-cpa'
     | '/results/mybookly'
     | '/results/streamline-accounting'
+    | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
     | '/services/google-ads'
     | '/services/growth'
@@ -244,8 +265,10 @@ export interface FileRouteTypes {
     | '/thank-you'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
+    | '/results/hoang-dieu-cpa'
     | '/results/mybookly'
     | '/results/streamline-accounting'
+    | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
     | '/services/google-ads'
     | '/services/growth'
@@ -267,8 +290,10 @@ export interface FileRouteTypes {
     | '/thank-you'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
+    | '/results/hoang-dieu-cpa'
     | '/results/mybookly'
     | '/results/streamline-accounting'
+    | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
     | '/services/google-ads'
     | '/services/growth'
@@ -291,8 +316,10 @@ export interface RootRouteChildren {
   ThankYouRoute: typeof ThankYouRoute
   AuthorShaunKaushalRoute: typeof AuthorShaunKaushalRoute
   BlogSlugRoute: typeof BlogSlugRoute
+  ResultsHoangDieuCpaRoute: typeof ResultsHoangDieuCpaRoute
   ResultsMybooklyRoute: typeof ResultsMybooklyRoute
   ResultsStreamlineAccountingRoute: typeof ResultsStreamlineAccountingRoute
+  ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
   ServicesFacebookAdsRoute: typeof ServicesFacebookAdsRoute
   ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
   ServicesGrowthRoute: typeof ServicesGrowthRoute
@@ -390,6 +417,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResultsIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/results/hoang-dieu-cpa': {
+      id: '/results/hoang-dieu-cpa'
+      path: '/results/hoang-dieu-cpa'
+      fullPath: '/results/hoang-dieu-cpa'
+      preLoaderRoute: typeof ResultsHoangDieuCpaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/results/mybookly': {
       id: '/results/mybookly'
       path: '/results/mybookly'
@@ -402,6 +436,13 @@ declare module '@tanstack/react-router' {
       path: '/results/streamline-accounting'
       fullPath: '/results/streamline-accounting'
       preLoaderRoute: typeof ResultsStreamlineAccountingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/results/t-ledger-accounting': {
+      id: '/results/t-ledger-accounting'
+      path: '/results/t-ledger-accounting'
+      fullPath: '/results/t-ledger-accounting'
+      preLoaderRoute: typeof ResultsTLedgerAccountingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/': {
@@ -467,8 +508,10 @@ const rootRouteChildren: RootRouteChildren = {
   ThankYouRoute: ThankYouRoute,
   AuthorShaunKaushalRoute: AuthorShaunKaushalRoute,
   BlogSlugRoute: BlogSlugRoute,
+  ResultsHoangDieuCpaRoute: ResultsHoangDieuCpaRoute,
   ResultsMybooklyRoute: ResultsMybooklyRoute,
   ResultsStreamlineAccountingRoute: ResultsStreamlineAccountingRoute,
+  ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,
   ServicesFacebookAdsRoute: ServicesFacebookAdsRoute,
   ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
   ServicesGrowthRoute: ServicesGrowthRoute,

@@ -154,7 +154,6 @@
   font-weight: 700;
   font-size: 0.95rem;
   transition: all 0.2s ease;
-  box-shadow: 0 10px 30px -12px var(--color-gold);
 
   &:hover {
     background: var(--color-gold-soft);

@@ -1,10 +1,11 @@
-import { createFileRoute, Link, notFound } from "@tanstack/react-router";
+import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import {
   AUTHOR,
   blogPosts,
   getBlogPost,
+  LEGACY_SLUGS,
   getToc,
   readingTime,
   slugify,
@@ -16,6 +17,14 @@ import shaun from "@/assets/shaun-linkedin-pic.png";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
+    const renamed = LEGACY_SLUGS[params.slug];
+    if (renamed) {
+      throw redirect({
+        to: "/blog/$slug",
+        params: { slug: renamed },
+        statusCode: 301,
+      });
+    }
     const post = getBlogPost(params.slug);
     if (!post) throw notFound();
     const index = blogPosts.findIndex((p) => p.slug === params.slug);
@@ -236,7 +245,7 @@ function Block({ block }: { block: BlogBlock }) {
   }
   if (block.type === "cta") {
     return (
-      <div className="mt-12 rounded-lg bg-navy-deep p-8 text-center text-foreground sm:p-10">
+      <div className="mt-12 rounded-lg hero-bg p-8 text-center text-foreground sm:p-10">
         <h2 className="text-2xl sm:text-3xl">{block.title}</h2>
         <p className="mx-auto mt-3 max-w-xl text-base leading-relaxed text-muted-foreground">
           {block.text}
@@ -450,20 +459,6 @@ function BlogArticle() {
                     and Canada position themselves to attract the highest
                     quality clients.
                   </p>
-                  <div className="mt-5 flex flex-col gap-3 sm:flex-row">
-                    <Link
-                      to="/author/shaun-kaushal"
-                      className="inline-flex items-center justify-center rounded-[4px] border border-navy-deep px-5 py-2.5 text-sm font-bold transition-colors hover:bg-navy-deep hover:text-foreground"
-                    >
-                      View all articles
-                    </Link>
-                    <Link
-                      to="/strategy"
-                      className="btn-gold px-5 py-2.5 text-sm"
-                    >
-                      Book a Strategy Call
-                    </Link>
-                  </div>
                 </div>
               </div>
             </aside>

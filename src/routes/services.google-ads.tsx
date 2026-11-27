@@ -1,10 +1,53 @@
 import { createFileRoute } from "@tanstack/react-router";
+import {
+  BadgeCheck,
+  ChartLine,
+  Receipt,
+  Search,
+  Sparkles,
+  Target,
+  TrendingUp,
+} from "lucide-react";
 import { faqJsonLd, pageHead } from "@/lib/seo";
 import {
-  ProblemSection,
-  ServicePage,
-  SolutionSection,
-} from "@/components/service-page";
+  BookCall,
+  Faq,
+  FirmStrip,
+  FloatingPill,
+  Problems,
+  Process,
+  ServiceHero,
+  Solutions,
+  TaxServices,
+  Transparency,
+  WhyChannel,
+  WhyShorecrest,
+  type Solution,
+  type Step,
+} from "@/components/service-landing";
+import cryptoTax from "@/assets/results/google-ads-crypto-tax.webp";
+import ecommerce from "@/assets/results/google-ads-ecommerce-accounting.webp";
+import nonResident from "@/assets/results/google-ads-non-resident-tax.webp";
+import npoCpa from "@/assets/results/google-ads-npo-cpa.webp";
+
+const reasons = [
+  {
+    title: "Show up the moment they search",
+    body: "Reach business owners while they’re actively looking for help.",
+  },
+  {
+    title: "The fastest channel we work with",
+    body: "Ads can start bringing in leads within days of launching.",
+  },
+  {
+    title: "Niche searches, no bidding war",
+    body: "Specific IRS and CRA forms and tax codes most firms never target.",
+  },
+  {
+    title: "You own everything",
+    body: "The ad account, the data and every lead belong to your firm.",
+  },
+];
 
 const problems = [
   {
@@ -21,24 +64,75 @@ const problems = [
   },
 ];
 
-const solutions = [
+const solutions: Solution[] = [
   {
     title: "A Compelling Offer, Not Another Free Consultation",
     body: "A free consultation is what every firm offers, so it’s no longer unique. We build an offer around your ideal client’s biggest hesitation, like a flat published fee, a fast quote or help switching from their old accountant, so your ad gives them a reason to pick you.",
-    examples: [
-      "Flat, published fees",
-      "Quote within 48 hours",
-      "We handle the switch",
-    ],
+    examples: ["Flat, published fees", "Quote within 48 hours", "We handle the switch"],
   },
   {
     title: "Niche Keywords Nobody Else Is Bidding On",
     body: "We go after the searches your competitors ignore: specific IRS and CRA forms and tax codes, and niche verticals most accountants don’t target. People are searching for them every day, and when your ad is the only one there, you get the click without the bidding war.",
-    examples: [
-      "IRS Form 5472 filing",
-      "CRA T1135 foreign property",
-      "Crypto tax accountant",
-    ],
+    examples: ["IRS Form 5472 filing", "CRA T1135 foreign property", "Crypto tax accountant"],
+  },
+];
+
+const steps: Step[] = [
+  { when: "Day 1", title: "Keyword Research", body: "Find the niche searches your competitors ignore." },
+  { when: "Day 3", title: "Offer Development", body: "An offer built around your client’s biggest hesitation." },
+  { when: "Day 5", title: "Ad Copywriting", body: "Ads that speak to one specific problem." },
+  { when: "Day 7", title: "Landing Pages", body: "A dedicated page for each service you want to grow." },
+  { when: "Day 10", title: "Conversion Tracking", body: "Calls, forms and booked consultations tracked." },
+  { when: "Day 14", title: "Lead Screening", body: "Qualifying questions and follow-up within minutes." },
+  { when: "Day 21", title: "Campaign Launch", body: "Search, Local Service Ads and Business Profile go live." },
+  { when: "Day 30–90", title: "Scale & Optimize", body: "Cut wasted spend, scale the keywords that convert." },
+];
+
+const results = [
+  { src: cryptoTax, label: "Crypto Tax" },
+  { src: ecommerce, label: "E-commerce Accounting" },
+  { src: nonResident, label: "Non-Resident Tax" },
+  { src: npoCpa, label: "NPO & Charity CPA" },
+];
+
+const whyUs = [
+  {
+    icon: Target,
+    title: "Accounting Firms Only",
+    body: "We only work with accounting, bookkeeping and tax firms, so we know which searches turn into paying clients.",
+  },
+  {
+    icon: Search,
+    title: "Niche Keyword Strategy",
+    body: "We find the IRS and CRA searches your competitors ignore, so you get the click without the bidding war.",
+  },
+  {
+    icon: Sparkles,
+    title: "Offers Worth Choosing",
+    body: "Flat fees, fast quotes and switching help give searchers a reason to pick you over the next ad.",
+  },
+  {
+    icon: ChartLine,
+    title: "Tracked To The Client",
+    body: "Calls, forms and consultations are tracked back to the keyword, so you know what every client cost.",
+  },
+];
+
+const callIncludes = [
+  {
+    icon: Search,
+    title: "Search Demand In Your Market",
+    body: "What your ideal clients are searching for, and how often.",
+  },
+  {
+    icon: Receipt,
+    title: "Real Click Costs",
+    body: "What clicks actually cost for the keywords that matter to your firm.",
+  },
+  {
+    icon: TrendingUp,
+    title: "Campaign Blueprint",
+    body: "What a campaign would look like for your firm, from keywords to offer.",
   },
 ];
 
@@ -87,61 +181,148 @@ export const Route = createFileRoute("/services/google-ads")({
 
 function GoogleAdsPage() {
   return (
-    <ServicePage
-      eyebrow="Google Ads For Accounting Firms"
-      title="Google Ads That Bring In Pre-Qualified Tax & Accounting Clients"
-      lede="We build and manage Google Search, Local Service Ads and Google Business Profile campaigns for Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada. You show up when business owners search for help with the IRS, the CRA, corporate tax or bookkeeping, not when price shoppers do."
-      badges={[
-        "Google Search Ads",
-        "Local Service Ads",
-        "Google Business Profile",
-      ]}
-      ctaTitle="See What Google Ads Could Do For Your Firm"
-      ctaText="Book a free strategy call. We'll look at what your ideal clients search for in your market and show you what a campaign would look like for your firm."
-      after={<Faq />}
-    >
-      <ProblemSection
+    <main>
+      <ServiceHero
+        eyebrow="Google Ads For Accounting Firms"
+        title="Google Ads That Bring In Pre-Qualified Tax & Accounting Clients"
+        lede="We build and manage Google Search, Local Service Ads and Google Business Profile campaigns for Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada. You show up when business owners search for help with the IRS, the CRA, corporate tax or bookkeeping, not when price shoppers do."
+        badges={["Google Search Ads", "Local Service Ads", "Google Business Profile"]}
+        image={{
+          src: "/danny-mybookly.webp",
+          alt: "Danny K., Managing Director at MyBookly Accounting",
+          width: 640,
+          height: 853,
+          caption: "MyBookly Accounting",
+          subcaption: "Danny K., Managing Director",
+          stat: "462%",
+          statLabel: "ROI in 45 days",
+        }}
+      />
+      <FirmStrip />
+      <WhyChannel
+        title="Your Next Client Is Searching Right Now"
+        intro="Google Ads is the fastest way for an accounting firm to generate leads. It’s faster than Facebook Ads, and much faster than SEO, especially if you’re doing it on your own. The firms that win show up for the right searches with the right offer."
+        reasons={reasons}
+        visual={<SearchMockup />}
+      />
+      <Problems
         title="The Fastest Way To Get Leads Is Also The Easiest To Waste Money On"
-        intro="Google Ads is the fastest way for an accounting firm to generate leads. It’s faster than Facebook Ads, and much faster than SEO, especially if you’re doing it on your own. But the barrier to entry is low, so most firms end up in the same place."
+        intro="The barrier to entry is low, so most firms end up in the same place."
         items={problems}
         callout="And it’s only getting worse. Google Ads keeps getting more expensive every year, so firms stuck in this cycle pay more each year for the same price shoppers."
       />
-      <SolutionSection
-        title={
-          <>
-            How We <span className="text-gold">Fix It</span>
-          </>
-        }
+      <Solutions
+        title="How We Fix It"
         intro="We don’t try to outbid every firm in your city. We change what you offer and what you bid on."
         items={solutions}
       />
-    </ServicePage>
+      <Process
+        intro="Done for you, from keyword research to booked consultations. Here’s how a campaign comes together."
+        steps={steps}
+      />
+      <Transparency
+        title="Real Campaigns. Real Numbers."
+        intro="Every click, call and form is tracked, so you always know what each lead and each client cost. Here’s what that looks like in live Google Ads accounts we manage for accounting firms."
+      >
+        <div className="grid gap-8 md:grid-cols-2">
+          {results.map((r) => (
+            <figure
+              key={r.label}
+              className="overflow-hidden rounded-[10px] border border-cream-foreground/10 bg-white shadow-[8px_8px_0_0_var(--color-navy-deep)]"
+            >
+              <img
+                src={r.src}
+                alt={`Google Ads results for a ${r.label} campaign: impressions, cost and conversions`}
+                width={1476}
+                height={613}
+                loading="lazy"
+                decoding="async"
+                className="w-full"
+              />
+              <figcaption className="flex items-center justify-between gap-3 border-t border-cream-foreground/10 px-5 py-3.5">
+                <span className="font-bold">{r.label}</span>
+                <span className="text-xs font-semibold text-cream-foreground/55">
+                  Google Ads, Jan to Aug 2026
+                </span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </Transparency>
+      <WhyShorecrest
+        title="Why Shorecrest For Google Ads?"
+        intro="We don’t try to outbid everyone. We find the searches worth winning, build an offer worth choosing and track every lead back to the keyword."
+        items={whyUs}
+        testimonial={{
+          src: "/ada-zhang-streamline.webp",
+          alt: "Ada Z., Director at Streamline Accounting",
+          width: 760,
+          height: 953,
+          quote:
+            "I can’t recommend Shorecrest Digital enough. Their digital strategy helped us attract more local clients within the first 14 days than we’ve seen in 6 months by ourselves.",
+          name: "Ada Z.",
+          role: "Director, Streamline Accounting",
+        }}
+      />
+      <TaxServices title="Google Ads Work For The Services You Want More Of" />
+      <BookCall
+        title="See What Google Ads Could Do For Your Firm"
+        text="Book a free strategy call. We’ll look at what your ideal clients search for in your market and show you what a campaign would look like for your firm."
+        includes={callIncludes}
+        cardTitle="Google Ads Strategy Call"
+      />
+      <Faq title="Google Ads FAQs" faqs={faqs} />
+    </main>
   );
 }
 
-function Faq() {
+/** A Google results page with the firm's ad as the only one for a niche search. */
+function SearchMockup() {
   return (
-    <section className="section bg-navy-deep">
-      <div className="mx-auto max-w-3xl px-6">
-        <h2 className="text-center text-3xl leading-snug sm:text-4xl">
-          Google Ads <span className="text-gold">FAQs</span>
-        </h2>
-        <div className="mt-11 border-t border-border">
-          {faqs.map(([q, a]) => (
-            <details key={q} className="group border-b border-border">
-              <summary className="flex cursor-pointer list-none items-center justify-between gap-5 py-5 text-base font-bold [&::-webkit-details-marker]:hidden">
-                {q}
-                <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full border border-gold text-gold transition-transform group-open:rotate-45">
-                  +
-                </span>
-              </summary>
-              <p className="pr-11 pb-5 text-base leading-relaxed text-muted-foreground">
-                {a}
-              </p>
-            </details>
+    <div className="relative mx-auto w-full max-w-[420px]" aria-hidden="true">
+      <div className="overflow-hidden rounded-[12px] border border-cream-foreground/10 bg-white shadow-[8px_8px_0_0_var(--color-navy-deep)]">
+        <div className="border-b border-cream-foreground/10 px-4 py-4">
+          <div className="flex items-center gap-3 rounded-full border border-cream-foreground/15 px-4 py-2.5 text-sm">
+            <Search className="h-4 w-4 text-cream-foreground/50" />
+            <span>irs form 5472 accountant</span>
+          </div>
+        </div>
+        <div className="space-y-5 px-5 py-5">
+          <div>
+            <p className="text-xs font-bold text-cream-foreground">Sponsored</p>
+            <div className="mt-2 flex items-center gap-2">
+              <span className="grid h-7 w-7 place-items-center rounded-full bg-navy-deep font-display text-[11px] font-bold text-gold">
+                YF
+              </span>
+              <div className="leading-tight">
+                <p className="text-[13px] font-semibold">Your Firm CPA</p>
+                <p className="text-[11px] text-cream-foreground/55">
+                  yourfirm.com › form-5472
+                </p>
+              </div>
+            </div>
+            <p className="mt-2 text-[17px] leading-snug font-semibold text-[#1a3d8f]">
+              Form 5472 Filing For Foreign-Owned LLCs | Flat Fee, Quote In 48
+              Hours
+            </p>
+            <p className="mt-1 text-[13px] leading-relaxed text-cream-foreground/70">
+              Missed a Form 5472? Avoid the $25,000 IRS penalty. Flat published
+              fees and a quote within 48 hours.
+            </p>
+          </div>
+          {[0, 1].map((i) => (
+            <div key={i} className="space-y-2 opacity-60">
+              <span className="block h-2.5 w-32 rounded bg-cream-foreground/15" />
+              <span className="block h-3.5 w-[85%] rounded bg-[#1a3d8f]/20" />
+              <span className="block h-2.5 w-full rounded bg-cream-foreground/10" />
+              <span className="block h-2.5 w-[70%] rounded bg-cream-foreground/10" />
+            </div>
           ))}
         </div>
       </div>
-    </section>
+      <FloatingPill icon={BadgeCheck} className="-bottom-5 -left-3 sm:-left-8">
+        The only ad for this search
+      </FloatingPill>
+    </div>
   );
 }

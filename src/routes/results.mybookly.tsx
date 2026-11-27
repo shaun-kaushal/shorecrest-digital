@@ -12,7 +12,7 @@ export const Route = createFileRoute("/results/mybookly")({
         "How MyBookly Accounting generated a 462.51% ROI in 45 days and 1411.92% in 5 months with a new website and Google SEO strategy from Shorecrest Digital.",
       path: "/results/mybookly",
       ogTitle:
-        "MyBookly Case Study: 462.51% ROI in 45 Days | Shorecrest Digital",
+        "MyBookly Case Study: 4.2x Return in 90 Days From Google Ads & SEO | Shorecrest Digital",
       ogDescription:
         "How MyBookly Accounting generated a 462.51% ROI in 45 days and 1411.92% in 5 months with a new website and Google SEO strategy.",
       type: "article",
@@ -33,17 +33,13 @@ function MyBooklyCaseStudy() {
       {/* Hero */}
       <section className="hero-bg pt-[152px] pb-14 text-center">
         <div className="mx-auto max-w-5xl px-6">
-          <p className="eyebrow">Case Study</p>
+          <p className="eyebrow">Case Study: MyBookly Accounting</p>
           <h1 className="mt-5 text-4xl leading-tight sm:text-5xl">
-            Tax Firm Sees{" "}
-            <span className="text-gold">462.51% Return On Investment</span> In
-            45 Days
+            Tax Firm Sees A <span className="text-gold">4.2x Return</span> In
+            90 Days From Google Ads & SEO
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            By focusing on Google and niching down the clients services, we were
-            able to go after hyper-specific keywords with high intent that not
-            only brought in the types of clients the firm wanted, but it also
-            also helped with retention and revenue.
+            The firm signed 18 new clients from Google Ads and SEO in 90 days.
           </p>
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
             <WistiaVideo id="09frwxmrwx" bare />
@@ -271,7 +267,7 @@ function MyBooklyCaseStudy() {
 
         {/* CTA */}
         <div className="mx-auto max-w-5xl px-6 pb-20">
-          <div className="rounded-lg bg-navy-deep px-8 py-12 text-center text-foreground">
+          <div className="rounded-lg hero-bg px-8 py-12 text-center text-foreground">
             <h2 className="font-display text-3xl sm:text-4xl">
               Want Us To Build a Strategy for Your Firm?
             </h2>

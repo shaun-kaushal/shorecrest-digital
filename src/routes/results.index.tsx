@@ -35,6 +35,26 @@ const caseStudies = [
     image: "https://i.ytimg.com/vi/GRNci0AO4ZQ/maxresdefault.jpg",
     imageAlt: "Streamline Accounting video testimonial",
   },
+  {
+    to: "/results/t-ledger-accounting",
+    title: "T-Ledger Accounting Case Study",
+    label: "T-Ledger Accounting",
+    date: "Case Study",
+    excerpt:
+      "How screened instant forms, stronger offers and fast follow-up fixed Facebook lead quality for an Ontario accounting firm, for a 3.6x return in 90 days.",
+    image: "/t-ledger-case-study.webp",
+    imageAlt: "T-Ledger Accounting case study",
+  },
+  {
+    to: "/results/hoang-dieu-cpa",
+    title: "Hoang Dieu CPA Case Study",
+    label: "Hoang Dieu CPA",
+    date: "Case Study",
+    excerpt:
+      "How a focused cross-border tax campaign on Google Ads brought a BC CPA firm a 3.2x return and 4 new clients in its first 30 days.",
+    image: "/hoang-dieu-case-study.webp",
+    imageAlt: "Hoang Dieu CPA case study",
+  },
 ];
 
 function ResultsIndex() {

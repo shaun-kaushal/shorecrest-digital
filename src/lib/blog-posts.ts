@@ -86,7 +86,536 @@ export function readingTime(post: BlogPost) {
 
 export const blogPosts: BlogPost[] = [
   {
-    slug: "accounting-firm-website-conversion",
+    slug: "accounting-website-tools",
+    tag: "Website",
+    title:
+      "Build Assets, Not Just Pages: Website Tools That Save Your Firm Time and Bring In Leads",
+    date: "December 11, 2026",
+    excerpt:
+      "Most accounting firm websites are brochures. Here are two website tools that save your team time, give visitors something useful and bring in leads.",
+    metaTitle: "Website Tools for Accounting Firms That Bring In Leads",
+    metaDescription:
+      "Most accounting firm websites are brochures. A smart intake form and a tax savings calculator save your team time and turn visitors into leads. Here's how.",
+    image: "/blog-accounting-firm-website-tools.webp",
+    imageAlt:
+      "Build assets, not just pages: website tools that save your firm time and bring in leads",
+    summary: [
+      "An asset is a tool on your website that does real work. It saves your team time, gives visitors something useful and brings in leads.",
+      "A smart intake form for personal tax shows each client only the fields and uploads that apply to them, which cuts the back and forth in tax season.",
+      "A tax savings calculator with a “second opinion” offer on the results page turns curious visitors into leads. Run ads to it and nurture the leads that aren’t ready yet.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most accounting firm websites are brochures. A home page, a few service pages, an about page, and a contact form. They tell people what you do, but they don't actually do anything.",
+      },
+      {
+        type: "p",
+        text: "An asset is different. It's a tool on your website that does real work, for you or for your prospect. It saves your team time, gives the visitor something useful, and brings in leads while you're busy doing client work.",
+      },
+      {
+        type: "p",
+        text: "Here are two assets I'd recommend almost every firm build, and how to turn them into a lead source.",
+      },
+      { type: "h2", text: "Asset 1: a smart intake form for personal tax" },
+      {
+        type: "p",
+        text: "Here's a problem I see at almost every firm. You take on a personal tax client, and then the back and forth starts. Emails asking for a T4. A phone call because they forgot their RRSP slip. Another email because the rental income documents are missing. Multiply that by a few hundred returns in tax season and it eats up a huge amount of your team's time.",
+      },
+      { type: "p", text: "The fix is a form that does the asking for you." },
+      {
+        type: "p",
+        text: "The client starts by selecting their situation. Employed, self-employed, rental property, investments, a new baby, moved this year, whatever applies. Based on what they pick, the form updates to show only the fields and document uploads that apply to them. A landlord sees fields for rental income and expenses. Someone with investments gets asked for their T3s and T5s. Nobody wades through 40 questions that don't apply.",
+      },
+      {
+        type: "p",
+        text: "The client uploads everything in one place. You get it all at once, review it, do the work, and file with the CRA or the IRS.",
+      },
+      {
+        type: "p",
+        text: "It makes your process more efficient, it makes tax season a lot less painful, and it makes you look more organized than the firm that's still chasing slips by email.",
+      },
+      {
+        type: "p",
+        text: "One thing to get right: you're collecting sensitive information like SINs and income documents. Make sure whatever tool you use stores and transfers that data securely. Don't build this on a basic form plugin that dumps files into a shared inbox.",
+      },
+      { type: "h2", text: "Asset 2: a tax savings calculator" },
+      {
+        type: "p",
+        text: "I love this one. Build a calculator that shows a prospect how much they might be able to save on taxes.",
+      },
+      {
+        type: "p",
+        text: "You don't need to promise a dollar amount. In fact, I'd avoid it. Show a percentage or a range instead, then add a clear disclaimer that the real number depends on their situation and requires a conversation with your team.",
+      },
+      {
+        type: "p",
+        text: "The calculator can get people thinking about questions they've probably never asked themselves:",
+      },
+      {
+        type: "list",
+        items: [
+          "Are there government rebates they qualify for and haven't claimed?",
+          "Are there tax credits they could be using to lower what they owe?",
+          "Are they missing write-offs that could help their tax situation?",
+          "If they own a corporation, should they be paying themselves in salary or dividends?",
+        ],
+      },
+      {
+        type: "p",
+        text: "That last one is a great calculator on its own. Business owners ask about it constantly, and very few firms have a simple tool that shows them the trade-off.",
+      },
+      { type: "h3", text: 'The key words: "second opinion"' },
+      {
+        type: "p",
+        text: "The calculator's results page is where the lead happens. Once someone sees their range, put a short lead form right there with something like:",
+      },
+      {
+        type: "p",
+        text: '"Want to know if you\'re overpaying in taxes? Whether you have an accountant or not, let us give you a second opinion."',
+      },
+      {
+        type: "p",
+        text: "The key words are second opinion. You're not asking them to switch accountants. You're not asking them to commit to anything. You're just offering to take a look.",
+      },
+      {
+        type: "p",
+        text: "That matters because most people who already have an accountant aren't looking to leave. Asking them to switch feels like a big decision. A second opinion feels like nothing. It's low risk, so more people say yes.",
+      },
+      {
+        type: "p",
+        text: "And here's the reality. A lot of accountants aren't proactive with their clients. They file the return once a year and that's it. When you sit down with someone and actually walk through their situation, you get to show them what proactive looks like. That's where your personality, your consultative skills, and your sales skills come in. If they're a good fit for your practice, that second opinion can turn into a long-term client.",
+      },
+      { type: "h2", text: "Run ads to your assets, then nurture" },
+      {
+        type: "p",
+        text: 'Once you\'ve built these tools, you can run ads to them. "See how much you could save on taxes" is a much easier click than "Book a consultation with our firm." You\'ll usually generate a lot more leads this way.',
+      },
+      {
+        type: "p",
+        text: "I'll be honest about the trade-off. Not all of these leads will be the highest quality. Some people just want to play with the calculator and aren't looking to hire an accountant right now.",
+      },
+      {
+        type: "p",
+        text: "That's okay. They're in your ecosystem now. If you run an email newsletter, they're on it. Send them useful tax tips, deadline reminders, and the occasional offer. Over time, some of those people will be ready, and you'll be the firm they already know.",
+      },
+      {
+        type: "p",
+        text: "The firms that win long-term aren't just chasing people who are ready to buy today. They're building a list of people who will be ready next month, next tax season, or next year.",
+      },
+      {
+        type: "cta",
+        title: "Want help building your first asset?",
+        text: "At Shorecrest Digital, we build intake forms, calculators, and other tools for accounting, bookkeeping, and tax firms, and then run the ads that drive traffic to them. If your website isn't doing any work for you yet, book a call and we'll help you figure out which asset makes the most sense for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "accounting-firm-offers",
+    tag: "Positioning",
+    title:
+      "Free Consultations Aren't Enough: How Accounting Firms Should Build Offers That Get Leads",
+    date: "November 27, 2026",
+    excerpt:
+      "Every firm offers a free consultation, so it's not an offer anymore. Here's how to build offers around price, speed and risk that match the service you're selling.",
+    metaTitle: "Accounting Firm Offers That Get Leads (Beyond Free Consults)",
+    metaDescription:
+      "A free consultation isn't an offer anymore. Here's how accounting firms can build offers around price, speed and risk that match each service and get more leads.",
+    image: "/blog-accounting-firm-offers.webp",
+    imageAlt:
+      "Free consultations aren't enough: how accounting firms should build offers that get leads",
+    summary: [
+      "A free consultation isn’t an offer anymore. Every firm has one, so it gives prospects no reason to pick you.",
+      "Build offers on price, speed or risk reduction, matched to the service: price for commoditized work like bookkeeping, speed and risk for urgent work like tax resolution.",
+      "Aim for the middle of the offer spectrum, use two calls to action on each service page, and repeat the same offer in your ads, SEO titles and landing pages.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: 'Go look at ten accounting firm websites in your city. I\'ll bet at least eight of them have the same button: "Book a Free Consultation."',
+      },
+      {
+        type: "p",
+        text: "There's nothing wrong with a free consultation. The problem is that it's not an offer anymore. Everyone has one. When every firm says the same thing, the prospect has no reason to pick you, so they pick whoever's cheapest or whoever shows up first.",
+      },
+      {
+        type: "p",
+        text: "If you want more leads from your ads and your website, you need to give people a better reason to raise their hand. That means building an offer that's tied directly to the service you're trying to sell.",
+      },
+      { type: "h2", text: "The three levers of a good offer" },
+      {
+        type: "p",
+        text: "I want to be upfront here. None of this is my original idea. It comes straight from Alex Hormozi's playbook, and I'm not going to take credit for it. What I've done is apply it to accounting firms, because I see the same mistake over and over.",
+      },
+      {
+        type: "p",
+        text: "When you strip it down, most strong offers are built on one of three things:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Price.",
+            "A discount, a free trial, or a reduced first year. You lower the cost of saying yes.",
+          ],
+          [
+            "Speed.",
+            "A specific timeline. You tell them exactly how fast they'll get results or hear from you.",
+          ],
+          [
+            "Risk reduction.",
+            "You take the worry off their plate. If it doesn't work out, they're covered.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "You don't need all three in every offer. Usually one does the heavy lifting. The trick is knowing which one your service needs.",
+      },
+      { type: "h2", text: "Match the offer to the service" },
+      {
+        type: "p",
+        text: "The offer has to line up with the actual service you want to promote. A generic offer on a specific service page doesn't land.",
+      },
+      { type: "h3", text: "Commoditized services: lead with price" },
+      {
+        type: "p",
+        text: "Bookkeeping and corporate tax are highly commoditized. There are thousands of bookkeepers to choose from, and now you're competing with offshore bookkeeping firms too. To the client, most firms look the same. Price is the easiest way to stand out.",
+      },
+      { type: "p", text: "A few examples:" },
+      {
+        type: "list",
+        items: [
+          "Monthly bookkeeping: 60 days of bookkeeping, free.",
+          "Corporate tax: 50% off your T2 for the first year.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Before you launch one of these, run the numbers. If a bookkeeping client stays with you for three or four years, giving away the first two months is cheap. Know what a client is worth to you over time, and you'll know how much you can afford to give up front.",
+      },
+      { type: "h3", text: "High-urgency services: lead with speed and risk" },
+      {
+        type: "p",
+        text: "With something like tax resolution or tax relief, price still matters, but it's not what the client is worried about. They just got a letter from the CRA or the IRS. They want it handled, fast, and they want the stress gone.",
+      },
+      {
+        type: "p",
+        text: 'So the offer should be about speed and taking the headache away. Something like: "We\'ll call the CRA on your behalf within 48 hours." Or: "Your case reviewed and a plan in place within 5 business days." Pick a timeline you can actually hit every time.',
+      },
+      { type: "h3", text: "Niche services: you might not need much" },
+      {
+        type: "p",
+        text: "If you're one of the few firms that even does a service, like cross-border tax, you don't need an aggressive offer. The scarcity is your offer. People searching for that service don't have many options, so being clear about your expertise is usually enough.",
+      },
+      {
+        type: "p",
+        text: "Aggressive offers are for crowded markets. Save them for the services where you're one of a hundred firms saying the same thing.",
+      },
+      { type: "h2", text: "The offer spectrum" },
+      {
+        type: "p",
+        text: "Think of offers on a spectrum, from conservative to aggressive.",
+      },
+      {
+        type: "table",
+        head: ["", "Conservative", "Sweet spot", "Aggressive"],
+        rows: [
+          [
+            "Example",
+            "Free consultation",
+            "50% off your T2 first year",
+            '"We\'ll save you $10,000, guaranteed"',
+          ],
+          [
+            "Stands out?",
+            "No, everyone has it",
+            "Yes",
+            "Yes, it's a no-brainer",
+          ],
+          [
+            "Compliant?",
+            "Yes",
+            "Yes",
+            "Often not, especially for CPAs",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "On the conservative end, you blend in. On the aggressive end, you've probably seen accountants promising guaranteed savings. Of course people opt in. But big guarantees about tax outcomes can land you in trouble with your professional body, and you can't control what someone's return looks like before you've even seen it.",
+      },
+      {
+        type: "p",
+        text: "You want to sit somewhere in the middle, leaning a little toward aggressive. Bold enough to stand out from the firm down the street, but still something you can deliver on and defend. If you're a CPA, check your provincial or state body's advertising rules before you launch anything with a guarantee in it.",
+      },
+      {
+        type: "h2",
+        text: 'Replace "free consultation" with two calls to action',
+      },
+      {
+        type: "p",
+        text: "On each service page, swap the generic button for something that matches what the visitor came for. I like using two calls to action.",
+      },
+      {
+        type: "p",
+        text: 'Primary call to action: the offer. On a corporate tax page, that\'s "Get 50% off your T2 for the first year." This is for the person who\'s ready to move.',
+      },
+      {
+        type: "p",
+        text: 'Supporting call to action: something useful. Not everyone is ready to book. Give them a lower-commitment option, like "See how much you might be overpaying in taxes." That could be a simple calculator built right into the page.',
+      },
+      {
+        type: "p",
+        text: 'Here\'s the important part. Once the calculator shows them a result, put the primary offer right there with it. Something like: "Looks like you could be overpaying. Get 50% off your first T2 and let\'s fix it." The calculator warms them up, and the offer closes the loop.',
+      },
+      {
+        type: "p",
+        text: "This way you catch both the people who are ready now and the people who need a nudge first.",
+      },
+      { type: "h2", text: "Put the offer everywhere they see you" },
+      {
+        type: "p",
+        text: "An offer only works if people actually see it. It needs to show up at every step, not just on one page.",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "In your ads.",
+            'Whether it\'s a Google ad or a Facebook ad, lead with the offer. "50% off your first T2" in a headline gets a lot more attention than "Experienced Corporate Tax Accountants."',
+          ],
+          [
+            "In your SEO titles.",
+            "Your page title is what people see in search results. Putting the offer there can help you get the click over the firm ranking right above you.",
+          ],
+          [
+            "On the page you send traffic to.",
+            'Whether it\'s a service page or a landing page, the offer has to be there, front and centre. If someone clicks an ad for 60 days of free bookkeeping and lands on a page that says "Book a free consultation," you\'ve lost them.',
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The message should match from the ad to the page. Same offer, same wording. That consistency is what turns a click into a lead.",
+      },
+      {
+        type: "cta",
+        title: "Need help building your offer?",
+        text: 'At Shorecrest Digital, offer creation is one of the first things we work on with every accounting, bookkeeping, and tax firm we partner with. A better offer makes every dollar you spend on Google Ads, Facebook ads, and SEO work harder. If your website still says "Book a free consultation" on every page, book a call and we\'ll help you figure out what your offer should be.',
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "facebook-ads-vs-google-ads-vs-seo",
+    tag: "Strategy",
+    title:
+      "Facebook Ads vs Google Ads vs SEO: Which Should Your Accounting Firm Start With?",
+    date: "November 13, 2026",
+    excerpt:
+      "All three work for accountants. The better question is which one gets you the results you want, on your timeline, with your budget. Here's where I'd start.",
+    metaTitle: "Facebook Ads vs Google Ads vs SEO for Accounting Firms",
+    metaDescription:
+      "Should your accounting firm start with Facebook ads, Google Ads or SEO? Here's which channel fits your timeline, budget and the clients you want.",
+    image: "/blog-facebook-ads-vs-google-ads-vs-seo.webp",
+    imageAlt:
+      "Facebook Ads vs Google Ads vs SEO: which should your accounting firm start with",
+    summary: [
+      "All three channels work for accounting firms. Pick the one that matches the results you want, your timeline and your budget.",
+      "Most firms should start with Google Ads, using local and niche keywords instead of expensive broad terms like “accountant near me.”",
+      "For SEO, start with Google Maps and your local listings. Use Facebook ads when you’re comfortable on video, or with image ads for urgent services like tax resolution.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "I get this question on almost every discovery call with an accounting firm owner. Should we be running Facebook ads, Google Ads, or should we be working on SEO?",
+      },
+      {
+        type: "p",
+        text: "Here's the honest answer. Your firm can start with any of the three. All three work for accountants. I run all three for firms across Canada and the US and they are all valuable channels.",
+      },
+      {
+        type: "p",
+        text: "The better question isn't which one you should start with. It's which one gets you the results you're actually looking for, on the timeline you need them, with the budget you have.",
+      },
+      {
+        type: "p",
+        text: "Once you answer that, the choice usually makes itself.",
+      },
+      { type: "h2", text: "The short answer: start with Google Ads" },
+      {
+        type: "p",
+        text: "If you're asking me to pick one, I'd tell most accounting firms to start with Google Ads.",
+      },
+      {
+        type: "p",
+        text: "The main reason is speed. Google Ads is the fastest way to get a lead on day one of launching. Someone searches for an accountant, your ad shows up, they call or fill out a form. That's it.",
+      },
+      {
+        type: "p",
+        text: "The setup is also a lot simpler than the other two. SEO takes months of work before you see real movement. Facebook ads take more creative work and more care with compliance. Google Ads lets you get in front of people who are already looking for what you do, right now.",
+      },
+      {
+        type: "p",
+        text: 'That said, "start with Google Ads" doesn\'t mean "throw money at Google Ads." How you start matters a lot.',
+      },
+      { type: "h2", text: "Google Ads: skip the broad keywords" },
+      {
+        type: "p",
+        text: "Something we always talk about with clients is avoiding broad keywords when you're starting out.",
+      },
+      {
+        type: "p",
+        text: "Broad keywords are the obvious ones. Monthly bookkeeping. Corporate tax. Accountant near me. Everyone bids on them, including large firms and franchises with much bigger budgets than yours. If you want to win on those terms, you need two things: a very compelling offer and a willingness to spend a lot of money. If you don't have both, you'll burn through your budget fast and wonder why the phone isn't ringing.",
+      },
+      {
+        type: "p",
+        text: "If you're working with a smaller budget, the better play is to go narrow. That usually comes down to two levers.",
+      },
+      {
+        type: "p",
+        text: "Location. Focus on your city or the area you actually serve. You don't need to show up for every search in the province or state. You need to show up for the people who can realistically become clients.",
+      },
+      {
+        type: "p",
+        text: "Niche keywords. This is where it gets fun. Bid on specific tax forms and very specific services. Think T1135 foreign income reporting, Section 216 returns for non-resident landlords, Form 5471, or FBAR filing help. Some of these keywords only get 10 searches a month. That sounds like nothing, but if you're the only firm bidding on them, you're the only one who shows up. And the person searching for something that specific usually knows exactly what they need. That's a lead you're probably going to get.",
+      },
+      {
+        type: "p",
+        text: "A handful of these niche terms will often outperform one expensive broad keyword, and at a fraction of the cost per lead.",
+      },
+      { type: "h2", text: "SEO: a long-term play, with one shortcut" },
+      {
+        type: "p",
+        text: "SEO is a long-term play. I'm not going to pretend otherwise.",
+      },
+      {
+        type: "p",
+        text: "If you don't have a strong backlink profile, if there's not much digital presence around your firm's name, and if there's no real content on your website, ranking organically is going to take time. If you're starting from scratch, I would not start with website SEO.",
+      },
+      { type: "p", text: "I would start with Google Maps." },
+      { type: "h3", text: "Start with your local listings" },
+      {
+        type: "p",
+        text: "This is where you get your quickest SEO results. Claim and fully build out your Google Business Profile. Then do the same on Bing Places and Apple Business Connect. AI tools like ChatGPT pull a lot of their local recommendations from these listings, so you're covering more ground than just Google.",
+      },
+      {
+        type: "p",
+        text: 'Once that\'s done, you can start showing up for local searches like "accountant in Burlington" or "bookkeeper near me" much faster than you would through your website alone. Keep your categories and services accurate, add real photos, and ask happy clients for reviews. Reviews do a lot of the heavy lifting here.',
+      },
+      { type: "h3", text: "Then work on your website" },
+      {
+        type: "p",
+        text: "Once your listings are in good shape, lean into ranking your website. This is where AI can save you a lot of time:",
+      },
+      {
+        type: "list",
+        items: [
+          "Cleaning up your site so it loads faster (page speed matters more than most firms think)",
+          "Finding and fixing your internal links so Google understands which pages matter most",
+          "Figuring out which topics and pages you're missing",
+        ],
+      },
+      { type: "h3", text: "A word on AI-written content" },
+      {
+        type: "p",
+        text: "If you're going to use AI for content, here's what I'd suggest. Write the article yourself first. Then use AI to edit it, smooth it out, add citations, and get it ready to publish.",
+      },
+      {
+        type: "p",
+        text: "You should be the one writing it, especially in financial services. Your clients are trusting you with their money and their compliance. Content that sounds generic or gets a tax rule wrong does more harm than good. Your experience and your opinions are what make the content worth reading, and that's not something AI can make up for you.",
+      },
+      { type: "h2", text: "Facebook ads: great if you're comfortable on camera" },
+      {
+        type: "p",
+        text: "Facebook ads are a great strategy for accounting firms, but they're a bit harder to get right.",
+      },
+      {
+        type: "p",
+        text: "Part of that is compliance. Accounting falls under financial services, and Meta looks at those ads more closely. In some markets your targeting options are limited, and you have to be careful with the wording you use. Claims around saving money, guaranteed refunds, or anything that sounds like a promise can get your ads rejected or your account flagged. We spend a lot of time on the copy for this reason.",
+      },
+      {
+        type: "p",
+        text: "The other part is that people on Facebook aren't searching for an accountant. You're interrupting their scroll. So the ad has to earn their attention.",
+      },
+      { type: "h3", text: "Video does the heavy lifting" },
+      {
+        type: "p",
+        text: "If you're comfortable on video, Facebook ads can work really well for you. I've found video consistently outperforms other formats for accounting firms. People get to see who you are, hear how you explain things, and decide if they trust you before they ever book a call.",
+      },
+      {
+        type: "p",
+        text: "This matters most when you're going after higher-value clients. Say you want to attract real estate investors with multiple properties. Those people aren't going to book a consultation off a stock photo and a headline. They want to know you understand their situation. A short video where you talk through a common mistake you see with rental property owners will do a lot more for you than any image ad.",
+      },
+      { type: "h3", text: "If you'd rather skip video" },
+      {
+        type: "p",
+        text: "If video isn't for you, image ads can still work. But you need to focus on high-urgency services, like tax resolution.",
+      },
+      {
+        type: "p",
+        text: "The reason is simple. Someone who just got a letter from the CRA or the IRS doesn't need to be convinced they have a problem. The urgency is already there. Your ad just needs to show up and make it clear you can help. There's not much selling to do.",
+      },
+      { type: "h2", text: "So which one is right for you?" },
+      {
+        type: "p",
+        text: "Here's how I'd break it down based on what you're trying to get.",
+      },
+      {
+        type: "table",
+        head: ["If you want...", "Start with", "Why"],
+        rows: [
+          [
+            "Leads this month",
+            "Google Ads",
+            "People are already searching. You can get a lead on day one.",
+          ],
+          [
+            "Leads on a smaller budget",
+            "Google Ads, local and niche",
+            "Less competition, lower cost per lead",
+          ],
+          [
+            "Visibility without paying per click",
+            "Google Maps and local listings",
+            "Fastest SEO win, and feeds AI search too",
+          ],
+          [
+            "Long-term traffic that compounds",
+            "Website SEO",
+            "Takes months, but keeps paying off",
+          ],
+          [
+            "High-value clients like real estate investors",
+            "Facebook video ads",
+            "They need to trust you before they book",
+          ],
+          [
+            "Urgent, problem-aware clients",
+            "Facebook image ads for tax resolution",
+            "The urgency does the selling for you",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Most firms end up using more than one of these over time. Google Ads brings in leads now, your listings and website build up in the background, and Facebook adds reach once you have creative that works. You just don't need to do all three on day one.",
+      },
+      {
+        type: "cta",
+        title: "Not sure where your firm fits?",
+        text: "At Shorecrest Digital, we run Google Ads, Facebook ads, and SEO for accounting, bookkeeping, and tax firms. Because we do all three, we're not going to push you toward one channel just because it's the one we sell. Book a call and we'll look at your market, your services, and your budget, and tell you where we'd start if it were our firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "accounting-website-conversion",
     tag: "Website",
     title: "Your Accounting Website Only Talks to the 5% Ready to Buy",
     date: "October 31, 2026",
@@ -1215,7 +1744,7 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
-    slug: "google-business-profile-phone-calls",
+    slug: "gbp-phone-calls",
     tag: "SEO/AEO",
     title: "Generate More Accounting Phone Calls",
     date: "September 18, 2026",
@@ -1869,6 +2398,13 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+/** Old article slugs that now redirect (301) to their new slug. */
+export const LEGACY_SLUGS: Record<string, string> = {
+  "accounting-firm-website-tools": "accounting-website-tools",
+  "accounting-firm-website-conversion": "accounting-website-conversion",
+  "google-business-profile-phone-calls": "gbp-phone-calls",
+};
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((p) => p.slug === slug);

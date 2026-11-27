@@ -12,7 +12,7 @@ export const Route = createFileRoute("/results/streamline-accounting")({
         "How Streamline Accounting, a Calgary CPA firm for therapists, grew monthly qualified consultations by 183.33% with focused Google Ads and a rebuilt intake process.",
       path: "/results/streamline-accounting",
       ogTitle:
-        "Streamline Accounting Case Study: 183.33% More Qualified Consultations | Shorecrest Digital",
+        "Streamline Accounting Case Study: 3.9x Return in 90 Days From Google Ads | Shorecrest Digital",
       type: "article",
     }),
   component: StreamlineAccountingCaseStudy,
@@ -31,14 +31,13 @@ function StreamlineAccountingCaseStudy() {
       {/* Hero */}
       <section className="hero-bg pt-[152px] pb-14 text-center">
         <div className="mx-auto max-w-5xl px-6">
-          <p className="eyebrow">Case Study</p>
+          <p className="eyebrow">Case Study: Streamline Accounting</p>
           <h1 className="mt-5 text-4xl leading-tight sm:text-5xl">
-            CPA Firm Sees <span className="text-gold">183.33% Increase</span> In
-            Qualified Tax Consults
+            CPA Firm Sees A <span className="text-gold">3.9x Return</span> In
+            90 Days From Google Ads
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            A closer look at the strategy Shorecrest Digital developed for
-            Streamline Accounting.
+            The firm signed 7 new clients from Google Ads in 90 days.
           </p>
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
             <WistiaVideo id="wbffqd0ol3" bare />
@@ -271,7 +270,7 @@ function StreamlineAccountingCaseStudy() {
 
         {/* CTA */}
         <div className="mx-auto max-w-5xl px-6 pb-20">
-          <div className="rounded-lg bg-navy-deep px-8 py-12 text-center text-foreground">
+          <div className="rounded-lg hero-bg px-8 py-12 text-center text-foreground">
             <h2 className="font-display text-3xl sm:text-4xl">
               Want Us To Build a Strategy for Your Firm?
             </h2>
