@@ -194,8 +194,8 @@ function GoogleAdsPage() {
           height: 853,
           caption: "MyBookly Accounting",
           subcaption: "Danny K., Managing Director",
-          stat: "462%",
-          statLabel: "ROI in 45 days",
+          stat: "4.2x",
+          statLabel: "Return in 90 days",
         }}
       />
       <FirmStrip />

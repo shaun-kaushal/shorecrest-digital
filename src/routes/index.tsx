@@ -377,15 +377,15 @@ function Home() {
                 to: "/results/mybookly",
                 firm: "MyBookly Accounting",
                 video: "acjcrsg5cy",
-                stat: "+462%",
-                label: "ROI in 90 days",
+                stat: "4.2x",
+                label: "Return in 90 days",
               },
               {
                 to: "/results/streamline-accounting",
                 firm: "Streamline Accounting",
                 video: "uy87vozatn",
-                stat: "+183%",
-                label: "Qualified consults",
+                stat: "3.9x",
+                label: "Return in 90 days",
               },
             ].map((c) => (
               <article

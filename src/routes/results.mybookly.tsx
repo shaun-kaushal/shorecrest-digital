@@ -10,12 +10,12 @@ export const Route = createFileRoute("/results/mybookly")({
     pageHead({
       title: "MyBookly Marketing Case Study | Shorecrest Digital",
       description:
-        "How MyBookly Accounting generated a 462.51% ROI in 45 days and 1411.92% in 5 months with a new website and Google SEO strategy from Shorecrest Digital.",
+        "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO from Shorecrest Digital.",
       path: "/results/mybookly",
       ogTitle:
         "MyBookly Case Study: 4.2x Return in 90 Days From Google Ads & SEO | Shorecrest Digital",
       ogDescription:
-        "How MyBookly Accounting generated a 462.51% ROI in 45 days and 1411.92% in 5 months with a new website and Google SEO strategy.",
+        "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO.",
       type: "article",
     }),
   component: MyBooklyCaseStudy,
@@ -69,9 +69,9 @@ function MyBooklyCaseStudy() {
           </p>
           <p className="mt-4 text-base leading-relaxed text-cream-foreground/70">
             They came to us looking for a predictable way to attract clients
-            beyond referrals and paid listings. Within forty five days of
-            launching their new site and Google strategy, they generated a four
-            hundred sixty two point five percent return on investment.
+            beyond referrals and paid listings. Within 90 days of launching
+            their new site and Google strategy, they saw a 4.2x return and
+            signed 18 new clients.
           </p>
 
           {/* TOC + Quote */}
@@ -232,8 +232,8 @@ function MyBooklyCaseStudy() {
             gain traction. Once everything clicked, results accelerated quickly.
           </p>
           <p className="mt-4 text-base leading-relaxed text-cream-foreground/70">
-            Within 45-days of seeing that traction, MyBookly generated a 462.51%
-            ROI. The firm saw a surge in inbound leads from Google and began
+            Within 90 days of seeing that traction, MyBookly saw a 4.2x return
+            and signed 18 new clients. The firm saw a surge in inbound leads from Google and began
             attracting the exact type of client they had wanted from the
             beginning.
           </p>
@@ -244,8 +244,8 @@ function MyBooklyCaseStudy() {
             aligned with the services and expertise MyBookly specializes in.
           </p>
           <p className="mt-4 text-base leading-relaxed text-cream-foreground/70">
-            Within five months, that return grew to 1411.92%, creating a predictable
-            engine that now delivers new client inquiries every single week.
+            That momentum turned into a predictable engine that now delivers
+            new client inquiries every single week.
           </p>
 
           {/* The Conclusion */}

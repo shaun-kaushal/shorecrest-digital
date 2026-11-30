@@ -190,8 +190,8 @@ function SeoGeoAeoPage() {
           position: "object-[50%_12%]",
           caption: "Streamline Accounting",
           subcaption: "Ada Z., Director",
-          stat: "183%",
-          statLabel: "More qualified consultations",
+          stat: "3.9x",
+          statLabel: "Return in 90 days",
         }}
       />
       <FirmStrip />

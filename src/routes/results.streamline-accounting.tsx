@@ -10,7 +10,7 @@ export const Route = createFileRoute("/results/streamline-accounting")({
     pageHead({
       title: "Streamline Marketing Case Study | Shorecrest Digital",
       description:
-        "How Streamline Accounting, a Calgary CPA firm for therapists, grew monthly qualified consultations by 183.33% with focused Google Ads and a rebuilt intake process.",
+        "How Streamline Accounting, a Calgary CPA firm for therapists, saw a 3.9x return in 90 days with focused Google Ads and a rebuilt intake process.",
       path: "/results/streamline-accounting",
       ogTitle:
         "Streamline Accounting Case Study: 3.9x Return in 90 Days From Google Ads | Shorecrest Digital",
@@ -71,7 +71,7 @@ function StreamlineAccountingCaseStudy() {
             They came to us with a healthy reputation and an inconsistent
             calendar. Inside the first quarter of running a focused paid search
             program and rebuilding how leads were handled after they came in,
-            monthly qualified consultations rose by 183.33%.
+            the firm saw a 3.9x return and signed 7 new clients.
           </p>
 
           {/* TOC + Quote */}
@@ -226,8 +226,8 @@ function StreamlineAccountingCaseStudy() {
           </p>
           <div className="mt-4 max-w-3xl space-y-4 text-base leading-relaxed text-cream-foreground/70">
             <p>
-              Qualified consultations went from six a month to seventeen, a
-              183.33% increase. More important than the volume was the
+              Qualified consultations went from six a month to seventeen.
+              More important than the volume was the
               composition. The people booking were private practice owners who
               already knew they needed a CPA, not general enquiries that took
               three calls to disqualify.
