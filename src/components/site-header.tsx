@@ -1,53 +1,94 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
-import { ChevronDown, Menu, X } from "lucide-react";
+import {
+  ChartLine,
+  ChevronDown,
+  Globe,
+  Landmark,
+  Menu,
+  Receipt,
+  Search,
+  Sparkles,
+  TrendingUp,
+  Users,
+  X,
+  type LucideIcon,
+} from "lucide-react";
 import logo from "@/assets/shorecrest-logo-white-gold-transparent.png";
 
-const marketingServices: { to: string; name: string; description: string }[] = [
+type NavItem = {
+  to: string;
+  name: string;
+  description: string;
+  icon: LucideIcon;
+  /** Marketing channel, shown in brackets after the name (case studies). */
+  channel?: string;
+};
+
+const marketingServices: NavItem[] = [
   {
     to: "/services/google-ads",
+    icon: Search,
     name: "Google Ads",
     description:
       "Search, Local Service Ads and Google Business Profile for high-intent tax searches.",
   },
   {
     to: "/services/facebook-ads",
+    icon: Users,
     name: "Facebook Ads",
     description:
       "Reach business owners on Facebook and Instagram before they start shopping around.",
   },
   {
     to: "/services/seo-geo-aeo",
+    icon: Sparkles,
     name: "SEO / GEO / AEO",
     description:
       "Rank on Google and get recommended by ChatGPT, Gemini and other AI search tools.",
   },
 ];
 
-const caseStudies: { to: string; name: string; description: string }[] = [
+const caseStudies: NavItem[] = [
   {
     to: "/results/mybookly",
+    channel: "Google Ads & SEO",
+    icon: ChartLine,
     name: "MyBookly Accounting",
     description:
       "See how this firm saw a 4.2x return in 90 days from Google Ads and SEO, signing 18 new clients.",
   },
   {
     to: "/results/streamline-accounting",
+    channel: "Google Ads",
+    icon: TrendingUp,
     name: "Streamline Accounting",
     description:
       "See how this firm saw a 3.9x return in 90 days from Google Ads, signing 7 new clients.",
   },
   {
     to: "/results/t-ledger-accounting",
+    channel: "Facebook Ads",
+    icon: Receipt,
     name: "T-Ledger Accounting",
     description:
       "See how this firm saw a 3.6x return in 90 days from Facebook ads, signing 11 new clients.",
   },
   {
     to: "/results/hoang-dieu-cpa",
+    channel: "Google Ads",
+    icon: Globe,
     name: "Hoang Dieu CPA",
     description:
       "See how this firm saw a 3.2x return in 30 days from Google Ads, signing 4 new clients.",
+  },
+  {
+    to: "/results/nuborrow",
+    channel: "Google Ads",
+    icon: Landmark,
+    name: "Nuborrow Mortgage",
+    description:
+      "See how this mortgage brokerage generated 449 leads in one month from a $40K/month Google Ads budget.",
   },
 ];
 
@@ -79,7 +120,7 @@ export function SiteHeader() {
           : "border-transparent bg-transparent"
       }`}
     >
-      <div className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
+      <div className="relative mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link to="/" className="flex items-center">
           <img
             src={logo}
@@ -100,7 +141,7 @@ export function SiteHeader() {
                 About
               </Link>
             </li>
-            <li className="group relative">
+            <li className="group">
               <button
                 type="button"
                 className={`flex items-center gap-1 transition-colors hover:text-gold ${
@@ -110,27 +151,9 @@ export function SiteHeader() {
                 Services
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
               </button>
-              <div className="invisible absolute left-1/2 top-full -translate-x-1/2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
-                <ul className="w-96 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
-                  {marketingServices.map((m) => (
-                    <li key={m.to}>
-                      <Link
-                        to={m.to as any}
-                        className="block rounded-md px-4 py-3 transition-colors hover:bg-navy-soft"
-                      >
-                        <span className="block text-sm font-bold text-foreground">
-                          {m.name}
-                        </span>
-                        <span className="mt-1 block text-xs font-normal leading-relaxed tracking-normal text-foreground/60">
-                          {m.description}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <MegaMenu title="Marketing Services" items={marketingServices} />
             </li>
-            <li className="group relative">
+            <li className="group">
               <Link
                 to="/results"
                 className="flex items-center gap-1 text-foreground/80 transition-colors hover:text-gold"
@@ -139,25 +162,7 @@ export function SiteHeader() {
                 Results
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
               </Link>
-              <div className="invisible absolute left-1/2 top-full -translate-x-1/2 pt-3 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
-                <ul className="w-96 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
-                  {caseStudies.map((c) => (
-                    <li key={c.to}>
-                      <Link
-                        to={c.to as any}
-                        className="block rounded-md px-4 py-3 transition-colors hover:bg-navy-soft"
-                      >
-                        <span className="block text-sm font-bold text-foreground">
-                          {c.name}
-                        </span>
-                        <span className="mt-1 block text-xs font-normal leading-relaxed tracking-normal text-foreground/60">
-                          {c.description}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </div>
+              <MegaMenu title="Client Results" items={caseStudies} />
             </li>
             <li>
               <Link
@@ -276,6 +281,7 @@ export function SiteHeader() {
                         onClick={() => setMobileOpen(false)}
                       >
                         {c.name}
+                        {c.channel && ` (${c.channel})`}
                         <span className="mt-1 block text-xs font-normal tracking-normal text-foreground/50">
                           {c.description}
                         </span>
@@ -308,5 +314,48 @@ export function SiteHeader() {
         </div>
       )}
     </header>
+  );
+}
+
+/**
+ * Wide dropdown panel for the desktop nav. It spans the header's content
+ * width (the header row is its positioning parent) and opens on hover of the
+ * parent `group` list item.
+ */
+function MegaMenu({ title, items }: { title: string; items: NavItem[] }) {
+  return (
+    <div className="invisible absolute inset-x-6 top-full pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100">
+      <div className="rounded-lg border border-border bg-navy p-8 shadow-xl shadow-black/40 lg:p-10">
+        <p className="font-sans text-base font-bold tracking-normal text-foreground">
+          {title}
+        </p>
+        <span className="mt-3 block h-0.5 w-20 bg-gold" aria-hidden="true" />
+        <ul className="mt-8 grid grid-cols-2 gap-x-8 gap-y-8 lg:grid-cols-3">
+          {items.map(({ to, name, description, icon: Icon, channel }) => (
+            <li key={to}>
+              <Link to={to as any} className="group/item flex items-start gap-4">
+                <span className="grid h-12 w-12 shrink-0 place-items-center rounded-md border border-foreground/15 bg-white/[0.03] text-gold transition-colors group-hover/item:border-gold/60">
+                  <Icon className="h-5 w-5" strokeWidth={1.75} />
+                </span>
+                <span className="min-w-0">
+                  <span className="block text-base font-bold leading-snug tracking-normal text-foreground transition-colors group-hover/item:text-gold">
+                    {name}
+                    {channel && (
+                      <>
+                        {" "}
+                        <span className="whitespace-nowrap">({channel})</span>
+                      </>
+                    )}
+                  </span>
+                  <span className="mt-1.5 block text-sm font-normal leading-relaxed tracking-normal text-foreground/60">
+                    {description}
+                  </span>
+                </span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
   );
 }

@@ -22,6 +22,7 @@ import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ResultsIndexRouteImport } from './routes/results.index'
 import { Route as ResultsHoangDieuCpaRouteImport } from './routes/results.hoang-dieu-cpa'
+import { Route as ResultsNuborrowRouteImport } from './routes/results.nuborrow'
 import { Route as ResultsMybooklyRouteImport } from './routes/results.mybookly'
 import { Route as ResultsStreamlineAccountingRouteImport } from './routes/results.streamline-accounting'
 import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t-ledger-accounting'
@@ -98,6 +99,11 @@ const ResultsHoangDieuCpaRoute = ResultsHoangDieuCpaRouteImport.update({
   path: '/results/hoang-dieu-cpa',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ResultsNuborrowRoute = ResultsNuborrowRouteImport.update({
+  id: '/results/nuborrow',
+  path: '/results/nuborrow',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ResultsMybooklyRoute = ResultsMybooklyRouteImport.update({
   id: '/results/mybookly',
   path: '/results/mybookly',
@@ -163,6 +169,7 @@ export interface FileRoutesByFullPath {
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
+  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
@@ -188,6 +195,7 @@ export interface FileRoutesByTo {
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
+  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
@@ -214,6 +222,7 @@ export interface FileRoutesById {
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
+  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
@@ -241,6 +250,7 @@ export interface FileRouteTypes {
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
+    | '/results/nuborrow'
     | '/results/mybookly'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
@@ -266,6 +276,7 @@ export interface FileRouteTypes {
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
+    | '/results/nuborrow'
     | '/results/mybookly'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
@@ -291,6 +302,7 @@ export interface FileRouteTypes {
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
+    | '/results/nuborrow'
     | '/results/mybookly'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
@@ -317,6 +329,7 @@ export interface RootRouteChildren {
   AuthorShaunKaushalRoute: typeof AuthorShaunKaushalRoute
   BlogSlugRoute: typeof BlogSlugRoute
   ResultsHoangDieuCpaRoute: typeof ResultsHoangDieuCpaRoute
+  ResultsNuborrowRoute: typeof ResultsNuborrowRoute
   ResultsMybooklyRoute: typeof ResultsMybooklyRoute
   ResultsStreamlineAccountingRoute: typeof ResultsStreamlineAccountingRoute
   ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
@@ -424,6 +437,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResultsHoangDieuCpaRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/results/nuborrow': {
+      id: '/results/nuborrow'
+      path: '/results/nuborrow'
+      fullPath: '/results/nuborrow'
+      preLoaderRoute: typeof ResultsNuborrowRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/results/mybookly': {
       id: '/results/mybookly'
       path: '/results/mybookly'
@@ -509,6 +529,7 @@ const rootRouteChildren: RootRouteChildren = {
   AuthorShaunKaushalRoute: AuthorShaunKaushalRoute,
   BlogSlugRoute: BlogSlugRoute,
   ResultsHoangDieuCpaRoute: ResultsHoangDieuCpaRoute,
+  ResultsNuborrowRoute: ResultsNuborrowRoute,
   ResultsMybooklyRoute: ResultsMybooklyRoute,
   ResultsStreamlineAccountingRoute: ResultsStreamlineAccountingRoute,
   ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,

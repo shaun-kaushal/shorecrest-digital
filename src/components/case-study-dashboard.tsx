@@ -16,6 +16,8 @@ export function CaseStudyDashboard({
   funnel,
   sourceNote,
   footnote,
+  funnelTitle = "From ad to signed client",
+  showRates = true,
 }: {
   initials: string;
   /** Optional client headshot shown in place of the initials. */
@@ -28,6 +30,10 @@ export function CaseStudyDashboard({
   sourceNote: string;
   /** Optional caveat shown under the funnel, above the source note. */
   footnote?: string;
+  /** Heading above the bars. Defaults to the ad-to-client funnel. */
+  funnelTitle?: string;
+  /** Show step-to-step conversion rates. Turn off when bars aren't a funnel. */
+  showRates?: boolean;
 }) {
   return (
     <div className="bg-white p-5 text-left text-[#142442] sm:p-8">
@@ -80,12 +86,12 @@ export function CaseStudyDashboard({
 
       <div className="mt-6">
         <p className="text-xs font-bold text-[#142442]/60">
-          From ad to signed client
+          {funnelTitle}
         </p>
         <ol className="mt-3 space-y-2.5">
           {funnel.map((f, i) => {
             const prev = funnel[i - 1];
-            const rate = prev ? ((f.value / prev.value) * 100).toFixed(1) : null;
+            const rate = showRates && prev ? ((f.value / prev.value) * 100).toFixed(1) : null;
             const last = i === funnel.length - 1;
             return (
               <li key={f.label} className="flex items-center gap-3">
@@ -120,7 +126,8 @@ export function CaseStudyDashboard({
           </p>
         )}
         <p className={`${footnote ? "mt-1.5" : "mt-4"} text-[11px] text-[#142442]/45`}>
-          {sourceNote} Percentages show conversion from the step above.
+          {sourceNote}
+          {showRates && " Percentages show conversion from the step above."}
         </p>
       </div>
     </div>
