@@ -176,14 +176,14 @@ function FacebookAdsPage() {
         lede="Most business owners don’t search for a new accountant until something goes wrong with the IRS or the CRA. We put your firm in front of them on Facebook and Instagram first, with offers built around the clients you want and every lead screened before it reaches your calendar."
         badges={["Facebook & Instagram Ads", "Lead Screening", "Fast Follow-Up"]}
         image={{
-          src: "/danny-mybookly.webp",
-          alt: "Danny K., Managing Director at MyBookly Accounting",
-          width: 640,
-          height: 853,
-          caption: "MyBookly Accounting",
-          subcaption: "Danny K., Managing Director",
-          stat: "3x",
-          statLabel: "More business clients",
+          src: "/wajahat-t-ledger.webp",
+          alt: "Wajahat Ajmal, Owner of T-Ledger Accounting",
+          width: 300,
+          height: 300,
+          caption: "T-Ledger Accounting",
+          subcaption: "Wajahat Ajmal, Owner",
+          stat: "4.1x",
+          statLabel: "Return on ad spend",
         }}
       />
       <FirmStrip />

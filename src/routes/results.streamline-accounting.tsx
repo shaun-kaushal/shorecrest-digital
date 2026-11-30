@@ -1,4 +1,5 @@
 import { WistiaVideo } from "@/components/wistia-video";
+import { StatPills } from "@/components/stat-pills";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
@@ -39,8 +40,15 @@ function StreamlineAccountingCaseStudy() {
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
             The firm signed 7 new clients from Google Ads in 90 days.
           </p>
+          <StatPills
+            stats={[
+              { value: "3.9x", label: "return in 90 days" },
+              { value: "11", label: "booked consultations" },
+              { value: "7", label: "new clients signed" },
+            ]}
+          />
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
-            <WistiaVideo id="wbffqd0ol3" bare />
+            <WistiaVideo id="uy87vozatn" bare />
           </div>
         </div>
       </section>

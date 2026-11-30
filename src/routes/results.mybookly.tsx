@@ -1,4 +1,5 @@
 import { WistiaVideo } from "@/components/wistia-video";
+import { StatPills } from "@/components/stat-pills";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
@@ -41,8 +42,15 @@ function MyBooklyCaseStudy() {
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
             The firm signed 18 new clients from Google Ads and SEO in 90 days.
           </p>
+          <StatPills
+            stats={[
+              { value: "4.2x", label: "return in 90 days" },
+              { value: "33", label: "booked consultations" },
+              { value: "18", label: "new clients signed" },
+            ]}
+          />
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
-            <WistiaVideo id="09frwxmrwx" bare />
+            <WistiaVideo id="acjcrsg5cy" bare />
           </div>
         </div>
       </section>

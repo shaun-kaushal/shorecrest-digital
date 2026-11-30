@@ -1,7 +1,8 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
-import { CaseStudyDashboard } from "@/components/case-study-dashboard";
+import { WistiaVideo } from "@/components/wistia-video";
+import { StatPills } from "@/components/stat-pills";
 import wajahat from "@/assets/wajahat-t-ledger.webp";
 
 /*
@@ -9,22 +10,19 @@ import wajahat from "@/assets/wajahat-t-ledger.webp";
  *
  * Results cover August 29 to November 26, 2026. Lead, booking and client
  * figures come from T-Ledger's GoHighLevel account; ad spend comes from the
- * T-Ledgers CAD Meta ad account. The 3.6x return and 11 Facebook-sourced
+ * T-Ledgers CAD Meta ad account. The 4.1x return and 11 Facebook-sourced
  * clients are Shorecrest's own attribution figures.
  */
-
-/** Set to an image path (e.g. "/t-ledger-case-study.webp") to replace the hero placeholder until the video testimonial is ready. */
-const HERO_IMAGE: string | null = null;
 
 export const Route = createFileRoute("/results/t-ledger-accounting")({
   head: () =>
     pageHead({
       title: "T-Ledger Accounting Case Study | Shorecrest Digital",
       description:
-        "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality and saw a 3.6x return in 90 days from Facebook ads, signing 11 new clients.",
+        "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality and saw a 4.1x return in 90 days from Facebook ads, signing 11 new clients.",
       path: "/results/t-ledger-accounting",
       ogTitle:
-        "T-Ledger Accounting Case Study: 3.6x Return in 90 Days From Facebook Ads | Shorecrest Digital",
+        "T-Ledger Accounting Case Study: 4.1x Return in 90 Days From Facebook Ads | Shorecrest Digital",
       type: "article",
     }),
   component: TLedgerCaseStudy,
@@ -45,40 +43,21 @@ function TLedgerCaseStudy() {
         <div className="mx-auto max-w-5xl px-6">
           <p className="eyebrow">Case Study: T-Ledger Accounting</p>
           <h1 className="mt-5 text-4xl leading-tight sm:text-5xl">
-            Tax Firm Sees A <span className="text-gold">3.6x Return</span> In
+            Tax Firm Sees A <span className="text-gold">4.1x Return</span> In
             90 Days From Facebook Ads
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
             The firm signed 11 new clients from Facebook ads in 90 days.
           </p>
-          <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold text-left shadow-2xl shadow-black/50">
-            {/* Video testimonial goes here once it's recorded. */}
-            {HERO_IMAGE ? (
-              <img
-                src={HERO_IMAGE}
-                alt="T-Ledger Accounting case study"
-                className="aspect-video w-full object-cover"
-              />
-            ) : (
-              <CaseStudyDashboard
-                initials="TL"
-                photo={{ src: wajahat, alt: "Wajahat, owner of T-Ledger Accounting" }}
-                firm="T-Ledger Accounting"
-                channel="Facebook & Instagram Ads"
-                period="Aug 29 to Nov 26, 2026 · 90 days"
-                kpis={[
-                  { value: "3.6x", label: "Return on ad spend" },
-                  { value: "11", label: "New clients signed (in 7 days)" },
-                  { value: "45", label: "Booked consultations" },
-                ]}
-                funnel={[
-                  { label: "Booked consultations", value: 45, width: 100 },
-                  { label: "New clients signed (in 7 days)", value: 11, width: 55 },
-                ]}
-                footnote="Some prospects closed in later weeks or months depending on their circumstances."
-                sourceNote="Consultations and clients from T-Ledger’s CRM."
-              />
-            )}
+          <StatPills
+            stats={[
+              { value: "4.1x", label: "return on ad spend" },
+              { value: "45", label: "booked consultations" },
+              { value: "11", label: "new clients signed" },
+            ]}
+          />
+          <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
+            <WistiaVideo id="61qm9i2stv" bare />
           </div>
         </div>
       </section>
@@ -105,25 +84,50 @@ function TLedgerCaseStudy() {
             with business owners who actually wanted to talk.
           </p>
 
-          {/* Table of contents */}
-          <nav className="mt-10 max-w-sm rounded-lg bg-gold-soft/60 p-5">
-            <p className="font-display text-sm font-semibold">
-              Table of Contents
-            </p>
-            <ul className="mt-3 space-y-2">
-              {toc.map((item) => (
-                <li key={item.id}>
-                  <a
-                    href={`#${item.id}`}
-                    className="flex items-center gap-2 text-base font-medium text-cream-foreground/80 transition-colors hover:text-cream-foreground"
-                  >
-                    <Check className="h-3.5 w-3.5 text-cream-foreground" />
-                    {item.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
-          </nav>
+          {/* TOC + Quote */}
+          <div className="mt-10 grid gap-6 sm:grid-cols-[260px_1fr]">
+            <nav className="rounded-lg bg-gold-soft/60 p-5">
+              <p className="font-display text-sm font-semibold">
+                Table of Contents
+              </p>
+              <ul className="mt-3 space-y-2">
+                {toc.map((item) => (
+                  <li key={item.id}>
+                    <a
+                      href={`#${item.id}`}
+                      className="flex items-center gap-2 text-base font-medium text-cream-foreground/80 transition-colors hover:text-cream-foreground"
+                    >
+                      <Check className="h-3.5 w-3.5 text-cream-foreground" />
+                      {item.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </nav>
+            <blockquote className="rounded-lg bg-cream-foreground/5 p-6">
+              <p className="text-base italic leading-relaxed text-cream-foreground/80">
+                "Our sales have gone 4x since I brought Shaun on board. Once he
+                learned how our firm works, he adjusted the campaigns and we
+                started seeing tangible results. November was one of our
+                highest revenue months. Things are moving in the right
+                direction."
+              </p>
+              <footer className="mt-4 flex items-center gap-3">
+                <img
+                  src={wajahat}
+                  alt="Wajahat Ajmal"
+                  width={36}
+                  height={36}
+                  loading="lazy"
+                  decoding="async"
+                  className="h-9 w-9 rounded-full object-cover"
+                />
+                <p className="text-xs font-semibold text-cream-foreground/70">
+                  Wajahat Ajmal, Owner @ T-Ledger Accounting
+                </p>
+              </footer>
+            </blockquote>
+          </div>
 
           {/* The Challenge */}
           <h3 id="challenge" className="mt-16 scroll-mt-28 text-3xl sm:text-4xl">
@@ -225,7 +229,7 @@ function TLedgerCaseStudy() {
               booking rate for leads that started with a tap on an ad.
             </p>
             <p>
-              11 of those leads became new clients in the same period, a 3.6x
+              11 of those leads became new clients in the same period, a 4.1x
               return on what the firm spent on Meta.
             </p>
             <p>
