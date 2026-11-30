@@ -75,7 +75,7 @@ function StrategyCallPage() {
             <div className="mt-10 flex items-start gap-4 rounded-lg border border-border bg-navy p-6">
               <img
                 src={shaun}
-                alt="Shaun Kaushal, Founder of Shorecrest Digital"
+                alt="Shaun Kaushal, Growth Partner at Shorecrest Digital"
                 width={56}
                 height={56}
                 className="aspect-square h-14 w-14 shrink-0 rounded-full border border-gold/40 object-cover object-center"
@@ -108,7 +108,7 @@ function StrategyCallPage() {
 
           </div>
 
-          {/* Right column — lead form */}
+          {/* Right column: lead form */}
           <div className="min-w-0 overflow-hidden">
             <iframe
               src="https://api.leadconnectorhq.com/widget/form/IzL86lDaqnrCCpB7ZGhO"

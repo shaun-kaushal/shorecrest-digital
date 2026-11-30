@@ -831,7 +831,7 @@ export function BookCall({
         <div className="rounded-[14px] bg-[#fbf8f2] p-8 text-center text-cream-foreground shadow-[10px_10px_0_0_var(--color-gold)] sm:p-10">
           <img
             src={shaun}
-            alt="Shaun Kaushal, Founder of Shorecrest Digital"
+            alt="Shaun Kaushal, Growth Partner at Shorecrest Digital"
             width={96}
             height={96}
             loading="lazy"

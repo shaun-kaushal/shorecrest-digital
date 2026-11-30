@@ -54,7 +54,7 @@ function About() {
           <div className="aspect-[4/5] max-h-[360px] overflow-hidden rounded-lg">
             <img
               src={shaun}
-              alt="Shaun Kaushal, Founder of Shorecrest Digital"
+              alt="Shaun Kaushal, Growth Partner at Shorecrest Digital"
               width={720}
               height={1280}
               className="h-full w-full object-cover object-center"
@@ -63,9 +63,9 @@ function About() {
           <div>
             <h2 className="text-4xl leading-snug">Meet Shaun Kaushal</h2>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-              An Ex-Intuit employee, Shaun founded Shorecrest Digital after
+              Shaun started Shorecrest Digital after
               seeing how many capable firms relied entirely on referrals and
-              word of mouth. He has worked with accounting firms of all sizes —
+              word of mouth. He has worked with accounting firms of all sizes,
               from those generating $500k+ per year to $20M per year. The work
               is straightforward: define the firm's positioning, build authority
               where business owners are already looking, and engineer
@@ -73,12 +73,12 @@ function About() {
             </p>
             <p className="mt-4 text-base leading-relaxed text-muted-foreground">
               Firms we partner with typically see a measurable lift in qualified
-              consultations within the first 90 days — not because of more
+              consultations within the first 90 days. Not because of more
               traffic, but because the right people are the ones booking.
             </p>
             <p className="mt-6 font-display text-lg text-gold">Shaun Kaushal</p>
             <p className="text-base text-muted-foreground">
-              Founder, Shorecrest Digital
+              Growth Partner @ Shorecrest Digital
             </p>
           </div>
         </div>
@@ -104,7 +104,7 @@ function About() {
         <div className="mx-auto max-w-2xl px-6 text-center">
           <h2 className="text-4xl">Let's work together</h2>
           <p className="mt-4 text-base text-cream-foreground/75">
-            Book a free 30-minute strategy session. No sales pitch — just a
+            Book a free 30-minute strategy session. No sales pitch, just a
             walkthrough of what a Firm Growth System would look like for your
             firm.
           </p>

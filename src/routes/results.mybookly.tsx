@@ -236,7 +236,7 @@ function MyBooklyCaseStudy() {
             aligned with the services and expertise MyBookly specializes in.
           </p>
           <p className="mt-4 text-base leading-relaxed text-cream-foreground/70">
-            Within five months, that return grew to 1411.92% — a predictable
+            Within five months, that return grew to 1411.92%, creating a predictable
             engine that now delivers new client inquiries every single week.
           </p>
 

@@ -80,9 +80,9 @@ const reasons = [
     body: "We only work with Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada, so nothing has to be translated from another industry.",
   },
   {
-    title: "Built by an ex-Intuit marketer",
+    title: "Built around firm owners",
     icon: "star",
-    body: "Our founder is ex-Intuit, so we understand how firm owners think, buy and choose who to trust.",
+    body: "Shaun comes from a family of accountants and has spent years talking with firm owners about how they think, buy and choose who to trust.",
   },
   {
     title: "Every lead is screened",
@@ -544,12 +544,12 @@ function Home() {
         </div>
       </section>
 
-      {/* Founder */}
+      {/* Message from Shaun */}
       <section className="bg-navy py-[104px]">
         <div className="mx-auto grid max-w-[1120px] items-center gap-10 px-6 md:grid-cols-[1fr_340px] md:gap-16">
           <div>
             <p className="text-sm font-bold text-gold">
-              A message from our founder
+              A message from Shaun
             </p>
             <h2 className="mt-3 text-[clamp(30px,4vw,46px)] leading-[1.15]">
               Most marketing agencies miss the mark with accounting firms
@@ -560,7 +560,7 @@ function Home() {
             </p>
             <div className="mt-4 space-y-4 text-[16.5px] leading-relaxed text-muted-foreground">
               <p>
-                I founded Shorecrest Digital after seeing how many capable firms
+                I started Shorecrest Digital after seeing how many capable firms
                 relied entirely on referrals and word of mouth. Most agencies
                 don’t specialize in accounting, so they don’t understand how
                 firm owners buy or which clients are actually worth keeping.

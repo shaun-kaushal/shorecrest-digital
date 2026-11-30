@@ -17,7 +17,7 @@ export const Route = createFileRoute("/author/shaun-kaushal")({
     pageHead({
       title: "Shaun Kaushal, Author | Shorecrest Digital",
       description:
-        "Shaun Kaushal is the founder of Shorecrest Digital and writes about marketing and client acquisition for tax, CPA and accounting firms.",
+        "Shaun Kaushal is the Growth Partner at Shorecrest Digital and writes about marketing and client acquisition for tax, CPA and accounting firms.",
       path: AUTHOR.path,
       jsonLd: {
         "@type": "Person",
@@ -25,7 +25,7 @@ export const Route = createFileRoute("/author/shaun-kaushal")({
         name: AUTHOR.name,
         url: absUrl(AUTHOR.path),
         image: absUrl(shaun),
-        jobTitle: "Founder",
+        jobTitle: "Growth Partner",
         worksFor: {
           "@type": "Organization",
           name: "Shorecrest Digital",
@@ -58,10 +58,10 @@ function AuthorPage() {
               {AUTHOR.role}
             </p>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
-              Shaun Kaushal is the founder of Shorecrest Digital, where he helps
+              Shaun Kaushal is the Growth Partner at Shorecrest Digital, where he helps
               Enrolled Agents, tax firms, CPA firms and accounting firms across
-              the US and Canada attract the right clients. He’s ex-Intuit and
-              has spent his career in growth marketing and client success, and
+              the US and Canada attract the right clients. He has spent
+              his career in growth marketing and client success, and
               he writes about what actually brings accounting firms qualified
               consultations: positioning, offers, paid ads, SEO and AI search.
             </p>

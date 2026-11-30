@@ -49,7 +49,7 @@ export interface BlogPost {
 export const AUTHOR = {
   name: "Shaun Kaushal",
   path: "/author/shaun-kaushal",
-  role: "Founder, Shorecrest Digital",
+  role: "Growth Partner @ Shorecrest Digital",
 } as const;
 
 /** "The 5% vs. the 95%" -> "the-5-vs-the-95" (used for heading anchors). */

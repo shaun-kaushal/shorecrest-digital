@@ -21,7 +21,7 @@ const caseStudies = [
     label: "MyBookly Accounting",
     date: "Case Study",
     excerpt:
-      "By focusing on Google and niching down the client's services, we targeted hyper-specific, high-intent keywords — boosting both retention and revenue.",
+      "By focusing on Google and niching down the client's services, we targeted hyper-specific, high-intent keywords, boosting both retention and revenue.",
     image: "https://i.ytimg.com/vi/P5RH9VKUylc/maxresdefault.jpg",
     imageAlt: "MyBookly case study video testimonial",
   },
@@ -31,7 +31,7 @@ const caseStudies = [
     label: "Streamline Accounting",
     date: "Case Study",
     excerpt:
-      "A closer look at the marketing strategy Shorecrest Digital developed for Streamline Accounting — from positioning to a Google-first growth plan.",
+      "A closer look at the marketing strategy Shorecrest Digital developed for Streamline Accounting, from positioning to a Google-first growth plan.",
     image: "https://i.ytimg.com/vi/GRNci0AO4ZQ/maxresdefault.jpg",
     imageAlt: "Streamline Accounting video testimonial",
   },
@@ -55,6 +55,16 @@ const caseStudies = [
     image: "/hoang-dieu-case-study.webp",
     imageAlt: "Hoang Dieu CPA case study",
   },
+  {
+    to: "/results/nuborrow",
+    title: "Nuborrow Case Study",
+    label: "Nuborrow",
+    date: "Case Study",
+    excerpt:
+      "How a Canadian mortgage brokerage turned a $40,000 per month Google Ads budget into 449 leads in a single month at about $70 per lead.",
+    image: "/nuborrow-case-study.webp",
+    imageAlt: "Nuborrow case study",
+  },
 ];
 
 function ResultsIndex() {
@@ -67,7 +77,7 @@ function ResultsIndex() {
             Results we've generated for our clients
           </h1>
           <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground">
-            Real case studies from accounting, bookkeeping, and tax firms — the
+            Real case studies from accounting, bookkeeping, and tax firms: the
             strategies we used and the returns they generated.
           </p>
         </div>
