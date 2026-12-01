@@ -74,6 +74,14 @@ export const Route = createFileRoute("/blog/$slug")({
           publisher: { "@id": "https://shorecrest.co/#organization" },
           mainEntityOfPage: absUrl(path),
         },
+        {
+          "@type": "BreadcrumbList",
+          itemListElement: [
+            { "@type": "ListItem", position: 1, name: "Home", item: absUrl("/") },
+            { "@type": "ListItem", position: 2, name: "Blog", item: absUrl("/blog") },
+            { "@type": "ListItem", position: 3, name: post.title, item: absUrl(path) },
+          ],
+        },
         ...(faq && faq.type === "faq" ? [faqJsonLd(faq.items)] : []),
       ],
     });
@@ -328,6 +336,12 @@ function TableOfContents({
   );
 }
 
+/** "October 30, 2026" -> "Oct 30, 2026" */
+function shortDate(date: string) {
+  const [month = "", ...rest] = date.split(" ");
+  return `${month.slice(0, 3)} ${rest.join(" ")}`;
+}
+
 function SummaryCard({ post }: { post: BlogPost }) {
   return (
     <aside className="rounded-lg border border-cream-foreground/15 border-l-4 border-l-[#a8823a] bg-[#fbf8f2] p-6 sm:p-7">
@@ -383,23 +397,64 @@ function BlogArticle() {
           aria-hidden="true"
         />
         <div className="relative mx-auto max-w-4xl px-6 pt-[168px] pb-24 text-center">
-          <p className="eyebrow">{post.tag}</p>
-          <h1 className="mx-auto mt-4 max-w-2xl text-3xl sm:text-4xl">
+          <nav aria-label="Breadcrumb">
+            <ol className="flex flex-wrap items-center justify-center gap-x-2 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
+              <li>
+                <Link
+                  to="/"
+                  className="underline decoration-muted-foreground/50 underline-offset-4 transition-colors hover:text-gold"
+                >
+                  Home
+                </Link>
+              </li>
+              <li aria-hidden="true" className="text-muted-foreground/50">
+                /
+              </li>
+              <li>
+                <Link
+                  to="/blog"
+                  className="underline decoration-muted-foreground/50 underline-offset-4 transition-colors hover:text-gold"
+                >
+                  Blog
+                </Link>
+              </li>
+              <li aria-hidden="true" className="text-muted-foreground/50">
+                /
+              </li>
+              <li aria-current="page" className="text-gold">
+                {post.tag}
+              </li>
+            </ol>
+          </nav>
+          <h1 className="mx-auto mt-5 max-w-3xl text-3xl sm:text-4xl">
             {post.title}
           </h1>
-          <span
-            className="mx-auto mt-5 block h-px w-10 bg-gold/70"
-            aria-hidden="true"
-          />
-          <p className="mt-5 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
-            Posted on {post.date} by{" "}
+          <p className="mx-auto mt-5 max-w-2xl text-base leading-relaxed text-muted-foreground sm:text-lg">
+            {post.excerpt}
+          </p>
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-x-5 gap-y-3 text-sm text-muted-foreground">
             <Link
               to="/author/shaun-kaushal"
-              className="text-gold hover:underline"
+              className="group flex items-center gap-3"
             >
-              {AUTHOR.name}
+              <img
+                src={shaun}
+                alt=""
+                width={40}
+                height={40}
+                className="h-10 w-10 rounded-full border-2 border-gold object-cover object-center"
+              />
+              <span className="font-semibold text-foreground underline decoration-gold/60 underline-offset-4 transition-colors group-hover:text-gold">
+                {AUTHOR.name}
+              </span>
             </Link>
-          </p>
+            <span className="hidden h-5 w-px bg-muted-foreground/30 sm:block" aria-hidden="true" />
+            <time dateTime={new Date(post.date).toISOString().slice(0, 10)}>
+              {shortDate(post.date)}
+            </time>
+            <span className="hidden h-5 w-px bg-muted-foreground/30 sm:block" aria-hidden="true" />
+            <span>{readingTime(post)} min read</span>
+          </div>
         </div>
       </section>
 
