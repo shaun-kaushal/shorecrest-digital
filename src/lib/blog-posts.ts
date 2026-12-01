@@ -86,6 +86,1283 @@ export function readingTime(post: BlogPost) {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-local-services-ads-accounting-firms",
+    tag: "Google Ads",
+    title: "Google Local Services Ads for Accounting Firms: Worth It?",
+    date: "March 19, 2027",
+    excerpt:
+      "Local Services Ads put your firm at the top of Google with a Google Screened badge, and you pay per lead instead of per click. Here's how they work for tax and accounting firms, who qualifies, and when they're worth it.",
+    metaTitle: "Google Local Services Ads for Accounting Firms",
+    metaDescription:
+      "Are Google Local Services Ads worth it for accounting and tax firms? How they work, how firms qualify for Google Screened, what they cost and when to use them.",
+    image: "/blog-google-local-services-ads-accounting-firms.webp",
+    imageAlt: "Google Local Services Ads for accounting firms: worth it?",
+    summary: [
+      "Local Services Ads show at the top of Google with a Google Screened badge, and you pay for leads instead of clicks.",
+      "Tax professionals qualify under the financial planning category, with business, owner and license checks. Reviews matter a lot for where you show up.",
+      "They work best for US firms with strong reviews and someone who answers the phone live. Pair them with a small, specific Search campaign.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Google Local Services Ads can be worth it for accounting and tax firms in the US that already have strong reviews and someone who answers the phone live. You pay per lead instead of per click, and your firm shows at the top of Google with a Google Screened badge. If your reviews are thin or calls go to voicemail, fix that first.",
+      },
+      {
+        type: "p",
+        text: "I get asked about these a lot, so here's an honest look at how they work, how firms qualify and when I'd use them.",
+      },
+      { type: "h2", text: "What are Local Services Ads?" },
+      {
+        type: "p",
+        text: "Local Services Ads, or LSAs, are the ads at the very top of some Google searches that show a business name, rating, review count and a badge. For professional services like tax and financial planning, that badge is called Google Screened.",
+      },
+      {
+        type: "p",
+        text: "The big difference from regular Google Search ads is how you pay. With Search ads, you pay when someone clicks. With LSAs, you pay when someone contacts you through the ad, usually a phone call or message. You set a budget, and Google shows your ad to people searching in your area for the services you've selected.",
+      },
+      { type: "h2", text: "How tax firms qualify for Google Screened" },
+      {
+        type: "p",
+        text: "Tax professionals fall under Google's financial planning category, which includes a tax specialist option. According to Google, Screened financial planning businesses, including tax specialists, have to pass:",
+      },
+      {
+        type: "list",
+        items: [
+          "A business-level background check.",
+          "A background check on the business owner.",
+          "A license check and a background check for each professional in the business.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Requirements vary by category and location and change over time, so check Google's current screening and verification page before you apply. Have your licenses, business registration and owner details ready so the process doesn't stall halfway.",
+      },
+      {
+        type: "p",
+        text: "For Canadian firms: Local Services Ads do run in parts of Canada, but availability depends on the category. Check whether tax or financial planning services are available in your area before you build a plan around them.",
+      },
+      { type: "h2", text: "Why reviews matter so much" },
+      {
+        type: "p",
+        text: "Your star rating and review count show right in the ad, and they affect how often Google shows you compared to other firms. A firm with 8 reviews is going to have a hard time against one with 150.",
+      },
+      {
+        type: "p",
+        text: "So before you spend on LSAs, get a steady review process in place. Ask every client the same way, right after their return is accepted or their books are closed, with a direct link. Don't only ask the happy ones. Google's rules don't allow that, and it's not worth the risk.",
+      },
+      { type: "h2", text: "LSAs vs. Google Search ads" },
+      {
+        type: "table",
+        head: ["", "Local Services Ads", "Google Search ads"],
+        rows: [
+          ["How you pay", "Per lead", "Per click"],
+          ["Control", "Choose services and areas; Google matches searches", "Choose your exact keywords"],
+          ["Where people land", "Usually a direct call or message", "Your landing page"],
+          ["Screening leads", "Little built in; your phone process does the work", "A survey on your landing page can screen first"],
+          ["Biggest factor", "Reviews and responsiveness", "Keywords, ads and landing page"],
+          ["Availability", "Mainly US; check Canada by category", "US and Canada"],
+        ],
+      },
+      {
+        type: "p",
+        text: "The trade-off is control. LSAs are simpler and you don't pay for clicks that go nowhere, but you can't pick keywords, and a lot of the leads will be personal tax shoppers calling around for a price. Search ads take more work, but you can go after specific, higher-value services and screen people on your landing page.",
+      },
+      {
+        type: "p",
+        text: "Google does let you dispute leads that aren't valid, like spam or a service you don't offer. The rules for what counts change from time to time, so check the current policy.",
+      },
+      { type: "h2", text: "When LSAs make sense for your firm" },
+      { type: "p", text: "From my experience, LSAs work best for firms that have:" },
+      {
+        type: "olist",
+        items: [
+          ["A strong review profile.", "Plenty of recent reviews and a good rating."],
+          [
+            "Someone answering the phone live.",
+            "LSA leads are mostly calls. If they go to voicemail, they call the next firm.",
+          ],
+          [
+            "A focused service area.",
+            "One or two markets you can actually serve well.",
+          ],
+          [
+            "Services that fit local searches.",
+            "Tax preparation and local accounting work fit well. Specialized advisory work usually fits better on Search.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "If that's you, the setup I like is LSAs to catch local, ready-to-hire searches, plus a small, specific Search campaign for the higher-value work: business tax, catch-up bookkeeping or IRS notices. LSAs bring in volume, and Search brings in the clients worth more.",
+      },
+      { type: "h2", text: "How to judge if it's working" },
+      {
+        type: "p",
+        text: "Same rule as every other channel. Leads are a vanity metric. A firm that gets 10 LSA calls and signs nobody hasn't won anything. A firm that gets three calls and signs two monthly clients has.",
+      },
+      {
+        type: "list",
+        items: [
+          "Track every LSA lead and whether it became a consultation.",
+          "Track how many signed, and what they're worth per year.",
+          "Divide your LSA spend by signed clients to get your real cost per client.",
+          "Compare that to your other channels every month.",
+        ],
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "How much do Local Services Ads cost for accountants?",
+            "You pay per lead rather than per click. The cost per lead depends on your market and category, so check the estimate Google shows when you set up your account.",
+          ],
+          [
+            "Can CPA firms use Local Services Ads?",
+            "Tax professionals can apply under Google's financial planning category, which includes a tax specialist option. Eligibility depends on your services and location.",
+          ],
+          [
+            "Are Local Services Ads available in Canada for accounting firms?",
+            "LSAs run in parts of Canada, but availability depends on the category. Check whether tax or financial planning services are offered in your area.",
+          ],
+          [
+            "Should I run LSAs or Google Search ads?",
+            "If you have strong reviews and answer calls live, LSAs are worth testing. For specific, higher-value services, Search ads give you more control. Many firms run both.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Not sure if LSAs fit your firm?",
+        text: "Book a call and I'll look at your reviews, your market and how you handle incoming calls, and tell you honestly whether Local Services Ads, Search ads or both make sense for your firm, and what to fix before you spend anything.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "review-gating-accounting-firms",
+    tag: "SEO/AEO",
+    title: "Review Gating: The Review Tactic That Can Get Your Firm Penalized",
+    date: "March 5, 2027",
+    excerpt:
+      "Some review tools send happy clients to Google and unhappy ones to a private form. That's review gating, and both Google and the FTC say don't do it. Here's how to check your setup and get more reviews the right way.",
+    metaTitle: "Review Gating: What Accounting Firms Need to Know",
+    metaDescription:
+      "Review gating means only asking happy clients for Google reviews. Google prohibits it and the FTC warns against it. Here's how to check and fix your setup.",
+    image: "/blog-review-gating-accounting-firms.webp",
+    imageAlt: "Review gating: the Google review tactic that can get your firm penalized",
+    summary: [
+      "Review gating means asking only happy clients for reviews, or sending unhappy ones to a private form instead of Google.",
+      "Google's policy prohibits selectively soliciting positive reviews, and the FTC tells businesses not to ask only customers they think will be positive.",
+      "Ask every client the same way, at the right moment, and respond to every review without revealing client information.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Review gating is when a firm only asks happy clients for Google reviews, or uses a survey to send unhappy clients to a private feedback form and happy ones to Google. Google's review policy prohibits it, and the FTC tells businesses not to do it either. If your review tool works this way, it's worth fixing now.",
+      },
+      {
+        type: "p",
+        text: "I'm bringing this up because I've seen it set up in firms that had no idea. A software provider or agency turned it on as \"reputation protection\", and the owner never looked at how it worked.",
+      },
+      { type: "h2", text: "What review gating looks like" },
+      { type: "p", text: "It usually works like this:" },
+      {
+        type: "olist",
+        items: [
+          [
+            "The client gets a text or email:",
+            "\"How was your experience? Rate us 1 to 5 stars.\"",
+          ],
+          [
+            "Clients who pick 4 or 5 stars",
+            "get a link to leave a Google review.",
+          ],
+          [
+            "Clients who pick 1 to 3 stars",
+            "get sent to a private form that only the firm sees.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The result is a public rating that only shows the good experiences. It sounds harmless, and a lot of tools still sell it as a feature. But it's exactly what the rules prohibit.",
+      },
+      { type: "h2", text: "What Google and the FTC say" },
+      {
+        type: "p",
+        text: "Google's policy for reviews on Maps and Business Profiles lists \"discouraging or prohibiting negative reviews, or selectively soliciting positive reviews from customers\" as not allowed. Google has also emailed Business Profile owners reminding them to accept all reviews, positive and negative, and not to selectively solicit positive ones.",
+      },
+      {
+        type: "p",
+        text: "If Google finds reviews that break its policies, it can remove them, and its Business Profile restrictions can include temporarily blocking new reviews or showing a warning on your profile. For a firm that took years to build its reviews, that's a real hit.",
+      },
+      {
+        type: "p",
+        text: "In the US, the FTC's guidance for businesses is direct: don't ask for reviews only from customers you think will leave positive ones. The FTC's newer rule on consumer reviews doesn't ban gating by name, but the agency has said the practice can still violate the FTC Act. And in 2025 it brought a case that, for the first time, alleged that selectively soliciting reviews from satisfied customers could be an unfair practice.",
+      },
+      {
+        type: "p",
+        text: "I'm not a lawyer, so if you're worried about your specific setup, talk to one. But the practical answer is simple: don't gate.",
+      },
+      {
+        type: "p",
+        text: "Accounting is a high-trust vertical, and there's one more reason to care. Your state board or provincial CPA body has rules against misleading advertising, and a filtered rating is hard to defend as an honest picture of your firm.",
+      },
+      { type: "h2", text: "How to check if your firm is doing it" },
+      {
+        type: "p",
+        text: "The fastest test takes five minutes. Go through your own review request as if you were a client.",
+      },
+      {
+        type: "list",
+        items: [
+          "Submit a 2-star rating. Where does it send you?",
+          "Submit a 5-star rating. Where does it send you?",
+          "If the two paths go to different places, with Google only for the happy client, that's gating.",
+        ],
+      },
+      { type: "p", text: "Then ask your software provider or agency three questions:" },
+      {
+        type: "olist",
+        items: [
+          ["Does the system filter clients by rating", "before showing a Google review link?"],
+          ["Does every client get the same review request", "no matter how they feel?"],
+          [
+            "Has the setup been reviewed",
+            "against Google's current review policy?",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "If the answers are vague, assume it's gating and change the setup.",
+      },
+      { type: "h2", text: "The right way to get more reviews" },
+      {
+        type: "p",
+        text: "The compliant version is actually simpler. Every client gets the same request, with the same direct link to your Google review form.",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask at the right moment: after the return is accepted, after a notice is resolved, or after a quarter's books are closed. That's when the value is fresh.",
+          "Make it one tap. Send your direct Google review link by text, then follow up once by email.",
+          "Ask everyone. Even clients who had a bumpy experience. Most of them will still be fair.",
+          "It's fine to reach out to an unhappy client to fix the problem. Just don't use that conversation to steer them away from leaving a review.",
+        ],
+      },
+      { type: "h2", text: "How to respond to negative reviews" },
+      {
+        type: "p",
+        text: "This is where accountants have to be extra careful. In the US, Section 7216 of the Internal Revenue Code restricts tax preparers from disclosing tax return information, and that includes defending yourself in a review reply. In Canada, your professional confidentiality rules apply the same way.",
+      },
+      {
+        type: "p",
+        text: "So keep replies short and general. Something like: \"Thank you for the feedback. We take every concern seriously, and we'd like to talk this through. Please call our office at [number].\" No details about the client's situation, their return or their fees. Write a template ahead of time so nobody responds in the heat of the moment.",
+      },
+      { type: "h2", text: "Why steady reviews beat a perfect score" },
+      {
+        type: "p",
+        text: "A perfect 5.0 rating can actually look suspicious. Google's own guidance says a mix of positive and negative feedback often feels more trustworthy to people deciding who to call.",
+      },
+      {
+        type: "p",
+        text: "So a very simple example. Five new reviews a month is 60 reviews a year. A firm with 60 recent reviews and a 4.8 rating looks far more active and believable than a competitor with 15 reviews from two years ago and a perfect 5.0. Steady, honest reviews do more for you than a filtered score ever will.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "Is review gating illegal?",
+            "It's against Google's review policy. In the US, the FTC tells businesses not to ask for reviews only from customers they expect to be positive, and has said the practice can violate the FTC Act. Talk to a lawyer about your specific situation.",
+          ],
+          [
+            "Can I still send a satisfaction survey?",
+            "Yes, as long as every client gets the same chance to leave a Google review, whatever their answer.",
+          ],
+          [
+            "Can I respond to a negative review with details of what happened?",
+            "No. Tax preparers have strict confidentiality rules. Keep replies general and invite the client to call you.",
+          ],
+          [
+            "What if my review software has gating built in?",
+            "Turn it off or change the settings so every client gets the same Google review link. If it can't be changed, switch tools.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want to know if your review setup is safe?",
+        text: "Reviews drive your Google Business Profile, your map rankings and whether people call you at all. Book a call and I'll check how your firm collects reviews, whether anything in your setup puts your profile at risk, and how to bring in more reviews the right way.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "ppc-for-accountants",
+    tag: "Google Ads",
+    title: "PPC for Accountants: Why Broad Keywords Eat Your Budget",
+    date: "February 19, 2027",
+    excerpt:
+      "Everyone's bidding on the same broad keywords. Here's how accounting firms build a Google Ads keyword strategy around specific services, avoid the payroll trap, and track signed clients instead of clicks.",
+    metaTitle: "PPC for Accountants: A Keyword Strategy That Works",
+    metaDescription:
+      "PPC for accountants works when you bid on specific services, not broad terms like CPA near me. Here's how to pick keywords, set guardrails and track clients.",
+    image: "/blog-ppc-for-accountants.webp",
+    imageAlt: "PPC for accountants: why broad keywords eat your budget",
+    summary: [
+      "Broad terms like \"CPA near me\" are huge, mostly personal tax shoppers, and spend a small budget fast.",
+      "Specific service searches like \"catch up bookkeeping\" or \"IRS audit representation\" cost more per click but bring people with a real problem to solve.",
+      "Avoid categories software companies dominate, like payroll, add negative keywords, and judge campaigns by signed clients.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "PPC for accountants works when you stop bidding on the same broad keywords as everyone else and bid on the specific services your best clients search for instead. Google Ads still works, but you have to be very particular about the keywords.",
+      },
+      {
+        type: "p",
+        text: "When I audit accounting firm accounts, the same problem shows up almost every time: a small budget spread across broad terms, with no idea which clicks turned into clients. So let's fix that.",
+      },
+      { type: "h2", text: "Why broad keywords eat your budget" },
+      {
+        type: "p",
+        text: "Terms like \"CPA near me\" and \"tax preparer near me\" look great in Keyword Planner. When I pulled US data, \"CPA near me\" averaged about 90,500 searches a month, and \"tax preparer near me\" spiked into the hundreds of thousands during tax season.",
+      },
+      {
+        type: "p",
+        text: "Here's the problem. Most of those searches are people looking for a cheap personal return. They're not the business owner with five years of messy books. And because the volume is so big, even a modest budget gets spent in a few days, mostly on clicks that were never going to become the clients you want.",
+      },
+      {
+        type: "p",
+        text: "City terms have the same issue in big metros. \"CPA Chicago\" or \"tax accountant Houston\" puts you in the same auction as every firm in the city, plus national brands. The clicks aren't always the most expensive, averaging around C$30 in my data, but you're paying for a lot of people who aren't a fit.",
+      },
+      { type: "h2", text: "What to bid on instead" },
+      {
+        type: "p",
+        text: "Specific service searches. The person searching \"catch up bookkeeping\" or \"IRS audit representation\" knows exactly what they need. There's less volume, but the intent is far stronger.",
+      },
+      {
+        type: "table",
+        head: ["Search", "Avg. US searches/mo", "Avg. CPC (CAD)"],
+        rows: [
+          ["cpa near me", "90,500", "$18"],
+          ["accountant near me", "40,500", "$16"],
+          ["catch up bookkeeping", "210", "$88"],
+          ["unfiled tax returns help", "140", "$70"],
+          ["irs audit representation", "480", "$135"],
+          ["payroll services", "9,900", "$316"],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: Google Keyword Planner, US searches, November 2025 to October 2026. My account reports costs in Canadian dollars. Your numbers will vary by market and month.",
+      },
+      {
+        type: "p",
+        text: "Notice the specific terms cost more per click. That's normal. A $90 click from someone who needs catch-up bookkeeping right now is usually worth far more than ten $16 clicks from people comparing prices on a personal return. What matters is the cost per signed client, not the cost per click.",
+      },
+      {
+        type: "p",
+        text: "Good places to look for keywords: the services you most want to sell, the problems your best clients came to you with (IRS or CRA letters, unfiled years, books that are a mess), and industries you serve, like \"bookkeeper for contractors\".",
+      },
+      { type: "h2", text: "The payroll trap" },
+      {
+        type: "p",
+        text: "Payroll is the best example of a category to stay out of. Payroll software companies bid heavily on those searches, and in my data \"payroll services\" averaged over C$300 a click. Most people searching it want software, not an accounting firm. A small firm budget doesn't last long there.",
+      },
+      {
+        type: "p",
+        text: "If you want payroll clients, sell payroll as part of a bookkeeping or monthly package, and advertise the package instead.",
+      },
+      { type: "h2", text: "How to structure a lean campaign" },
+      {
+        type: "olist",
+        items: [
+          [
+            "Two or three tightly themed ad groups.",
+            "One per service, like catch-up bookkeeping, back tax filing and IRS notices. Each ad and landing page talks about that one service.",
+          ],
+          [
+            "Phrase and exact match.",
+            "Keep broad match and Performance Max off until you have conversion data and a reason to test them.",
+          ],
+          [
+            "Negative keywords from day one.",
+            "Block \"free\", \"jobs\", \"salary\", \"course\", \"software\", \"TurboTax\" and anything else that signals someone who will never hire you. Check the search terms report weekly and keep adding.",
+          ],
+          [
+            "Turn off auto-applied recommendations.",
+            "They often add broad keywords and raise budgets for you. Review them yourself instead.",
+          ],
+          [
+            "Check your location settings.",
+            "Target people in your area, not people who are just \"interested in\" it.",
+          ],
+          [
+            "A landing page with a short survey.",
+            "Ask about the service they need and their business size so the right leads get called first.",
+          ],
+        ],
+      },
+      { type: "h2", text: "Track signed clients, not clicks" },
+      {
+        type: "p",
+        text: "A campaign that drives 1,000 clicks and no consultations is failing. A campaign that drives 50 clicks and five signed clients is working. The only way to know which one you have is to track all the way through.",
+      },
+      {
+        type: "list",
+        items: [
+          "Count calls and qualified form fills as conversions, not page views.",
+          "Ask every lead how they found you, and record it.",
+          "Connect signed clients back to the campaign that brought them, so Google learns what a real client looks like.",
+          "Review cost per signed client by campaign every month.",
+        ],
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "Do Google Ads work for accountants?",
+            "Yes, when you bid on specific services, use negative keywords and follow up with leads quickly. Broad terms on a small budget usually don't.",
+          ],
+          [
+            "How much should an accounting firm spend on Google Ads?",
+            "Enough to get consistent data on a few specific services. Work backward from what a client is worth and what you can afford to pay to sign one.",
+          ],
+          [
+            "Should accountants bid on \"near me\" keywords?",
+            "Only carefully, with strong negatives and a clear offer. In most markets, specific service terms bring better clients for the budget.",
+          ],
+          [
+            "Is PPC better than SEO for accounting firms?",
+            "PPC is faster. SEO takes longer but costs less per lead once it's built. Many firms start with PPC and add SEO over time.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want a second opinion on your Google Ads?",
+        text: "If you're spending on Google Ads and not sure which clicks turn into clients, book a call. I'll look at your keywords, search terms and tracking, and show you where the budget is going and what I'd change.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "how-to-get-bookkeeping-clients",
+    tag: "Strategy",
+    title: "How to Get Bookkeeping Clients (Without Relying on Referrals)",
+    date: "February 5, 2027",
+    excerpt:
+      "Referrals are great until they slow down. Here's how bookkeeping firms build a steady flow of monthly clients: pick a niche, package the offer, and use a few channels you can actually keep up with.",
+    metaTitle: "How to Get Bookkeeping Clients: A Practical Guide",
+    metaDescription:
+      "How to get bookkeeping clients without waiting on referrals: pick a niche, package your services, partner with CPAs and use ads once you're ready.",
+    image: "/blog-how-to-get-bookkeeping-clients.webp",
+    imageAlt: "How to get bookkeeping clients without relying on referrals",
+    summary: [
+      "Pick a niche and package your services. A clear monthly package is easier to sell and easier to refer than \"hourly bookkeeping\".",
+      "Start with low-cost channels: CPA and tax preparer partnerships, a strong Google Business Profile and LinkedIn.",
+      "Add ads once you have capacity, a clear offer and someone to call leads within minutes. Track which channel brings signed monthly clients.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "The fastest way to get bookkeeping clients is to pick a specific type of business to serve, package your services into a clear monthly offer, and put that offer in front of the people who already see those businesses: CPAs, tax preparers and the owners searching online. Once that's working, ads can speed it up.",
+      },
+      {
+        type: "p",
+        text: "And the reason this matters for bookkeeping specifically is because the real value is recurring. One monthly client is worth far more than a one-off cleanup, so the goal isn't more inquiries. It's the right ones.",
+      },
+      { type: "h2", text: "Step 1: Pick a niche" },
+      {
+        type: "p",
+        text: "\"We do bookkeeping for small businesses\" puts you up against every other bookkeeper in the country. \"We do bookkeeping for restaurants\" or \"for contractors\" makes you the obvious choice for a specific owner.",
+      },
+      { type: "p", text: "Here's a simple way to find yours:" },
+      {
+        type: "olist",
+        items: [
+          [
+            "Look at your best current clients.",
+            "Who pays on time, refers others and is easy to work with? Is there an industry pattern?",
+          ],
+          [
+            "Look for complexity.",
+            "Industries with high transaction volume, inventory, sales tax across states or provinces, or job costing need ongoing help and pay for it.",
+          ],
+          [
+            "Check that they can pay monthly.",
+            "A niche full of businesses that can't afford a monthly retainer isn't a niche, it's a hobby.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "If you already have three happy clients in the same industry, you probably have your niche. Start there.",
+      },
+      { type: "h2", text: "Step 2: Package your services" },
+      {
+        type: "p",
+        text: "Hourly bookkeeping is hard to sell. The owner doesn't know what they'll pay, so they put it off. A clear package removes that worry.",
+      },
+      {
+        type: "p",
+        text: "Most bookkeeping firms do well with two offers: a catch-up package for owners who are behind, and a monthly package to keep them current. The catch-up is often the way in. Someone's books are a mess, tax season is coming, and they need help now. Once their books are clean, the monthly package is the natural next step.",
+      },
+      {
+        type: "p",
+        text: "So a very simple example. A monthly client at $400 a month is worth $4,800 a year. If they stay three years, that's over $14,000 from one client. That's why it's worth investing to get the right ones, and why a one-off cleanup client who never converts to monthly isn't the real goal.",
+      },
+      { type: "h2", text: "Step 3: Start with low-cost channels" },
+      { type: "h3", text: "Partner with CPAs and tax preparers" },
+      {
+        type: "p",
+        text: "This is the best place to start. CPAs and tax preparers see business owners with messy books every tax season, and plenty of them don't want to do monthly bookkeeping. If you can hand them clean books at year end, you make their job easier, and they have a reason to send you clients.",
+      },
+      {
+        type: "p",
+        text: "Make it specific. Don't just say \"send me referrals\". Tell them exactly who you help, for example \"construction companies doing $500K to $3M that are behind on their books\", and make it easy to refer with a simple intro email they can forward.",
+      },
+      { type: "h3", text: "Build your Google Business Profile" },
+      {
+        type: "p",
+        text: "When someone searches for a bookkeeper in their area, your Google Business Profile is often the first thing they see. Fill it out completely, list your services and the industries you serve, and ask every client for a review in the same way. Don't only ask the happy ones; Google's rules don't allow that.",
+      },
+      { type: "h3", text: "Use LinkedIn on purpose" },
+      {
+        type: "p",
+        text: "Post about the problems your niche deals with, connect with owners in that industry, and share the occasional before-and-after story with the client's permission. Done consistently, it keeps you top of mind with the people you want to work with.",
+      },
+      { type: "h2", text: "Step 4: Add ads when you're ready" },
+      {
+        type: "p",
+        text: "Ads speed things up, but they also make any gap in your process more expensive. Before running them, make sure you have three things:",
+      },
+      {
+        type: "list",
+        items: [
+          "A clear niche and offer, so the ad says something specific.",
+          "Room for new clients, so you're not paying for leads you can't serve.",
+          "Someone who will call or text new leads within minutes, because people who fill out a form often fill out another firm's the same day.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Google ads work well on specific searches like \"catch up bookkeeping\" or \"bookkeeper for contractors\". People searching those know exactly what they need. Facebook ads work well for messaging aimed at owners who know their books are a mess but haven't started looking yet.",
+      },
+      {
+        type: "p",
+        text: "One thing to watch on Google: bookkeeping search terms can be expensive, so budget for that. When I pulled US keyword data, \"bookkeeping services for small business\" averaged close to C$90 a click. That's exactly why specific niche terms and a short qualifying survey on your form matter so much.",
+      },
+      { type: "h2", text: "Step 5: Track which channels bring monthly clients" },
+      {
+        type: "p",
+        text: "Leads are a vanity metric. What you want to know is which channel brings in clients who sign up for monthly work and stay.",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask every new lead how they found you, and write it down.",
+          "Track consultations, signed clients and monthly revenue by channel.",
+          "Note which channel brings catch-up clients that convert to monthly.",
+        ],
+      },
+      {
+        type: "p",
+        text: "After three to six months, you'll know where to put more time and money, and where to stop.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "What's the fastest way to get bookkeeping clients?",
+            "Partnerships with CPAs and tax preparers are usually the fastest low-cost channel. If you have the budget and the follow-up in place, Google ads on specific bookkeeping searches can work quickly too.",
+          ],
+          [
+            "Should a bookkeeper pick a niche?",
+            "Yes. A niche makes your marketing clearer, makes it easier for partners to refer you, and usually lets you charge more because you understand the industry.",
+          ],
+          [
+            "How much should I charge for monthly bookkeeping?",
+            "It depends on transaction volume, complexity and your market. Package it as a flat monthly fee so owners know what they'll pay.",
+          ],
+          [
+            "Do Facebook ads work for bookkeepers?",
+            "They can, especially for owners who are behind on their books. The ad has to name the problem clearly, and leads need a fast callback.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Ready to add a steady source of bookkeeping clients?",
+        text: "If referrals are slowing down and you have room for more monthly clients, book a call. I'll look at your niche, your offer and your follow-up, and tell you honestly whether ads make sense for your firm right now or what to fix first.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "marketing-for-accounting-firms",
+    tag: "Strategy",
+    title: "Marketing for Accounting Firms: What Actually Brings In Clients",
+    date: "January 22, 2027",
+    excerpt:
+      "Most marketing advice for accounting firms is a list of tactics. Start with how a stranger becomes a signed client instead. Here's the full playbook, from niche to follow-up to measurement.",
+    metaTitle: "Marketing for Accounting Firms: A Practical Guide",
+    metaDescription:
+      "Marketing for accounting firms works when you pick a niche, choose channels that fit and follow up fast. Here's the playbook, plus how to measure it.",
+    image: "/blog-marketing-for-accounting-firms.webp",
+    imageAlt: "Marketing for accounting firms: what actually brings in clients",
+    summary: [
+      "Referrals bring great clients, but you can't schedule them. Marketing gives you a second source you control.",
+      "Start with a niche and a clear offer, then pick channels: Google for people searching now, Facebook for people who aren't searching yet, and reviews and content for trust.",
+      "Most firms lose clients after the lead comes in. Call fast, screen with a short survey, and measure signed clients by channel, not clicks or leads.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Marketing for accounting firms works when it's built around one thing: how a stranger becomes a signed client. Pick who you serve, give them a clear reason to choose you, show up where they look, and follow up fast when they raise their hand. Everything else is detail.",
+      },
+      {
+        type: "p",
+        text: "Most guides give you a list of tactics. Start a blog, post on LinkedIn, run some ads. The problem is that tactics without a system just create activity. The backbone of any marketing strategy is the acquisition process, so that's how this guide is laid out.",
+      },
+      { type: "h2", text: "Why referrals alone aren't a strategy" },
+      {
+        type: "p",
+        text: "Referrals will always bring some of your best clients. They already trust you before the first call, and they usually close fast.",
+      },
+      {
+        type: "p",
+        text: "The problem is you can't schedule them. A few strong months, then a quiet one. A referral partner retires. A big client sells their business. And it's hard to hire, plan capacity or grow toward a number when your pipeline depends on other people remembering to mention you.",
+      },
+      {
+        type: "p",
+        text: "Marketing isn't about replacing referrals. It's about building a second source you actually control.",
+      },
+      { type: "h2", text: "Step 1: Pick who you want to serve" },
+      {
+        type: "p",
+        text: "The days of being a general accountant are over. When a business owner compares five firms online and they all say \"tax, accounting and bookkeeping for individuals and businesses\", the only thing left to compare is price.",
+      },
+      { type: "p", text: "There are three ways to niche:" },
+      {
+        type: "olist",
+        items: [
+          [
+            "By industry.",
+            "Dental practices, construction and trades, real estate investors, trucking, restaurants, e-commerce.",
+          ],
+          [
+            "By service.",
+            "Catch-up bookkeeping, back tax filing, IRS or CRA notice response, tax planning for business owners.",
+          ],
+          [
+            "By location.",
+            "Being the go-to firm in a specific city, which works best outside the biggest metros.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "You don't have to turn away other good clients. Niching just decides who your marketing speaks to. And from my experience working with firms, the ones that go all in on a niche get cheaper leads, better clients and more referrals, because people know exactly what to send them.",
+      },
+      { type: "h2", text: "Step 2: Make the offer clear" },
+      {
+        type: "p",
+        text: "\"Free consultation\" isn't an offer. Every firm has one. A clear offer answers three questions fast: who is this for, what do I get, and what happens next.",
+      },
+      {
+        type: "p",
+        text: "So instead of \"Contact us for a free consultation\", try something like \"Behind on filing for your business? We'll map out a plan to get you caught up in the first 7 days, with a flat fee before we start.\" It names the situation, removes the unknowns and answers the cost question before anyone has to ask.",
+      },
+      { type: "h2", text: "Step 3: Choose channels that fit" },
+      {
+        type: "p",
+        text: "Once you know who you serve and what you're offering, picking channels gets a lot easier. Here's how I think about the main ones.",
+      },
+      {
+        type: "table",
+        head: ["Channel", "Best for", "Watch out for"],
+        rows: [
+          [
+            "Google Search ads",
+            "People searching right now for a specific service",
+            "Broad terms like \"CPA near me\" eat budget fast. Be very particular about keywords.",
+          ],
+          [
+            "Google Business Profile and reviews",
+            "Local trust and map results",
+            "Reviews have to come from every client, not just the happy ones.",
+          ],
+          [
+            "Facebook and Instagram ads",
+            "Owners who aren't searching yet, and urgent problems like unfiled returns",
+            "Meta's financial services rules limit targeting, so the ad itself has to find the right people.",
+          ],
+          [
+            "Content and AI search",
+            "Long-term trust and showing up when owners ask ChatGPT or Google",
+            "Takes months to build. Better for established firms than brand-new ones.",
+          ],
+          [
+            "Referral partners",
+            "Lawyers, financial advisors, bankers and bookkeepers who see your ideal clients",
+            "Needs regular contact or it fades.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Most firms don't need all of these at once. A newer firm usually gets the fastest results from Google ads on a few specific services plus a solid review process. An established firm can add content and search, which brings better margins once it's built.",
+      },
+      { type: "h2", text: "Step 4: Fix the part most firms skip" },
+      {
+        type: "p",
+        text: "Here's what I've seen time and time again. A firm spends money to get leads, and then the leads fall through the cracks. Nobody calls for a day. The voicemail goes unanswered. The partner who was supposed to follow up is in client meetings all week.",
+      },
+      { type: "p", text: "Before you spend a dollar on marketing, set up four things:" },
+      {
+        type: "olist",
+        items: [
+          [
+            "A short survey on every form.",
+            "Ask about revenue range, the service they need and how urgent it is. It screens out price shoppers and tells you who to call first.",
+          ],
+          [
+            "Fast follow-up.",
+            "Call or text within minutes during business hours. People who fill out one firm's form often fill out another the same day.",
+          ],
+          [
+            "One owner.",
+            "One person is responsible for following up on every lead. Not \"the partners\".",
+          ],
+          [
+            "A nurture sequence.",
+            "A few emails or texts over the first week for people who aren't ready yet, each answering one worry like cost or how long it takes.",
+          ],
+        ],
+      },
+      { type: "h2", text: "Step 5: Set a budget you can measure" },
+      {
+        type: "p",
+        text: "So a very simple example. Let's say a new business client is worth $4,000 a year to your firm. You want two new clients a month, and from experience one in three consultations signs. That means you need about six consultations a month.",
+      },
+      {
+        type: "p",
+        text: "If your marketing costs $3,000 a month all-in, meaning ad spend plus any agency fee, each consultation costs $500 and each new client costs $1,500. You're paying $1,500 for $4,000 of revenue in year one, and more every year they stay. That's a good trade.",
+      },
+      {
+        type: "p",
+        text: "The point isn't the exact numbers. It's working backward from what a client is worth instead of picking a budget out of the air.",
+      },
+      { type: "h2", text: "Step 6: Measure signed clients, not clicks" },
+      {
+        type: "p",
+        text: "Leads are a vanity metric. So are clicks, impressions and rankings. They tell you activity is happening, not that it's working.",
+      },
+      { type: "p", text: "Track these every month, by channel:" },
+      {
+        type: "list",
+        items: [
+          "Qualified consultations booked.",
+          "Consultations that turned into signed clients.",
+          "Cost per signed client.",
+          "Average annual value of those new clients.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And ask every new lead how they found you, on the form and on the phone. It's the simplest way to know which channel is actually bringing in revenue.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "What's the best marketing channel for an accounting firm?",
+            "It depends on your niche and stage. For most firms, Google ads on specific services plus a steady review process bring the fastest results. Facebook works well for urgent problems, and content and search pay off over the long term.",
+          ],
+          [
+            "How much should an accounting firm spend on marketing?",
+            "Work backward from what a client is worth, how many you want each month and your close rate. That tells you what you can afford per consultation, which tells you the budget.",
+          ],
+          [
+            "Do accounting firms need SEO or ads?",
+            "Ads bring results faster. SEO and AI search take longer but bring better margins once they're built. Many established firms run both.",
+          ],
+          [
+            "How long does accounting firm marketing take to work?",
+            "Ads can bring consultations within the first few weeks if the follow-up is in place. Search and content usually take several months.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Not sure where to start?",
+        text: "If you want a second source of clients besides referrals but don't know which channel fits your firm, that's exactly what we map out on a strategy call. We'll look at who you want to serve, what a client is worth to you, and which channel would get you there fastest.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "facebook-ads-for-accountants",
+    tag: "Facebook Ads",
+    title: "Facebook Ads for Accountants: What Works and What Gets You Banned",
+    date: "January 8, 2027",
+    excerpt:
+      "Most accounting firms that try Facebook and Instagram ads either burn the budget or run into Meta's ad restrictions. Here are the seven mistakes I see most, and what to do instead.",
+    metaTitle: "Facebook Ads for Accountants: What Works in 2027",
+    metaDescription:
+      "Facebook ads for accountants work when the ad leads with the problem, follows Meta's rules and gets called back fast. Here are 7 mistakes and the fixes.",
+    image: "/blog-facebook-ads-for-accountants.webp",
+    imageAlt:
+      "Facebook ads for accountants: what works and what gets you restricted",
+    summary: [
+      "Facebook doesn't capture demand like Google does. It interrupts people, so the ad has to name a problem they already have, not advertise your firm.",
+      "If your ads count as financial services, Meta's Special Ad Category limits your targeting. Let the creative do the targeting, and keep personal-situation language and promises out of your copy.",
+      "Judge Facebook ads by cost per signed client, not cost per lead. A short survey and a callback within minutes matter as much as the ad itself.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Facebook ads for accountants work when three things line up: the ad names a problem the business owner already has, it follows Meta's rules for financial services ads, and someone calls the lead back within minutes. Miss any one of those and you either burn the budget or end up with your ads rejected.",
+      },
+      {
+        type: "p",
+        text: "I've run Facebook and Instagram ads for accounting, tax and bookkeeping firms in the US and Canada, and I see the same mistakes over and over. So let's go through them one at a time, and what to do instead.",
+      },
+      { type: "h2", text: "Why Facebook works differently than Google" },
+      {
+        type: "p",
+        text: "On Google, someone types \"tax accountant near me\" and you show up. They're already looking. Facebook is the opposite. Nobody opens Instagram looking for an accountant. They're scrolling, and your ad interrupts them.",
+      },
+      {
+        type: "p",
+        text: "That changes everything about how the ad has to work. On Google, you capture demand that already exists. On Facebook, you have to get someone to stop and think, \"Wait, that's me.\" And the reason this is important is because almost every mistake below comes from treating Facebook like Google.",
+      },
+      { type: "h2", text: "Mistake 1: Advertising your firm instead of the problem" },
+      {
+        type: "p",
+        text: "\"Full-service accounting for small businesses. Call today.\" Nobody stops scrolling for that. It's about you, and the person scrolling doesn't care who you are until they know you can help them.",
+      },
+      {
+        type: "p",
+        text: "The ads that work lead with the problem the owner is already living with. The letter from the IRS or CRA sitting unopened on the counter. Books that haven't been touched since spring. The quiet dread that comes back every time tax season gets close.",
+      },
+      {
+        type: "p",
+        text: "From analyzing over 200 sales calls with people who were behind on their taxes, the feelings that came up most were shame, dread and avoidance. So the best ads do two things fast: name the problem, then take the shame away. Something like \"Most business owners we help are a few years behind. No lecture, just a plan.\"",
+      },
+      { type: "h2", text: "Mistake 2: Ignoring Meta's Special Ad Category" },
+      {
+        type: "p",
+        text: "Meta has a Special Ad Category for financial products and services. It replaced the old Credit category in January 2025, and it's required for financial services ads run by US advertisers or shown to US audiences. Meta also expects advertisers targeting Canada to label these ads.",
+      },
+      {
+        type: "p",
+        text: "Whether a tax or bookkeeping ad falls into it depends on what you're promoting and how Meta classifies it, so check your campaign settings and declare the category when it applies. If you run it under the category, your targeting gets limited. In general:",
+      },
+      {
+        type: "list",
+        items: [
+          "No lookalike audiences.",
+          "No narrowing by age or gender.",
+          "No ZIP or postal code targeting. Locations must include at least a 15-mile radius.",
+          "Fewer detailed targeting options, and some customer lists can't be used.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Meta updates these rules often, so check the current version in Ads Manager when you set up the campaign. What doesn't change is the lesson: you can't rely on narrow targeting to find the right people. Your ad has to do that job.",
+      },
+      { type: "h2", text: "Mistake 3: Copy that gets ads rejected" },
+      {
+        type: "p",
+        text: "This is the one that hurts the most, because it can take down the whole ad account, not just one ad. I've seen a firm's ad account deactivated over an ad that implied a guarantee.",
+      },
+      { type: "p", text: "Here's what to keep out of your copy:" },
+      {
+        type: "olist",
+        items: [
+          [
+            "Anything that implies you know the reader's financial situation.",
+            "\"Are you behind on your taxes?\" or \"Drowning in tax debt?\" implies you know the reader's financial situation, and Meta's ad policies don't allow that. Talk about the situation instead: \"Most owners we help are 2 to 4 years behind. Here's what the first 7 days look like.\"",
+          ],
+          [
+            "Promises and guarantees.",
+            "No \"guaranteed results\", no \"we'll make your tax problems disappear\".",
+          ],
+          [
+            "Debt and collections language.",
+            "Words like \"debt\", \"garnishment\" or \"get the IRS off your back\" tend to get flagged, and they lean on fear anyway.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "And remember your ads are advertising under your professional rules too: IRS Circular 230 and your state board in the US, or your provincial CPA body in Canada.",
+      },
+      { type: "h2", text: "Mistake 4: Fighting the targeting instead of using the creative" },
+      {
+        type: "p",
+        text: "A lot of firms spend hours building the perfect interest audience: business owners, small business, QuickBooks, entrepreneurship. Then they wonder why it doesn't work.",
+      },
+      {
+        type: "p",
+        text: "Here's what I find works better. Go broad, and write ads for a specific person. An ad about catching up on three years of unfiled returns finds people with that problem. An ad about messy books for contractors finds contractors. Meta's system learns who responds and goes after more people like them.",
+      },
+      {
+        type: "p",
+        text: "If you want to test interests, run them against a broad ad set at the same budget for about two weeks and let the numbers decide.",
+      },
+      { type: "h2", text: "Mistake 5: Ads that look like ads" },
+      {
+        type: "p",
+        text: "Glossy stock photos and AI-polished graphics look like every other ad, and people scroll right past them. Accounting is a high-trust vertical. People don't trust companies, people trust people.",
+      },
+      {
+        type: "p",
+        text: "The ads that do best for my clients usually look like a normal post: an accountant talking to their phone camera for 30 seconds, a simple image with plain text, a real person explaining what happens when you finally deal with it. If the partner won't go on camera, a team member is better than a stock photo.",
+      },
+      {
+        type: "p",
+        text: "Once something works, don't just raise the budget forever. Put the same message in a new format, like a static image, a short video or a founder talking to the camera, and test new angles alongside it.",
+      },
+      { type: "h2", text: "Mistake 6: Letting leads sit" },
+      {
+        type: "p",
+        text: "This is where most of the money gets lost, and it has nothing to do with the ad. The biggest leak is after someone fills out the form.",
+      },
+      {
+        type: "list",
+        items: [
+          "Add a short survey to the form. Something like \"No judgment. Roughly how many years are unfiled?\" with an \"I'm not sure, that's fine\" option. It screens out tire kickers and tells you who to call first.",
+          "Text within 5 minutes. Then call. People who fill out a form on Facebook often fill one out for another firm the same day.",
+          "Follow up for a week. A short sequence on days 1, 2, 4 and 7, each message dealing with one worry (cost, being judged, how long it takes) with an easy next step like \"reply with a number\".",
+        ],
+      },
+      { type: "h2", text: "Mistake 7: Judging the ads by cost per lead" },
+      {
+        type: "p",
+        text: "Leads are a vanity metric. A $15 lead that never picks up the phone is more expensive than a $60 lead that books a consultation and signs.",
+      },
+      {
+        type: "p",
+        text: "So a very simple example. Let's say a new business client is worth $3,000 a year and stays about three years. That's $9,000. I'd want the cost to sign that client to stay under about a third of that, so $3,000. If one in three consultations turns into a client, you can afford up to $1,000 per consultation and still be in a great spot.",
+      },
+      {
+        type: "p",
+        text: "Now, of course, your real cost is higher than what Ads Manager shows. Your team's time, the setter and the follow-up all add to it, so plan for real costs to run well above what the platform reports. But once you look at it this way, you stop chasing cheap leads and start chasing clients.",
+      },
+      {
+        type: "p",
+        text: "And when it's time to refresh: when the same people are seeing your ad five or more times and your cost per consultation starts climbing, it's time for new creative.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "Do Facebook ads work for accountants?",
+            "Yes, when the ad leads with a specific problem, follows Meta's financial services rules and the firm calls leads back quickly. They work especially well for urgent problems like unfiled returns or bookkeeping that's fallen behind.",
+          ],
+          [
+            "Do accounting firms have to use the Special Ad Category?",
+            "It's required for financial products and services ads run by US advertisers or shown to US audiences, and Meta expects it for some other countries, including Canada. Check how Meta classifies your ad when you set up the campaign, and declare it when it applies.",
+          ],
+          [
+            "Can I target business owners on Facebook?",
+            "Only in a limited way, especially under the Special Ad Category. It usually works better to target broadly and let the ad's message speak to the business owners you want.",
+          ],
+          [
+            "How much should an accounting firm spend on Facebook ads?",
+            "Work backward from what a client is worth to you. Decide what you can afford to spend to sign one client, then budget for enough consultations to hit your goal.",
+          ],
+          [
+            "Is Instagram different from Facebook for accountants?",
+            "They run from the same Ads Manager, and the same rules apply. Short, natural-looking videos tend to do well on both.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want Facebook ads that bring in clients, not just leads?",
+        text: "We run Facebook and Instagram ads for accounting, tax and bookkeeping firms: problem-led ads that follow Meta's rules, a short survey to screen every lead, and fast follow-up so they don't go cold. Book a call and I'll show you what a campaign would look like for your firm and what it would take to sign your next clients from it.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "chatgpt-business-profile-accounting-firms",
+    tag: "SEO/AEO",
+    title: "How to Claim Your Accounting Firm's ChatGPT Business Profile",
+    date: "December 25, 2026",
+    excerpt:
+      "OpenAI now lets businesses claim their profile in ChatGPT. Here's how an accounting firm sets it up, what the data actually means, and how to tell whether ChatGPT is sending you clients.",
+    metaTitle: "How to Claim Your Accounting Firm's ChatGPT Profile",
+    metaDescription:
+      "OpenAI's Business Hub lets accounting firms claim their ChatGPT profile. Here's how to set it up, what the data means and how to track real clients.",
+    image: "/blog-chatgpt-business-profile-accounting-firms.webp",
+    imageAlt:
+      "Claim your firm's ChatGPT profile and track the clients it actually sends you",
+    summary: [
+      "OpenAI's Business Hub lets your firm claim its ChatGPT profile for free. You verify by phone, email or your domain, then pass an identity check.",
+      "Review every field before it goes live, keep client information out of it, and write the description like any other ad under IRS Circular 230 and your board's rules.",
+      "Mentions, profile views and clicks aren't clients. Add ChatGPT to your \"How did you hear about us?\" question so you can see who actually signs.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "To claim your accounting firm's ChatGPT business profile, open Business Hub in ChatGPT, search for your firm, verify that you own or manage it, and pass an identity check. It's free, and it takes one sitting if you have your details ready.",
+      },
+      {
+        type: "p",
+        text: "The bigger question is what it actually does for your firm. So in this article I'll walk through the setup, then the part most guides skip: how to tell whether ChatGPT is sending you clients, not just mentions.",
+      },
+      { type: "h2", text: "What is a ChatGPT business profile?" },
+      {
+        type: "p",
+        text: "On November 10, 2026, OpenAI launched Businesses in ChatGPT as a beta. Through a tool called Business Hub, a business can claim its profile, update its information and see how people engage with it inside ChatGPT. OpenAI says ChatGPT has about 1.2 billion weekly users.",
+      },
+      {
+        type: "p",
+        text: "The easiest way to think about it is Google Business Profile, but for AI answers. When someone asks ChatGPT for a tax accountant or a bookkeeper and your firm comes up, the profile is what they see when they click your name. Before Business Hub, ChatGPT pieced that together from your website and whatever else it could find. Now you can supply the facts yourself, and a verified profile shows a blue checkmark.",
+      },
+      {
+        type: "p",
+        text: "Now, one important thing up front. OpenAI hasn't said that claiming your profile makes ChatGPT recommend you more often. Treat it as housekeeping and a new source of data, not a lead source.",
+      },
+      { type: "h2", text: "What you need before you start" },
+      {
+        type: "p",
+        text: "Have these ready before you open Business Hub. It saves you from stopping halfway through.",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "The right person.",
+            "The owner or someone authorized to manage the firm. Use a ChatGPT account the firm controls, not a staff member's personal account.",
+          ],
+          [
+            "Your firm details.",
+            "Your firm name exactly as it appears on your website and Google Business Profile, plus your website, business email and main phone number.",
+          ],
+          [
+            "Access to your domain.",
+            "If you verify through your domain, you'll need whoever manages your website's DNS settings.",
+          ],
+          [
+            "A logo and an approved description.",
+            "Keep the description short and factual.",
+          ],
+          [
+            "Services and locations.",
+            "Your current services, office addresses and the areas you serve.",
+          ],
+          [
+            "An ID.",
+            "The identity check asks for a government-issued ID.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "And one thing that should never go in: anything about clients. No client names, no case details, nothing from your files. The profile is public.",
+      },
+      { type: "h2", text: "How to claim your ChatGPT business profile, step by step" },
+      {
+        type: "olist",
+        items: [
+          ["Sign in to ChatGPT", "with the account that will own the profile."],
+          [
+            "Open Business Hub.",
+            "It's at chatgpt.com/business-hub, or in the ChatGPT sidebar.",
+          ],
+          [
+            "Search for your firm",
+            "by name and select the matching listing. If another firm has a similar name, or you have more than one office, check the website and address carefully before you pick.",
+          ],
+          [
+            "Verify your connection to the firm.",
+            "Depending on what's offered, that's by business phone, business email or a DNS TXT record on your domain. If someone else manages your website, send them the record and ask them to add it without changing anything else.",
+          ],
+          [
+            "Pass the identity check.",
+            "OpenAI uses Persona to verify who you are, and your claim has to be approved before you can publish changes.",
+          ],
+          [
+            "Review every field before it goes live.",
+            "Early users report that a new profile can publish automatically once it's approved and can't simply be unpublished. So read it all first.",
+          ],
+          [
+            "Invite your team",
+            "using the invite option instead of sharing a password. Keep a note of who owns the account and who's responsible for keeping it current.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "A quick tip on step 4. For a firm with several partners, I'd lean toward domain verification, because it ties the profile to the firm rather than one person's phone or inbox. For a solo practitioner, phone or email is usually simpler.",
+      },
+      {
+        type: "p",
+        text: "If you have more than one office, check each location separately. Claiming the main firm doesn't necessarily cover every office.",
+      },
+      { type: "h2", text: "What if someone already claimed it?" },
+      {
+        type: "p",
+        text: "Don't create a duplicate listing. If someone else claimed your firm, look for the option to dispute ownership. If the listing is locked, use Contact support and ask OpenAI for help with access.",
+      },
+      {
+        type: "p",
+        text: "It's worth checking even if you're not ready to fill everything in. A former employee, an old agency or a firm with a similar name could claim it first, and then you're sorting out a dispute instead of managing your profile.",
+      },
+      { type: "h2", text: "Can Canadian firms claim a profile?" },
+      {
+        type: "p",
+        text: "Possibly, but check first. OpenAI says eligible businesses can claim a profile where ChatGPT and its verification are supported. Its setup guide also says local stores and restaurants can currently claim only an existing US listing, and it isn't clear yet how that applies to accounting and tax firms in Canada. The simplest test is to search for your firm in Business Hub and see what options you get.",
+      },
+      { type: "h2", text: "How to write the description (and stay compliant)" },
+      {
+        type: "p",
+        text: "Keep it plain and factual: who you help, what you do, where you are and how to reach you. For example:",
+      },
+      {
+        type: "p",
+        text: "\"[Firm name] helps small business owners in [city or state] with tax preparation, tax planning and bookkeeping. Visit our website to meet our team and book a consultation.\"",
+      },
+      {
+        type: "p",
+        text: "Your profile is advertising, so the same rules apply as your website. In the US that means IRS Circular 230 and your state board's advertising rules. In Canada, your provincial CPA body's rules. So no promised outcomes, no titles or credentials you don't hold, and no claims about other firms. If you've already cleaned up your Google Business Profile, start from that copy. The same facts should match everywhere.",
+      },
+      { type: "h2", text: "What the insights actually tell you" },
+      {
+        type: "p",
+        text: "This is the real reason to claim the profile. For the first time, the data on how often ChatGPT brings up your firm comes from OpenAI itself, not a tracking tool's estimate.",
+      },
+      { type: "p", text: "Business Hub shows a 28-day view of:" },
+      {
+        type: "list",
+        items: [
+          "Mentions: how often your firm came up in ChatGPT answers.",
+          "Profile views: how often someone opened your profile.",
+          "Website clicks: how often someone clicked through to your site.",
+          "Discovery topics: the main themes of the conversations where you came up.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep in mind that smaller firms may see blank numbers at first. OpenAI only reports once there's enough activity, and a blank doesn't always mean zero.",
+      },
+      { type: "p", text: "Now, here's the problem. None of these numbers are clients." },
+      {
+        type: "p",
+        text: "So a very simple example. Let's say your dashboard shows 30 mentions this month. Five people opened your profile, and one clicked through to your website. In Google Analytics, that click may not even show up as coming from ChatGPT. Meanwhile, two people saw your name in ChatGPT, searched you on Google, and called the office directly. The dashboard shows a mention. It doesn't show those two calls.",
+      },
+      {
+        type: "p",
+        text: "From my experience working with firms, this is the same trap as any other channel. Mentions are a vanity metric, just like leads. What matters is how many of those people became signed clients.",
+      },
+      { type: "h2", text: "How to connect ChatGPT to signed clients" },
+      { type: "p", text: "The fix is simple, and most firms still don't do it." },
+      {
+        type: "olist",
+        items: [
+          [
+            "Add ChatGPT to your intake question.",
+            "Wherever you ask \"How did you hear about us?\", on your website form, your booking page and on the phone, add \"ChatGPT or another AI tool\" as an option.",
+          ],
+          [
+            "Make whoever answers the phone ask it.",
+            "Record the answer in your CRM for every new consultation.",
+          ],
+          [
+            "Screenshot your baseline",
+            "the day you claim, so you have something to compare against.",
+          ],
+          [
+            "Check monthly, not daily.",
+            "The daily numbers jump around too much to act on.",
+          ],
+          [
+            "Compare it to your intake data.",
+            "If mentions go up but nobody says \"ChatGPT\" on the phone, you're being named, not chosen.",
+          ],
+          [
+            "Read your discovery topics.",
+            "If you specialize in tax planning for business owners and you're showing up for personal tax returns, your website and listings are sending the wrong signal.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Leads to clients doesn't paint the full picture unless you know where each one came from. Track the source all the way through to a signed client, for ChatGPT and every other channel.",
+      },
+      { type: "h2", text: "What the profile won't do" },
+      {
+        type: "p",
+        text: "To be honest with you, claiming your profile is a small step, not a growth strategy.",
+      },
+      {
+        type: "list",
+        items: [
+          "It doesn't make ChatGPT recommend you. OpenAI hasn't said claiming affects answers.",
+          "It doesn't replace the work that earns mentions. ChatGPT recommends the firms with the strongest authority: reviews, a website that clearly says who you help, helpful content, and consistent information across your Google Business Profile, website and directories.",
+          "It isn't a lead source yet. For most firms, the numbers will be small for a while.",
+        ],
+      },
+      {
+        type: "p",
+        text: "So claim it, record your baseline, set up the intake question, and then put your time into the authority that gets your firm named in the first place.",
+      },
+      { type: "h2", text: "FAQ" },
+      {
+        type: "faq",
+        items: [
+          [
+            "Is a ChatGPT business profile free?",
+            "Yes. Claiming and managing your profile in Business Hub doesn't cost anything.",
+          ],
+          [
+            "Does claiming my profile make ChatGPT recommend my firm?",
+            "Not according to anything OpenAI has said. It lets you control your information and see your data. Reviews, your website, your content and consistent listings still do the heavy lifting.",
+          ],
+          [
+            "Can Canadian accounting firms claim a profile?",
+            "Eligibility depends on location and business type. Search for your firm in Business Hub to see whether you can claim it.",
+          ],
+          [
+            "Who at the firm should own the profile?",
+            "An owner or partner, using a ChatGPT account the firm controls. Then invite anyone else who needs access rather than sharing a password.",
+          ],
+          [
+            "What if another business already claimed our profile?",
+            "Use the dispute ownership option in Business Hub, or contact OpenAI support if the listing is locked. Don't create a second listing.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want ChatGPT to actually recommend your firm?",
+        text: "Claiming your profile is step one. Getting named when a business owner asks ChatGPT which accountant to call takes authority: the right content, reviews and a website built around the clients you want. Book a call and I'll show you how your firm shows up in ChatGPT and Google today, what's holding you back, and how to tell which recommendations turn into signed clients.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
     slug: "accounting-website-tools",
     tag: "Website",
     title:
