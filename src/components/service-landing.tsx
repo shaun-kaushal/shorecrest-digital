@@ -98,12 +98,16 @@ export function ServiceHero({
   lede,
   badges,
   image,
+  visual,
 }: {
   eyebrow: string;
   title: string;
   lede: string;
   badges: string[];
-  image: HeroImage;
+  /** Photo with caption and stat. Used when no custom visual is given. */
+  image?: HeroImage;
+  /** Custom illustration shown instead of the photo (e.g. a product mockup). */
+  visual?: ReactNode;
 }) {
   return (
     <section className="hero-bg relative overflow-hidden pt-36 pb-20 md:pt-48 md:pb-28">
@@ -135,6 +139,7 @@ export function ServiceHero({
           </ul>
         </div>
 
+        {visual ?? (image && (
         <figure className="relative mx-auto w-full max-w-[440px]">
           <div className="relative aspect-[4/5] overflow-hidden rounded-[14px] border border-white/10 shadow-[10px_10px_0_0_var(--color-gold)]">
             <img
@@ -165,6 +170,7 @@ export function ServiceHero({
             </p>
           </div>
         </figure>
+        ))}
       </div>
     </section>
   );
