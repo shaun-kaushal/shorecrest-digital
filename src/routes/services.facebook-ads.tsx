@@ -24,6 +24,7 @@ import {
   type Solution,
   type Step,
 } from "@/components/service-landing";
+import { RelatedArticles } from "@/components/related-articles";
 
 const reasons = [
   {
@@ -240,6 +241,15 @@ function FacebookAdsPage() {
         }}
       />
       <TaxServices title="Facebook Ads Work For The Services You Want More Of" />
+      <RelatedArticles
+        title="Facebook Ads Guides For Accounting Firms"
+        intro="Practical reads on the offers and follow-up that turn Facebook leads into clients."
+        slugs={[
+          "facebook-ads-for-accountants",
+          "accounting-firm-offers",
+          "facebook-ads-vs-google-ads-vs-seo",
+        ]}
+      />
       <BookCall
         title="See What Facebook Ads Could Do For Your Firm"
         text="Book a free strategy call. We’ll map out who your ideal clients are, what offer would get their attention, and how we’d screen leads before they reach you."

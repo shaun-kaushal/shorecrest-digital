@@ -29,6 +29,8 @@ import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesFacebookAdsRouteImport } from './routes/services.facebook-ads'
 import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
+import { Route as ServicesGeoRouteImport } from './routes/services.geo'
+import { Route as ServicesGoogleSeoRouteImport } from './routes/services.google-seo'
 import { Route as ServicesGrowthRouteImport } from './routes/services.growth'
 import { Route as ServicesScalingRouteImport } from './routes/services.scaling'
 import { Route as ServicesSeoGeoAeoRouteImport } from './routes/services.seo-geo-aeo'
@@ -136,6 +138,16 @@ const ServicesGoogleAdsRoute = ServicesGoogleAdsRouteImport.update({
   path: '/services/google-ads',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesGeoRoute = ServicesGeoRouteImport.update({
+  id: '/services/geo',
+  path: '/services/geo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesGoogleSeoRoute = ServicesGoogleSeoRouteImport.update({
+  id: '/services/google-seo',
+  path: '/services/google-seo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesGrowthRoute = ServicesGrowthRouteImport.update({
   id: '/services/growth',
   path: '/services/growth',
@@ -175,6 +187,8 @@ export interface FileRoutesByFullPath {
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
+  '/services/geo': typeof ServicesGeoRoute
+  '/services/google-seo': typeof ServicesGoogleSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
   '/services/seo-geo-aeo': typeof ServicesSeoGeoAeoRoute
@@ -201,6 +215,8 @@ export interface FileRoutesByTo {
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
+  '/services/geo': typeof ServicesGeoRoute
+  '/services/google-seo': typeof ServicesGoogleSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
   '/services/seo-geo-aeo': typeof ServicesSeoGeoAeoRoute
@@ -228,6 +244,8 @@ export interface FileRoutesById {
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
+  '/services/geo': typeof ServicesGeoRoute
+  '/services/google-seo': typeof ServicesGoogleSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
   '/services/seo-geo-aeo': typeof ServicesSeoGeoAeoRoute
@@ -256,6 +274,8 @@ export interface FileRouteTypes {
     | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
     | '/services/google-ads'
+    | '/services/geo'
+    | '/services/google-seo'
     | '/services/growth'
     | '/services/scaling'
     | '/services/seo-geo-aeo'
@@ -282,6 +302,8 @@ export interface FileRouteTypes {
     | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
     | '/services/google-ads'
+    | '/services/geo'
+    | '/services/google-seo'
     | '/services/growth'
     | '/services/scaling'
     | '/services/seo-geo-aeo'
@@ -308,6 +330,8 @@ export interface FileRouteTypes {
     | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
     | '/services/google-ads'
+    | '/services/geo'
+    | '/services/google-seo'
     | '/services/growth'
     | '/services/scaling'
     | '/services/seo-geo-aeo'
@@ -335,6 +359,8 @@ export interface RootRouteChildren {
   ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
   ServicesFacebookAdsRoute: typeof ServicesFacebookAdsRoute
   ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
+  ServicesGeoRoute: typeof ServicesGeoRoute
+  ServicesGoogleSeoRoute: typeof ServicesGoogleSeoRoute
   ServicesGrowthRoute: typeof ServicesGrowthRoute
   ServicesScalingRoute: typeof ServicesScalingRoute
   ServicesSeoGeoAeoRoute: typeof ServicesSeoGeoAeoRoute
@@ -486,6 +512,20 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesGoogleAdsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/geo': {
+      id: '/services/geo'
+      path: '/services/geo'
+      fullPath: '/services/geo'
+      preLoaderRoute: typeof ServicesGeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/google-seo': {
+      id: '/services/google-seo'
+      path: '/services/google-seo'
+      fullPath: '/services/google-seo'
+      preLoaderRoute: typeof ServicesGoogleSeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/growth': {
       id: '/services/growth'
       path: '/services/growth'
@@ -535,6 +575,8 @@ const rootRouteChildren: RootRouteChildren = {
   ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,
   ServicesFacebookAdsRoute: ServicesFacebookAdsRoute,
   ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
+  ServicesGeoRoute: ServicesGeoRoute,
+  ServicesGoogleSeoRoute: ServicesGoogleSeoRoute,
   ServicesGrowthRoute: ServicesGrowthRoute,
   ServicesScalingRoute: ServicesScalingRoute,
   ServicesSeoGeoAeoRoute: ServicesSeoGeoAeoRoute,

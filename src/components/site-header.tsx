@@ -41,11 +41,18 @@ const marketingServices: NavItem[] = [
       "Reach business owners on Facebook and Instagram before they start shopping around.",
   },
   {
-    to: "/services/seo-geo-aeo",
-    icon: Sparkles,
-    name: "SEO / GEO / AEO",
+    to: "/services/google-seo",
+    icon: TrendingUp,
+    name: "Google SEO",
     description:
-      "Rank on Google and get recommended by ChatGPT, Gemini and other AI search tools.",
+      "Rank on Google for the services you want to grow, so the right clients find you first.",
+  },
+  {
+    to: "/services/geo",
+    icon: Sparkles,
+    name: "GEO (AI SEO)",
+    description:
+      "Get recommended when business owners ask ChatGPT, Gemini and other AI tools who to call.",
   },
 ];
 

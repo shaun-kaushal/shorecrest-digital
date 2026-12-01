@@ -25,6 +25,7 @@ import {
   type Solution,
   type Step,
 } from "@/components/service-landing";
+import { RelatedArticles } from "@/components/related-articles";
 import cryptoTax from "@/assets/results/google-ads-crypto-tax.webp";
 import ecommerce from "@/assets/results/google-ads-ecommerce-accounting.webp";
 import nonResident from "@/assets/results/google-ads-non-resident-tax.webp";
@@ -265,6 +266,15 @@ function GoogleAdsPage() {
         }}
       />
       <TaxServices title="Google Ads Work For The Services You Want More Of" />
+      <RelatedArticles
+        title="Google Ads Guides For Accounting Firms"
+        intro="Practical reads on running Google Ads that bring in the right clients."
+        slugs={[
+          "ppc-for-accountants",
+          "google-local-services-ads-accounting-firms",
+          "facebook-ads-vs-google-ads-vs-seo",
+        ]}
+      />
       <BookCall
         title="See What Google Ads Could Do For Your Firm"
         text="Book a free strategy call. We’ll look at what your ideal clients search for in your market and show you what a campaign would look like for your firm."
