@@ -134,3 +134,92 @@ export function faqJsonLd(faqs: [string, string | string[]][]) {
     })),
   };
 }
+
+const ORG_REF = { "@id": `${SITE_URL}/#organization` };
+const WEBSITE_REF = { "@id": `${SITE_URL}/#website` };
+
+/** BreadcrumbList from [name, path] pairs. Home is added automatically. */
+export function breadcrumbJsonLd(trail: [string, string][]) {
+  const items: [string, string][] = [["Home", "/"], ...trail];
+  return {
+    "@type": "BreadcrumbList",
+    itemListElement: items.map(([name, path], i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name,
+      item: absUrl(path),
+    })),
+  };
+}
+
+/** A service Shorecrest sells, offered by the Organization. */
+export function serviceJsonLd(opts: {
+  name: string;
+  serviceType: string;
+  description: string;
+  path: string;
+}) {
+  return {
+    "@type": "Service",
+    "@id": `${absUrl(opts.path)}#service`,
+    name: opts.name,
+    serviceType: opts.serviceType,
+    description: opts.description,
+    url: absUrl(opts.path),
+    provider: ORG_REF,
+    audience: {
+      "@type": "Audience",
+      audienceType: "Accounting, bookkeeping, tax and CPA firms",
+    },
+    areaServed: [
+      { "@type": "Country", name: "United States" },
+      { "@type": "Country", name: "Canada" },
+    ],
+  };
+}
+
+/** A generic page type such as AboutPage, CollectionPage, ContactPage or ProfilePage. */
+export function pageJsonLd(opts: {
+  type: "AboutPage" | "CollectionPage" | "ContactPage" | "ProfilePage" | "Blog";
+  name: string;
+  description: string;
+  path: string;
+  about?: Record<string, unknown>;
+  mainEntity?: Record<string, unknown>;
+}) {
+  return {
+    "@type": opts.type,
+    "@id": `${absUrl(opts.path)}#webpage`,
+    name: opts.name,
+    description: opts.description,
+    url: absUrl(opts.path),
+    isPartOf: WEBSITE_REF,
+    publisher: ORG_REF,
+    ...(opts.about ? { about: opts.about } : {}),
+    ...(opts.mainEntity ? { mainEntity: opts.mainEntity } : {}),
+  };
+}
+
+/** A client case study, published by Shorecrest and written by Shaun. */
+export function caseStudyJsonLd(opts: {
+  headline: string;
+  description: string;
+  path: string;
+  clientName: string;
+}) {
+  return {
+    "@type": "Article",
+    headline: opts.headline,
+    description: opts.description,
+    url: absUrl(opts.path),
+    mainEntityOfPage: { "@type": "WebPage", "@id": absUrl(opts.path) },
+    about: { "@type": "Organization", name: opts.clientName },
+    author: {
+      "@type": "Person",
+      name: "Shaun Kaushal",
+      url: absUrl("/author/shaun-kaushal"),
+    },
+    publisher: ORG_REF,
+    inLanguage: "en",
+  };
+}

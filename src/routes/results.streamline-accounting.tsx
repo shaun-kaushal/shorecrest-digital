@@ -1,7 +1,7 @@
 import { WistiaVideo } from "@/components/wistia-video";
 import { StatPills } from "@/components/stat-pills";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
 import ada from "@/assets/ada-zhang.png";
 
@@ -15,6 +15,18 @@ export const Route = createFileRoute("/results/streamline-accounting")({
       ogTitle:
         "Streamline Accounting Case Study: 3.9x Return in 90 Days From Google Ads | Shorecrest Digital",
       type: "article",
+      jsonLd: [
+        caseStudyJsonLd({
+          headline: "Streamline Marketing Case Study",
+          description: "How Streamline Accounting, a Calgary CPA firm for therapists, saw a 3.9x return in 90 days with focused Google Ads and a rebuilt intake process.",
+          path: "/results/streamline-accounting",
+          clientName: "Streamline Accounting",
+        }),
+        breadcrumbJsonLd([
+          ["Results", "/results"],
+          ["Streamline Accounting", "/results/streamline-accounting"],
+        ]),
+      ],
     }),
   component: StreamlineAccountingCaseStudy,
 });

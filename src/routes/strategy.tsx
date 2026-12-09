@@ -1,5 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
 import { useEffect } from "react";
 import { Check } from "lucide-react";
 import shaun from "@/assets/shaun-linkedin-pic.png";
@@ -12,6 +12,16 @@ export const Route = createFileRoute("/strategy")({
         "Book a free strategy call with Shorecrest Digital. We'll map your accounting firm's situation and show you exactly how to attract more of the right clients.",
       path: "/strategy",
       ogTitle: "Book a Free Strategy Call | Shorecrest Digital",
+      jsonLd: [
+        pageJsonLd({
+          type: "ContactPage",
+          name: "Book a Free Strategy Call",
+          description:
+            "Book a free strategy call with Shorecrest Digital to map your accounting firm's situation.",
+          path: "/strategy",
+        }),
+        breadcrumbJsonLd([["Contact", "/strategy"]]),
+      ],
     }),
   component: StrategyCallPage,
 });

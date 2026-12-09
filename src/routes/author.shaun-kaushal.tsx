@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { absUrl, pageHead, SITE_URL } from "@/lib/seo";
+import { SITE_URL, absUrl, breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
 import { AUTHOR, blogPosts } from "@/lib/blog-posts";
 import { BlogCard } from "@/components/blog-card";
 import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
@@ -19,22 +19,33 @@ export const Route = createFileRoute("/author/shaun-kaushal")({
       description:
         "Shaun Kaushal is the Growth Partner at Shorecrest Digital and writes about marketing and client acquisition for tax, CPA and accounting firms.",
       path: AUTHOR.path,
-      jsonLd: {
-        "@type": "Person",
-        "@id": `${SITE_URL}${AUTHOR.path}#person`,
-        name: AUTHOR.name,
-        url: absUrl(AUTHOR.path),
-        image: absUrl(shaun),
-        alternateName: "Sachin Kaushal",
-        sameAs: ["https://www.linkedin.com/in/kaushal-sachin/"],
-        jobTitle: "Growth Partner",
-        worksFor: {
-          "@type": "Organization",
-          name: "Shorecrest Digital",
-          url: SITE_URL,
+      jsonLd: [
+        pageJsonLd({
+          type: "ProfilePage",
+          name: "Shaun Kaushal, Author",
+          description:
+            "Shaun Kaushal is the Growth Partner at Shorecrest Digital and writes about marketing and client acquisition for tax, CPA and accounting firms.",
+          path: AUTHOR.path,
+          mainEntity: { "@id": `${SITE_URL}${AUTHOR.path}#person` },
+        }),
+        {
+          "@type": "Person",
+          "@id": `${SITE_URL}${AUTHOR.path}#person`,
+          name: AUTHOR.name,
+          url: absUrl(AUTHOR.path),
+          image: absUrl(shaun),
+          alternateName: "Sachin Kaushal",
+          sameAs: ["https://www.linkedin.com/in/kaushal-sachin/"],
+          jobTitle: "Growth Partner",
+          worksFor: {
+            "@type": "Organization",
+            name: "Shorecrest Digital",
+            url: SITE_URL,
+          },
+          knowsAbout: expertise,
         },
-        knowsAbout: expertise,
-      },
+        breadcrumbJsonLd([["Shaun Kaushal", AUTHOR.path]]),
+      ],
     }),
   component: AuthorPage,
 });

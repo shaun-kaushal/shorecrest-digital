@@ -9,7 +9,7 @@ import {
   Target,
   Users,
 } from "lucide-react";
-import { faqJsonLd, pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
 import {
   BookCall,
   ExampleDashboard,
@@ -172,7 +172,18 @@ export const Route = createFileRoute("/services/geo")({
       description:
         "Get your firm recommended by ChatGPT, Gemini, Perplexity and Google’s AI Overviews. GEO (AI SEO) for Enrolled Agents, tax, CPA and accounting firms.",
       path: "/services/geo",
-      jsonLd: faqJsonLd(faqs),
+      jsonLd: [
+        serviceJsonLd({
+          name: "GEO (AI SEO) for Accounting Firms",
+          serviceType: "Generative engine optimization",
+          description: "Get your firm recommended by ChatGPT, Gemini, Perplexity and Google’s AI Overviews. GEO (AI SEO) for Enrolled Agents, tax, CPA and accounting firms.",
+          path: "/services/geo",
+        }),
+        breadcrumbJsonLd([
+          ["GEO (AI SEO)", "/services/geo"],
+        ]),
+        faqJsonLd(faqs),
+      ],
     }),
   component: GeoPage,
 });

@@ -6,7 +6,7 @@ import {
   Users,
   Video,
 } from "lucide-react";
-import { faqJsonLd, pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
 import {
   BookCall,
   ExampleDashboard,
@@ -163,7 +163,18 @@ export const Route = createFileRoute("/services/facebook-ads")({
       description:
         "Facebook and Instagram ads that reach business owners before they start shopping for an accountant, with every lead screened before it reaches you.",
       path: "/services/facebook-ads",
-      jsonLd: faqJsonLd(faqs),
+      jsonLd: [
+        serviceJsonLd({
+          name: "Facebook Ads for Accounting Firms",
+          serviceType: "Facebook and Instagram advertising",
+          description: "Facebook and Instagram ads that reach business owners before they start shopping for an accountant, with every lead screened before it reaches you.",
+          path: "/services/facebook-ads",
+        }),
+        breadcrumbJsonLd([
+          ["Facebook Ads", "/services/facebook-ads"],
+        ]),
+        faqJsonLd(faqs),
+      ],
     }),
   component: FacebookAdsPage,
 });

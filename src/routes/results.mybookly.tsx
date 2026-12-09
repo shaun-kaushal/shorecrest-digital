@@ -1,7 +1,7 @@
 import { WistiaVideo } from "@/components/wistia-video";
 import { StatPills } from "@/components/stat-pills";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
 import danny from "@/assets/danny-khanna.png";
 
@@ -17,6 +17,18 @@ export const Route = createFileRoute("/results/mybookly")({
       ogDescription:
         "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO.",
       type: "article",
+      jsonLd: [
+        caseStudyJsonLd({
+          headline: "MyBookly Marketing Case Study",
+          description: "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO from Shorecrest Digital.",
+          path: "/results/mybookly",
+          clientName: "MyBookly Accounting",
+        }),
+        breadcrumbJsonLd([
+          ["Results", "/results"],
+          ["MyBookly Accounting", "/results/mybookly"],
+        ]),
+      ],
     }),
   component: MyBooklyCaseStudy,
 });

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
 import { CaseStudyDashboard } from "@/components/case-study-dashboard";
 
@@ -31,6 +31,18 @@ export const Route = createFileRoute("/results/nuborrow")({
       ogTitle:
         "Nuborrow Case Study: 449 Leads in One Month From Google Ads | Shorecrest Digital",
       type: "article",
+      jsonLd: [
+        caseStudyJsonLd({
+          headline: "Nuborrow Google Ads Case Study",
+          description: "How Nuborrow, a Canadian mortgage brokerage, generated 449 leads in a single month at about $70 per lead from a $40,000 per month Google Ads budget.",
+          path: "/results/nuborrow",
+          clientName: "Nuborrow",
+        }),
+        breadcrumbJsonLd([
+          ["Results", "/results"],
+          ["Nuborrow", "/results/nuborrow"],
+        ]),
+      ],
     }),
   component: NuborrowCaseStudy,
 });

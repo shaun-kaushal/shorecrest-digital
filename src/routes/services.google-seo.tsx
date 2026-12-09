@@ -9,7 +9,7 @@ import {
   Target,
   Users,
 } from "lucide-react";
-import { faqJsonLd, pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
 import {
   BookCall,
   ExampleDashboard,
@@ -172,7 +172,18 @@ export const Route = createFileRoute("/services/google-seo")({
       description:
         "Rank on Google for the services you want to grow. Google SEO for Enrolled Agents, tax, CPA and accounting firms across the US and Canada.",
       path: "/services/google-seo",
-      jsonLd: faqJsonLd(faqs),
+      jsonLd: [
+        serviceJsonLd({
+          name: "Google SEO for Accounting Firms",
+          serviceType: "Search engine optimization",
+          description: "Rank on Google for the services you want to grow. Google SEO for Enrolled Agents, tax, CPA and accounting firms across the US and Canada.",
+          path: "/services/google-seo",
+        }),
+        breadcrumbJsonLd([
+          ["Google SEO", "/services/google-seo"],
+        ]),
+        faqJsonLd(faqs),
+      ],
     }),
   component: GoogleSeoPage,
 });
