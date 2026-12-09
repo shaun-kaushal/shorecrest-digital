@@ -25,6 +25,8 @@ export const Route = createFileRoute("/author/shaun-kaushal")({
         name: AUTHOR.name,
         url: absUrl(AUTHOR.path),
         image: absUrl(shaun),
+        alternateName: "Sachin Kaushal",
+        sameAs: ["https://www.linkedin.com/in/kaushal-sachin/"],
         jobTitle: "Growth Partner",
         worksFor: {
           "@type": "Organization",
