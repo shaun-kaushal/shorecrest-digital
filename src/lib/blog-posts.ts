@@ -277,7 +277,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Need help building your offer?",
-        text: 'At Shorecrest Digital, offer creation is one of the first things we work on with every accounting, bookkeeping, and tax firm we partner with. A better offer makes every dollar you spend on Google Ads, Facebook ads, and SEO work harder. If your website still says "Book a free consultation" on every page, book a call and we\'ll help you figure out what your offer should be.',
+        text: "Offer creation is one of the first things we work on with every firm we partner with. If your website still says \"Book a free consultation\" on every page, book a call and we'll help you figure out what your offer should be.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -536,7 +536,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want ChatGPT to actually recommend your firm?",
-        text: "Claiming your profile is step one. Getting named when a business owner asks ChatGPT which accountant to call takes authority: the right content, reviews and a website built around the clients you want. Book a call and I'll show you how your firm shows up in ChatGPT and Google today, what's holding you back, and how to tell which recommendations turn into signed clients.",
+        text: "Getting named when a business owner asks ChatGPT which accountant to call takes authority, not just a claimed profile. Book a call and I'll show you how your firm shows up in ChatGPT and Google today and what's holding you back.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -740,7 +740,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Not sure where your firm fits?",
-        text: "At Shorecrest Digital, we run Google Ads, Facebook ads, and SEO for accounting, bookkeeping, and tax firms. Because we do all three, we're not going to push you toward one channel just because it's the one we sell. Book a call and we'll look at your market, your services, and your budget, and tell you where we'd start if it were our firm.",
+        text: "We run Google Ads, Facebook ads and SEO for accounting, bookkeeping and tax firms, so we won't push you toward one channel just because we sell it. Book a call and we'll tell you where we'd start if it were our firm.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -892,7 +892,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want a second opinion on your Google Ads?",
-        text: "If you're spending on Google Ads and not sure which clicks turn into clients, book a call. I'll look at your keywords, search terms and tracking, and show you where the budget is going and what I'd change.",
+        text: "If you're spending on Google Ads and not sure which clicks turn into clients, book a call. I'll look at your keywords, search terms and tracking and tell you what I'd change.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -1357,7 +1357,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want me to take a look at your numbers?",
-        text: "Send me your last 90 days of lead data and I'll map out your five stages and show you where clients are slipping through the cracks. If your funnel is already in great shape, I'll tell you that too.",
+        text: "Send me your last 90 days of lead data and I'll show you where clients are slipping through the cracks. If your funnel is already in great shape, I'll tell you that too.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -2880,7 +2880,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Not sure where to start?",
-        text: "If you want a second source of clients besides referrals but don't know which channel fits your firm, that's exactly what we map out on a strategy call. We'll look at who you want to serve, what a client is worth to you, and which channel would get you there fastest.",
+        text: "If you want a second source of clients besides referrals but don't know which channel fits, book a strategy call. We'll map out who you want to serve, what a client is worth, and which channel gets you there fastest.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -3069,7 +3069,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want Facebook ads that bring in clients, not just leads?",
-        text: "We run Facebook and Instagram ads for accounting, tax and bookkeeping firms: problem-led ads that follow Meta's rules, a short survey to screen every lead, and fast follow-up so they don't go cold. Book a call and I'll show you what a campaign would look like for your firm and what it would take to sign your next clients from it.",
+        text: "We run Facebook and Instagram ads for accounting, tax and bookkeeping firms, with problem-led ads, lead screening and fast follow-up. Book a call and I'll show you what a campaign would look like for your firm.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -3224,7 +3224,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Ready to add a steady source of bookkeeping clients?",
-        text: "If referrals are slowing down and you have room for more monthly clients, book a call. I'll look at your niche, your offer and your follow-up, and tell you honestly whether ads make sense for your firm right now or what to fix first.",
+        text: "If referrals are slowing down and you have room for more monthly clients, book a call. I'll tell you honestly whether ads make sense for your firm right now or what to fix first.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -3386,7 +3386,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want to know if your review setup is safe?",
-        text: "Reviews drive your Google Business Profile, your map rankings and whether people call you at all. Book a call and I'll check how your firm collects reviews, whether anything in your setup puts your profile at risk, and how to bring in more reviews the right way.",
+        text: "Reviews drive your map rankings and whether people call you at all. Book a call and I'll check how your firm collects reviews and whether anything puts your profile at risk.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -3541,7 +3541,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Not sure if LSAs fit your firm?",
-        text: "Book a call and I'll look at your reviews, your market and how you handle incoming calls, and tell you honestly whether Local Services Ads, Search ads or both make sense for your firm, and what to fix before you spend anything.",
+        text: "Book a call and I'll look at your reviews, market and call handling, and tell you honestly whether Local Services Ads, Search ads or both make sense for your firm.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -3668,7 +3668,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want help building your first asset?",
-        text: "At Shorecrest Digital, we build intake forms, calculators, and other tools for accounting, bookkeeping, and tax firms, and then run the ads that drive traffic to them. If your website isn't doing any work for you yet, book a call and we'll help you figure out which asset makes the most sense for your firm.",
+        text: "We build intake forms, calculators and other tools for accounting, bookkeeping and tax firms, and run the ads that drive traffic to them. If your website isn't doing any work for you yet, book a call and we'll find the right asset for your firm.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
