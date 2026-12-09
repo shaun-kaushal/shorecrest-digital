@@ -303,7 +303,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want me to take a look at your website?",
-        text: "I'll look at your site through the eyes of both the 5% and the 95%, and tell you honestly where you're losing people and what I'd add first.",
+        text: "I'll look at your site through the eyes of both the 5% and the 95%, and tell you where you're losing people and what I'd add first.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -544,7 +544,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Want me to take a look at your numbers?",
-        text: "I don't just look at leads. I look at the full acquisition process, because that's where the revenue is. Send me your last 90 days of lead data and I'll map out your five stages and show you where clients are slipping through the cracks. And if your funnel is already in great shape, I'll tell you that too.",
+        text: "Send me your last 90 days of lead data and I'll map out your five stages and show you where clients are slipping through the cracks. If your funnel is already in great shape, I'll tell you that too.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
@@ -828,7 +828,7 @@ export const blogPosts: BlogPost[] = [
       {
         type: "cta",
         title: "Not sure where your offer sits?",
-        text: "I'm not here to sell you on running more ads. Send me your current corporate tax landing page or ad, and I'll tell you honestly where it sits on both dials and what I'd change first. If it's already strong, I'll tell you that too.",
+        text: "Send me your current corporate tax landing page or ad, and I'll tell you honestly where it sits on both dials and what I'd change first.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
