@@ -110,9 +110,19 @@ function About() {
         <div className="mx-auto max-w-5xl px-6">
           <h2 className="text-4xl">Shaun's background</h2>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
-            Before Shorecrest, Shaun worked at Intuit QuickBooks. At
-            SearchAtlas, he helped a company called DarkHorse CPA. He was also
-            a growth marketing manager at IsoMetrix Software.
+            Shaun started his career in client success and account management. At Intuit QuickBooks, he was an account manager who had hundreds of conversations with accountants, advising them on technology, getting the most out of QuickBooks Online, and how they could win more clients.
+          </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            He then moved into SEO as an account manager at Jonas Software, advising clients on how to use SEO to bring in new business.
+          </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            At IsoMetrix Software, he became a growth marketing manager and finally had the chance to apply everything he had learned, planning and executing marketing that helped the company drive more revenue.
+          </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            Next, at SearchAtlas, he was the agency partner for DarkHorse CPA, a very large accounting firm, along with many other companies. His responsibility was advising DarkHorse on its SEO and content strategy, as well as its website strategy.
+          </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            For the past 2+ years, Shaun has worked directly with accounting firms earning between $500K and $20M a year. He advises them on SEO, GEO/AEO, Google Ads and Facebook Ads to bring in highly qualified consultations.
           </p>
         </div>
       </section>
