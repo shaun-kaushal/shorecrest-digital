@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
 import { WistiaVideo } from "@/components/wistia-video";
 import { StatPills } from "@/components/stat-pills";
@@ -24,6 +24,18 @@ export const Route = createFileRoute("/results/t-ledger-accounting")({
       ogTitle:
         "T-Ledger Accounting Case Study: 4.1x Return in 90 Days From Facebook Ads | Shorecrest Digital",
       type: "article",
+      jsonLd: [
+        caseStudyJsonLd({
+          headline: "T-Ledger Accounting Case Study",
+          description: "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality and saw a 4.1x return in 90 days from Facebook ads, signing 11 new clients.",
+          path: "/results/t-ledger-accounting",
+          clientName: "T-Ledger Accounting",
+        }),
+        breadcrumbJsonLd([
+          ["Results", "/results"],
+          ["T-Ledger Accounting", "/results/t-ledger-accounting"],
+        ]),
+      ],
     }),
   component: TLedgerCaseStudy,
 });

@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
 
 export const Route = createFileRoute("/results/")({
   head: () =>
@@ -10,6 +10,16 @@ export const Route = createFileRoute("/results/")({
       path: "/results",
       ogDescription:
         "Case studies covering ROI, lead generation, and Google growth strategies for accounting firms.",
+      jsonLd: [
+        pageJsonLd({
+          type: "CollectionPage",
+          name: "Client Results",
+          description:
+            "Case studies covering ROI, lead generation, and Google growth strategies for accounting firms.",
+          path: "/results",
+        }),
+        breadcrumbJsonLd([["Results", "/results"]]),
+      ],
     }),
   component: ResultsIndex,
 });

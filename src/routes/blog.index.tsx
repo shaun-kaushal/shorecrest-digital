@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { BlogCard } from "@/components/blog-card";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
 import { useState } from "react";
 import { BLOG_TAGS, blogPosts } from "@/lib/blog-posts";
 
@@ -15,6 +15,16 @@ export const Route = createFileRoute("/blog/")({
         "Blog: Marketing Insights for Accounting Firms | Shorecrest Digital",
       ogDescription:
         "Practical marketing guides for accounting, bookkeeping, and tax firm owners from Shorecrest Digital.",
+      jsonLd: [
+        pageJsonLd({
+          type: "Blog",
+          name: "Shorecrest Digital Blog",
+          description:
+            "Practical marketing guides for accounting, bookkeeping and tax firm owners from Shorecrest Digital.",
+          path: "/blog",
+        }),
+        breadcrumbJsonLd([["Blog", "/blog"]]),
+      ],
     }),
   component: BlogIndex,
 });

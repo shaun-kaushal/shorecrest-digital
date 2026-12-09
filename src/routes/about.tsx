@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
 import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
 
 export const Route = createFileRoute("/about")({
@@ -12,6 +12,17 @@ export const Route = createFileRoute("/about")({
       ogTitle: "About Shorecrest Digital",
       ogDescription:
         "A boutique growth partner for accounting, bookkeeping and tax firms. See how we work and what clients say.",
+      jsonLd: [
+        pageJsonLd({
+          type: "AboutPage",
+          name: "About Shorecrest Digital",
+          description:
+            "Meet Shaun Kaushal and the Shorecrest Digital approach: marketing systems built exclusively for accounting, bookkeeping and tax firms.",
+          path: "/about",
+          about: { "@id": "https://shorecrest.co/#organization" },
+        }),
+        breadcrumbJsonLd([["About", "/about"]]),
+      ],
     }),
   component: About,
 });

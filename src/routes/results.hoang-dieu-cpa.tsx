@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
 import { CaseStudyDashboard } from "@/components/case-study-dashboard";
 import lee from "@/assets/lee-hoang-dieu-cpa.webp";
@@ -26,6 +26,18 @@ export const Route = createFileRoute("/results/hoang-dieu-cpa")({
       ogTitle:
         "Hoang Dieu CPA Case Study: 3.2x Return in 30 Days From Google Ads | Shorecrest Digital",
       type: "article",
+      jsonLd: [
+        caseStudyJsonLd({
+          headline: "Hoang Dieu CPA Case Study",
+          description: "How Hoang Dieu CPA, a BC cross-border tax firm, saw a 3.2x return in its first 30 days of Google Ads by targeting non-resident and international tax searches.",
+          path: "/results/hoang-dieu-cpa",
+          clientName: "Hoang Dieu CPA",
+        }),
+        breadcrumbJsonLd([
+          ["Results", "/results"],
+          ["Hoang Dieu CPA", "/results/hoang-dieu-cpa"],
+        ]),
+      ],
     }),
   component: HoangDieuCaseStudy,
 });

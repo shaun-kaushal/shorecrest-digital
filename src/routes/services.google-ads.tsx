@@ -8,7 +8,7 @@ import {
   Target,
   TrendingUp,
 } from "lucide-react";
-import { faqJsonLd, pageHead } from "@/lib/seo";
+import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
 import {
   BookCall,
   Faq,
@@ -175,7 +175,18 @@ export const Route = createFileRoute("/services/google-ads")({
       description:
         "Google Search, Local Service Ads and Google Business Profile campaigns for tax, CPA and accounting firms that bring in pre-qualified clients.",
       path: "/services/google-ads",
-      jsonLd: faqJsonLd(faqs),
+      jsonLd: [
+        serviceJsonLd({
+          name: "Google Ads for Accounting Firms",
+          serviceType: "Google Ads management",
+          description: "Google Search, Local Service Ads and Google Business Profile campaigns for tax, CPA and accounting firms that bring in pre-qualified clients.",
+          path: "/services/google-ads",
+        }),
+        breadcrumbJsonLd([
+          ["Google Ads", "/services/google-ads"],
+        ]),
+        faqJsonLd(faqs),
+      ],
     }),
   component: GoogleAdsPage,
 });
