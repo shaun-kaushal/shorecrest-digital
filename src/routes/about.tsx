@@ -31,6 +31,14 @@ const values = [
   },
 ];
 
+const timeline = [
+  { company: "SearchAtlas", role: "Sr. Client Success Manager" },
+  { company: "IsoMetrix", role: "Growth Marketing Manager" },
+  { company: "Jonas Software", role: "SEO Account Manager" },
+  { company: "Intuit QuickBooks", role: "Account Manager" },
+  { company: "FirstData Corp.", role: "Account Manager" },
+];
+
 function About() {
   return (
     <main>
@@ -81,6 +89,27 @@ function About() {
               Growth Partner @ Shorecrest Digital
             </p>
           </div>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="mx-auto max-w-5xl px-6">
+          <h2 className="text-4xl">Shaun's background</h2>
+          <p className="mt-5 max-w-3xl text-base leading-relaxed text-muted-foreground">
+            Before Shorecrest, Shaun worked at Intuit QuickBooks. At
+            SearchAtlas, he helped a company called DarkHorse CPA. He was also
+            a growth marketing manager at IsoMetrix Software.
+          </p>
+          <h3 className="mt-10 text-2xl">Timeline</h3>
+          <ol className="mt-6 border-l-2 border-gold pl-6">
+            {timeline.map((t) => (
+              <li key={t.company} className="relative pb-6 last:pb-0">
+                <span className="absolute -left-[31px] top-1.5 h-3 w-3 rounded-full bg-gold" />
+                <p className="font-display text-lg text-gold">{t.company}</p>
+                <p className="text-base text-muted-foreground">{t.role}</p>
+              </li>
+            ))}
+          </ol>
         </div>
       </section>
 
