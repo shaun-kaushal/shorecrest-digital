@@ -13,7 +13,7 @@ import {
   type BlogPost,
 } from "@/lib/blog-posts";
 import { absUrl, faqJsonLd, pageHead } from "@/lib/seo";
-import shaun from "@/assets/shaun-linkedin-pic.png";
+import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
@@ -442,7 +442,7 @@ function BlogArticle() {
                 alt=""
                 width={40}
                 height={40}
-                className="h-10 w-10 rounded-full border-2 border-gold object-cover object-center"
+                className="h-10 w-10 rounded-full border-2 border-gold object-cover object-[50%_43%]"
               />
               <span className="font-semibold text-foreground underline decoration-gold/60 underline-offset-4 transition-colors group-hover:text-gold">
                 {AUTHOR.name}
@@ -493,7 +493,7 @@ function BlogArticle() {
                   height={96}
                   loading="lazy"
                   decoding="async"
-                  className="aspect-square h-24 w-24 shrink-0 rounded-full border-2 border-[#a8823a] object-cover object-center"
+                  className="aspect-square h-24 w-24 shrink-0 rounded-full border-2 border-[#a8823a] object-cover object-[50%_43%]"
                 />
                 <div>
                   <p className="text-[11px] font-bold tracking-[0.16em] text-[#94701f] uppercase">
@@ -514,6 +514,46 @@ function BlogArticle() {
                     and Canada position themselves to attract the highest
                     quality clients.
                   </p>
+                  <div className="mt-4 flex items-center justify-center gap-3 sm:justify-start">
+                    <a
+                      href="https://www.linkedin.com/in/kaushal-sachin/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Shaun Kaushal on LinkedIn"
+                      className="flex h-9 w-9 items-center justify-center rounded-full border border-cream-foreground/20 text-[#94701f] transition-colors hover:border-[#94701f] hover:bg-[#94701f]/10"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        className="h-4 w-4"
+                        fill="currentColor"
+                        aria-hidden="true"
+                      >
+                        <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                      </svg>
+                    </a>
+                    <a
+                      href="https://www.instagram.com/shorecrest.co/"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      aria-label="Shorecrest on Instagram"
+                      className="flex h-9 w-9 items-center justify-center rounded-full border border-cream-foreground/20 text-[#94701f] transition-colors hover:border-[#94701f] hover:bg-[#94701f]/10"
+                    >
+                      <svg
+                        viewBox="0 0 24 24"
+                        className="h-4 w-4"
+                        fill="none"
+                        stroke="currentColor"
+                        strokeWidth="2"
+                        strokeLinecap="round"
+                        strokeLinejoin="round"
+                        aria-hidden="true"
+                      >
+                        <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                        <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                        <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                      </svg>
+                    </a>
+                  </div>
                 </div>
               </div>
             </aside>
