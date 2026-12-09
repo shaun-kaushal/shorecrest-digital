@@ -62,14 +62,16 @@ function About() {
           <div className="aspect-[4/5] max-h-[360px] overflow-hidden rounded-lg">
             <img
               src={shaun}
-              alt="Shaun Kaushal, Growth Partner at Shorecrest Digital"
+              alt="Shaun (Sachin) Kaushal, Growth Partner at Shorecrest Digital"
               width={720}
               height={1280}
               className="h-full w-full object-cover object-center"
             />
           </div>
           <div>
-            <h2 className="text-4xl leading-snug">Meet Shaun Kaushal</h2>
+            <h2 className="text-4xl leading-snug">
+              Meet Shaun (Sachin) Kaushal
+            </h2>
             <p className="mt-5 text-base leading-relaxed text-muted-foreground">
               Shaun started Shorecrest Digital after
               seeing how many capable firms relied entirely on referrals and
@@ -84,7 +86,27 @@ function About() {
               consultations within the first 90 days. Not because of more
               traffic, but because the right people are the ones booking.
             </p>
-            <p className="mt-6 font-display text-lg text-gold">Shaun Kaushal</p>
+            <div className="mt-6 flex items-center gap-3">
+              <p className="font-display text-lg text-gold">
+                Shaun (Sachin) Kaushal
+              </p>
+              <a
+                href="https://www.linkedin.com/in/kaushal-sachin/"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Shaun (Sachin) Kaushal on LinkedIn"
+                className="text-gold transition-opacity hover:opacity-80"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  className="h-5 w-5"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" />
+                </svg>
+              </a>
+            </div>
             <p className="text-base text-muted-foreground">
               Growth Partner @ Shorecrest Digital
             </p>
