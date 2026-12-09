@@ -371,13 +371,21 @@ function Home() {
               measurable growth.
             </p>
           </div>
-          <div className="mx-auto mt-[52px] grid max-w-[960px] gap-[22px] md:grid-cols-2">
+          <div className="mx-auto mt-[52px] grid max-w-[1120px] gap-[22px] md:grid-cols-3">
             {[
               {
                 to: "/results/mybookly",
                 firm: "MyBookly Accounting",
                 video: "acjcrsg5cy",
                 stat: "4.2x",
+                label: "Return in 90 days",
+              },
+              {
+                to: "/results",
+                link: "See all results →",
+                firm: "T-Ledger Accounting",
+                video: "61qm9i2stv",
+                stat: "4.1x",
                 label: "Return in 90 days",
               },
               {
@@ -402,7 +410,7 @@ function Home() {
                       to={c.to as "/results/mybookly"}
                       className="text-[13px] font-bold text-[#94701f] hover:underline"
                     >
-                      Read the case study →
+                      {"link" in c ? c.link : "Read the case study →"}
                     </Link>
                   </div>
                   <div className="shrink-0 text-right">
