@@ -89,12 +89,23 @@ export const organizationJsonLd = {
   "@id": `${SITE_URL}/#organization`,
   name: SITE_NAME,
   url: SITE_URL,
-  logo: `${SITE_URL}/favicon.png`,
+  logo: {
+    "@type": "ImageObject",
+    url: `${SITE_URL}/favicon.png`,
+    width: 256,
+    height: 256,
+  },
   image: `${SITE_URL}${DEFAULT_OG_IMAGE}`,
+  sameAs: ["https://www.instagram.com/shorecrest.co/"],
   description:
     "Client acquisition systems for Enrolled Agents, tax firms, CPA firms and accounting firms across the United States and Canada, including firms handling IRS and CRA work.",
   email: "shaun@shorecrest.co",
-  founder: { "@type": "Person", name: "Shaun Kaushal" },
+  founder: {
+    "@type": "Person",
+    name: "Shaun Kaushal",
+    alternateName: "Sachin Kaushal",
+    sameAs: ["https://www.linkedin.com/in/kaushal-sachin/"],
+  },
   areaServed: [
     { "@type": "Country", name: "United States" },
     { "@type": "Country", name: "Canada" },
