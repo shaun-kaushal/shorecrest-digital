@@ -9,6 +9,8 @@ import {
   getToc,
   readingTime,
   slugify,
+  stripLinks,
+  INLINE_LINK,
   type BlogBlock,
   type BlogPost,
 } from "@/lib/blog-posts";
@@ -96,7 +98,11 @@ export const Route = createFileRoute("/blog/$slug")({
             { "@type": "ListItem", position: 3, name: post.title, item: absUrl(path) },
           ],
         },
-        ...(faq && faq.type === "faq" ? [faqJsonLd(faq.items)] : []),
+        ...(faq && faq.type === "faq" ? [
+              faqJsonLd(
+                faq.items.map(([q, a]) => [q, stripLinks(a)] as [string, string]),
+              ),
+            ] : []),
       ],
     });
   },
@@ -125,6 +131,32 @@ function Dial({
       </div>
     </div>
   );
+}
+
+/** Renders article text, turning [anchor](/path) markup into links. */
+function RichText({ text }: { text: string }) {
+  const parts: React.ReactNode[] = [];
+  let last = 0;
+  for (const m of text.matchAll(INLINE_LINK)) {
+    const i = m.index ?? 0;
+    if (i > last) parts.push(text.slice(last, i));
+    const [, label, href] = m;
+    const external = /^https?:/.test(href);
+    parts.push(
+      <a
+        key={i}
+        href={href}
+        {...(external ? { target: "_blank", rel: "noopener" } : {})}
+        className="font-semibold text-[#7a5a14] underline decoration-[#a8823a]/60 underline-offset-4 hover:decoration-[#a8823a]"
+      >
+        {label}
+      </a>,
+    );
+    last = i + m[0].length;
+  }
+  if (!parts.length) return <>{text}</>;
+  if (last < text.length) parts.push(text.slice(last));
+  return <>{parts}</>;
 }
 
 function Block({ block }: { block: BlogBlock }) {
@@ -161,7 +193,9 @@ function Block({ block }: { block: BlogBlock }) {
     return (
       <ul className="mt-4 list-disc space-y-2 pl-6 text-base leading-relaxed text-cream-foreground/75">
         {block.items.map((item) => (
-          <li key={item}>{item}</li>
+          <li key={item}>
+            <RichText text={item} />
+          </li>
         ))}
       </ul>
     );
@@ -171,7 +205,8 @@ function Block({ block }: { block: BlogBlock }) {
       <ol className="mt-4 list-decimal space-y-2 pl-6 text-base leading-relaxed text-cream-foreground/75 marker:font-bold marker:text-cream-foreground">
         {block.items.map(([lead, rest]) => (
           <li key={lead}>
-            <strong className="text-cream-foreground">{lead}</strong> {rest}
+            <strong className="text-cream-foreground">{lead}</strong>{" "}
+            <RichText text={rest} />
           </li>
         ))}
       </ol>
@@ -189,7 +224,9 @@ function Block({ block }: { block: BlogBlock }) {
               aria-hidden="true"
               className="mt-[3px] h-[18px] w-[18px] shrink-0 rounded border-2 border-[#a8823a]"
             />
-            {item}
+            <span>
+              <RichText text={item} />
+            </span>
           </li>
         ))}
       </ul>
@@ -221,7 +258,7 @@ function Block({ block }: { block: BlogBlock }) {
                     </th>
                   ) : (
                     <td key={c} className="px-4 py-3 text-cream-foreground/80">
-                      {cell}
+                      <RichText text={cell} />
                     </td>
                   ),
                 )}
@@ -258,7 +295,7 @@ function Block({ block }: { block: BlogBlock }) {
           <div key={q} className="py-5">
             <h3 className="text-lg font-bold">{q}</h3>
             <p className="mt-2 text-base leading-relaxed text-cream-foreground/75">
-              {a}
+              <RichText text={a} />
             </p>
           </div>
         ))}
@@ -280,7 +317,7 @@ function Block({ block }: { block: BlogBlock }) {
   }
   return (
     <p className="mt-4 text-base leading-relaxed text-cream-foreground/75">
-      {block.text}
+      <RichText text={block.text} />
     </p>
   );
 }
