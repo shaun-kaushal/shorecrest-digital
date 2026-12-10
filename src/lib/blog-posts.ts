@@ -94,6 +94,582 @@ export function readingTime(post: BlogPost) {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "google-ads-for-accountants",
+    tag: "Google Ads",
+    title: "Google Ads for Accountants: The Complete Guide (With Real Data)",
+    date: "December 7, 2026",
+    excerpt: "Everything an accounting, tax or bookkeeping firm needs to run Google Ads that bring in clients, with 12 months of real data from the accounts we manage.",
+    metaTitle: "Google Ads for Accountants: The Complete Guide",
+    metaDescription: "How accounting firms run Google Ads that bring in clients: what to advertise, keywords, budgets, tracking and landing pages, with 12 months of real data.",
+    image: "/blog-google-ads-for-accountants.webp",
+    imageAlt: "Google Ads for accountants: the complete guide with real data",
+    summary: [
+      "Google Ads works for accounting firms because people are already searching. Across six firms we manage, about C$42,800 in spend brought in 432 calls and form fills over 12 months, about $99 each.",
+      "Advertise services and situations, not industries. Corporate tax, back taxes and active trader campaigns cost $71 to $86 per conversion. Industry campaigns like dentists and clinics cost over $1,100.",
+      "Most of the waste comes from loose keywords, inflated conversion tracking and budgets spread too thin. Fix those three before you spend another dollar.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most guides on Google Ads for accountants tell you to \"pick the right keywords\" and \"track your conversions\". That's true, but it doesn't help you decide what to actually do on Monday.",
+      },
+      {
+        type: "p",
+        text: "So this guide is built on real numbers. We pulled 12 months of data (December 2025 to November 2026) from the Google Ads accounts of six accounting, tax and bookkeeping firms we manage, plus the CRM of one of them. You'll see what worked, what wasted money, and what we'd do if we were starting your account from scratch. The firms are anonymized and the numbers are in Canadian dollars, but the lessons apply just as much to firms in the US.",
+      },
+      {
+        type: "h2",
+        text: "Does Google Ads work for accounting firms?",
+      },
+      {
+        type: "p",
+        text: "Yes, and the reason being is simple. On Google, people are already looking for you. Nobody types \"corporate tax accountant\" for fun. Compare that to Facebook, where you're interrupting people who weren't thinking about taxes. Both can work, and we cover the other side in our [guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants), but Google is usually where we start a firm.",
+      },
+      {
+        type: "p",
+        text: "Here's what the last 12 months looked like across the six firms:",
+      },
+      {
+        type: "table",
+        head: [
+          "Metric",
+          "Total",
+        ],
+        rows: [
+          [
+            "Ad spend",
+            "C$42,774",
+          ],
+          [
+            "Clicks",
+            "6,433",
+          ],
+          [
+            "Average cost per click",
+            "$6.65",
+          ],
+          [
+            "Click-through rate",
+            "5.0%",
+          ],
+          [
+            "Calls and form fills (conversions)",
+            "432",
+          ],
+          [
+            "Cost per conversion",
+            "$99",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: the firms' Google Ads accounts. Now, a conversion here is a phone call or a form fill, not a signed client. That difference matters a lot, and we'll come back to it.",
+      },
+      {
+        type: "p",
+        text: "There's also plenty of demand. In the US, \"cpa near me\" gets about 90,500 searches a month and \"tax preparation near me\" about 135,000, with big peaks in tax season (Google Keyword Planner, December 2025 to November 2026).",
+      },
+      {
+        type: "h2",
+        text: "Google Ads vs. Local Services Ads",
+      },
+      {
+        type: "p",
+        text: "When someone searches \"accountant near me\", the first thing they might see isn't a normal ad. It's a Local Services Ad, with your reviews and a \"Google Screened\" badge, where you pay per lead instead of per click. Not every type of firm is eligible, and reviews matter a lot. If you're deciding between the two, we break it down in [Google Local Services Ads for accounting firms](/blog/google-local-services-ads-accounting-firms). Most firms we work with run regular search ads, and some run both.",
+      },
+      {
+        type: "h2",
+        text: "What to advertise (this is where most firms go wrong)",
+      },
+      {
+        type: "p",
+        text: "The biggest decision you'll make isn't your bid or your budget. It's which service you put in front of people.",
+      },
+      {
+        type: "p",
+        text: "Here's why. A personal tax return and a corporate tax client cost about the same to get on Google. But they're not worth the same. In one firm's CRM, clients who came from Google for corporate tax were worth about $2,000 each in fees. Personal tax clients from Google were worth about $200 to $300. Same channel, same cost to acquire, roughly 9x the value.",
+      },
+      {
+        type: "p",
+        text: "So lead with services where one client covers your ad spend many times over: corporate tax, back taxes and catch-up filing, tax planning for business owners, cross-border and non-resident tax, and niches like active traders or crypto. Personal tax can fill the calendar in March and April, but it rarely pays for itself on its own.",
+      },
+      {
+        type: "h3",
+        text: "Services beat industries",
+      },
+      {
+        type: "p",
+        text: "A lot of firms want to run ads like \"accountant for dentists\" or \"CPA for contractors\". It makes sense on paper. In practice, very few people search that way, and the ones who do are expensive.",
+      },
+      {
+        type: "image",
+        src: "/blog-google-ads-cost-per-conversion-by-campaign.webp",
+        alt: "Bar chart of Google Ads cost per conversion by campaign type across four firms: accountant in one city $50, corporate tax in one city $71, back taxes in one city $77, active traders province-wide $86, non-resident tax $140, final tax returns $159, and six industry niche campaigns $1,110",
+        width: 800,
+        height: 960,
+      },
+      {
+        type: "p",
+        text: "Across four of the firms, campaigns built around a service or situation cost $50 to $159 per conversion. Six campaigns built around an industry (dentists, therapists, clinics, healthcare and auto dealerships) spent about $3,330 together and brought in 3 conversions. That's about $1,110 each. The clicks cost $21 to $33 each, and there just weren't enough people searching.",
+      },
+      {
+        type: "p",
+        text: "Industry niches still work. Just not on Google. They work on Facebook, where you can talk to dentists without waiting for dentists to search. On Google, go after the problem people actually type: \"corporate tax return\", \"behind on taxes\", \"non-resident tax return\", \"day trader taxes\".",
+      },
+      {
+        type: "h2",
+        text: "Keywords: be very particular",
+      },
+      {
+        type: "p",
+        text: "Google Ads still works, but you have to be very particular about the keywords. Everyone's bidding on the same broad terms, and Google is happy to spend your budget on searches that will never become clients.",
+      },
+      {
+        type: "h3",
+        text: "What keywords cost",
+      },
+      {
+        type: "p",
+        text: "Here's what some common keywords cost per click in the US, according to Google's Keyword Planner:",
+      },
+      {
+        type: "table",
+        head: [
+          "Keyword (US)",
+          "Monthly searches",
+          "Average cost per click (CAD)",
+        ],
+        rows: [
+          [
+            "tax preparation near me",
+            "135,000",
+            "$13",
+          ],
+          [
+            "cpa near me",
+            "90,500",
+            "$16",
+          ],
+          [
+            "accountant near me",
+            "40,500",
+            "$18",
+          ],
+          [
+            "tax accountant",
+            "12,100",
+            "$24",
+          ],
+          [
+            "unfiled tax returns",
+            "480",
+            "$31",
+          ],
+          [
+            "bookkeeping services",
+            "18,100",
+            "$62",
+          ],
+          [
+            "small business accountant",
+            "6,600",
+            "$86",
+          ],
+          [
+            "back taxes help",
+            "1,600",
+            "$105",
+          ],
+          [
+            "tax planning services",
+            "2,400",
+            "$121",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: Google Keyword Planner, US searches, December 2025 to November 2026, reported in Canadian dollars. Notice the pattern. \"Near me\" terms are cheap because most of those people want a quick personal return. Business terms like \"small business accountant\" and \"bookkeeping services\" are expensive because software companies and national firms bid on them too.",
+      },
+      {
+        type: "p",
+        text: "Your local numbers will be lower. In the firms we manage, \"tax accountant [city]\" type keywords cost about $3 to $6 a click. That's why a well-built local campaign can get conversions for $50 to $80 while a national one pays $100 a click.",
+      },
+      {
+        type: "h3",
+        text: "Match types and AI Max",
+      },
+      {
+        type: "p",
+        text: "Use exact and phrase match for your core keywords. Broad match and Google's newer AI Max feature let Google decide what your keyword \"means\", and it can be creative. Here are real searches that triggered one tax firm's ads over the past year:",
+      },
+      {
+        type: "table",
+        head: [
+          "What someone searched",
+          "What it cost",
+        ],
+        rows: [
+          [
+            "\"taxi kanata ontario\"",
+            "$59.83 for one click",
+          ],
+          [
+            "\"where to do your taxes for free\"",
+            "$44.06 for one click",
+          ],
+          [
+            "Other firms' names, from H&R Block to local competitors",
+            "Over $700 across the year",
+          ],
+          [
+            "Tax software names",
+            "$23.16 for one click",
+          ],
+          [
+            "\"t2 tax form\" (do-it-yourselfers)",
+            "$66.89 for one click",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Almost none of those were going to hire this firm. A few people searching for other firms do convert, but most were looking for that firm, not you. That's why you check your search terms report every week and add negative keywords. We go much deeper on this, including the payroll keyword trap, in [PPC for accountants: why broad keywords eat your budget](/blog/ppc-for-accountants).",
+      },
+      {
+        type: "h3",
+        text: "A starter negative keyword list",
+      },
+      {
+        type: "list",
+        items: [
+          "Free, cheap, DIY, \"how to\", form, template, software, app",
+          "Jobs, salary, careers, course, certification, exam, degree",
+          "Competitor and big-brand names you don't want to pay for",
+          "Government searches, like \"IRS phone number\" or \"CRA login\"",
+          "Services you don't offer, like payroll if you don't do payroll",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to structure your campaigns",
+      },
+      {
+        type: "p",
+        text: "Keep it simple. One campaign per service, so each one has its own budget and you can see what each service costs. Inside each campaign, group keywords by how people search.",
+      },
+      {
+        type: "list",
+        items: [
+          "Campaign: Corporate tax. Ad groups: corporate tax return, corporate tax accountant, T2 or 1120 filing.",
+          "Campaign: Back taxes. Ad groups: unfiled returns, behind on taxes, tax notices.",
+          "Campaign: Local. Ad groups: accountant [city], tax accountant [city], CPA near me.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "Location",
+      },
+      {
+        type: "p",
+        text: "Target where your clients actually are. City size changes the plan. In a major city like Toronto, New York or Chicago, general \"accountant [city]\" terms can eat a small budget in days, so lead with specific services. In a mid-size or small city, local keywords are often the cheapest conversions you'll get. One firm's \"accountant\" campaign in a mid-size city cost $2.93 a click and $50 per conversion, the lowest in our data.",
+      },
+      {
+        type: "p",
+        text: "For services that aren't location-bound, like non-resident tax or active traders, target the whole state or province. One firm's active trader campaign ran province-wide and brought in 146 conversions at $86 each.",
+      },
+      {
+        type: "h3",
+        text: "Bidding",
+      },
+      {
+        type: "p",
+        text: "Start with Maximize Clicks and a maximum cost per click, so you control what you pay while you learn what works. Once a campaign gets a steady flow of real conversions (calls and forms you'd actually want, around 30 a month), test Maximize Conversions. Switch too early, or with bad conversion tracking, and Google will chase cheap conversions that don't matter.",
+      },
+      {
+        type: "p",
+        text: "In one firm's account, an older campaign on Maximize Conversions with generic corporate tax keywords cost $671 per conversion. The rebuilt campaigns, with tighter keywords and capped bids, cost $71 to $77. That wasn't only the bidding, but it shows what happens when Google is left to decide on its own.",
+      },
+      {
+        type: "h2",
+        text: "Writing ads that get the right clicks",
+      },
+      {
+        type: "p",
+        text: "Your ad has two jobs: get the right people to click, and put off the wrong people. A click from someone who wants a free return costs the same as one from a business owner who's three years behind.",
+      },
+      {
+        type: "list",
+        items: [
+          "Put the service and location in the headline: \"Corporate Tax Accountant in Ottawa\".",
+          "Name the problem in their words: \"Behind on Your Business Taxes?\"",
+          "Filter with specifics: \"For incorporated businesses\", \"Flat-fee catch-up filing\".",
+          "Add proof: reviews, years in business, credentials.",
+          "Use assets: a call asset with your number, sitelinks to each service, callouts like \"Same-week appointments\".",
+        ],
+      },
+      {
+        type: "p",
+        text: "Avoid promises like \"guaranteed refund\" or \"we'll make your tax debt disappear\". Google restricts some financial claims, and so do your professional rules.",
+      },
+      {
+        type: "h2",
+        text: "Conversion tracking: the part almost everyone gets wrong",
+      },
+      {
+        type: "p",
+        text: "When I audit accounting firm accounts, this is the most common problem. Google can only optimize for what you tell it is a conversion. If you count the wrong things, Google gets very good at finding the wrong things.",
+      },
+      {
+        type: "p",
+        text: "Here's what we found in two of the accounts:",
+      },
+      {
+        type: "list",
+        items: [
+          "About two thirds of all conversions were phone calls. In one account, 136 of 183. In the other, 109 of 187. If you only track forms, you're missing most of your results.",
+          "One account was counting \"get directions\" clicks as conversions. 28 of them. Someone tapping for directions isn't a lead.",
+          "The same account was still counting button clicks set up by a previous agency. A click on a \"submit\" button isn't a submitted form.",
+          "Google's \"all conversions\" column showed 1,601 in one account, compared with 187 real ones. If someone shows you the big number, ask what's in it.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "What to track",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Phone calls from ads, with a minimum call length (60 seconds is a good start).",
+          "Calls from your website, using a Google forwarding number or call tracking.",
+          "Form submissions, counted on the thank-you page or by your CRM, not on button clicks.",
+          "Booked consultations, if you use an online calendar.",
+          "Remove or set to \"secondary\" anything that isn't a real lead: directions, page views, button clicks.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Then go one step further and send signed clients back to Google. With offline conversion imports, your CRM tells Google which leads actually became clients, so it can find more like them. It's the single biggest upgrade for most firms, because leads to clients doesn't paint the full picture otherwise.",
+      },
+      {
+        type: "h2",
+        text: "Landing pages",
+      },
+      {
+        type: "p",
+        text: "Don't send ads to your home page. Send each campaign to a page about that one service, so the person who searched \"corporate tax accountant\" lands on a page about corporate tax.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "The headline matches the ad.",
+          "Your phone number is at the top and tap-to-call on mobile. Most of these leads will call.",
+          "A short form: name, email, phone and one or two questions about what they need.",
+          "Proof: reviews, credentials, the types of clients you work with.",
+          "What happens next: \"We'll call you within one business day\" or a booking calendar.",
+          "Fast on mobile. Most searches for local accountants happen on phones.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How much should you spend?",
+      },
+      {
+        type: "p",
+        text: "Start with the math, not a round number. If your local clicks cost about $6 and around 1 in 15 clicks becomes a call or form, that's about $90 per lead. If 1 in 4 leads becomes a client, you're paying about $360 per client. For a corporate tax client worth $2,000 a year, that's a great deal. For a $250 personal return, it isn't.",
+      },
+      {
+        type: "p",
+        text: "Then make sure the budget is enough to actually show up. Google reports \"impression share\", which is how often your ads showed when they could have. Across the campaigns in our data, most showed for only 15% to 35% of eligible searches. They lost 20% to 48% of searches to budget and another 32% to 52% to rank (bids and ad quality).",
+      },
+      {
+        type: "p",
+        text: "The fix isn't always more money. Often it's fewer campaigns. Five campaigns sharing $1,500 a month will all run out of budget by lunchtime. Two campaigns with $750 each have a real chance. As a rough guide:",
+      },
+      {
+        type: "table",
+        head: [
+          "Situation",
+          "Starting budget",
+        ],
+        rows: [
+          [
+            "Small city, local keywords plus one or two services",
+            "About $750 to $1,000 a month",
+          ],
+          [
+            "Major city or competitive services",
+            "About $1,500 to $3,000 a month",
+          ],
+          [
+            "State- or province-wide niche services",
+            "About $1,000 to $2,000 a month",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Give a new campaign at least 60 to 90 days, and judge it on cost per signed client, not cost per click.",
+      },
+      {
+        type: "h2",
+        text: "The phone has to get answered",
+      },
+      {
+        type: "p",
+        text: "Since most of your Google leads will be phone calls, the cheapest way to improve your results is to answer them. A missed call from an ad is a click you paid for that went to your competitor. If you can't answer during busy season, use an answering service or call back within minutes. And track how many calls you missed.",
+      },
+      {
+        type: "p",
+        text: "The same goes for forms. Call them within the hour. Someone searching for an accountant is usually calling two or three firms the same day.",
+      },
+      {
+        type: "h2",
+        text: "What to check every week",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Search terms: add negatives for anything irrelevant.",
+          "Spend by campaign: is anything spending without conversions?",
+          "Cost per conversion by campaign, compared with last week.",
+          "Impression share lost to budget and rank.",
+          "Calls: were they answered, and were they real leads?",
+          "Any new conversions that look wrong (a sudden spike usually means broken tracking).",
+        ],
+      },
+      {
+        type: "p",
+        text: "And once a month, match your Google leads to signed clients in your CRM. That's the number that tells you if it's working.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Advertising everything.",
+            "Lead with your most valuable services, not your full service list.",
+          ],
+          [
+            "Running industry campaigns on Google.",
+            "In our data they cost over 10x more per conversion than service campaigns.",
+          ],
+          [
+            "Letting broad match and AI Max run unchecked.",
+            "Check search terms every week.",
+          ],
+          [
+            "Counting fake conversions.",
+            "Directions, button clicks and page views aren't leads.",
+          ],
+          [
+            "Spreading the budget too thin.",
+            "Fewer campaigns with enough budget beat many starved ones.",
+          ],
+          [
+            "Judging on cost per click.",
+            "Judge on cost per signed client.",
+          ],
+          [
+            "Missing calls.",
+            "Most of your leads will be phone calls.",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Benchmarks from our accounts",
+      },
+      {
+        type: "table",
+        head: [
+          "Metric",
+          "What we saw",
+        ],
+        rows: [
+          [
+            "Click-through rate",
+            "4% to 6% for most firms",
+          ],
+          [
+            "Cost per click",
+            "$5 to $11 on average, $2 to $3 for some local terms",
+          ],
+          [
+            "Cost per conversion",
+            "$50 to $185 for service campaigns",
+          ],
+          [
+            "Share of conversions that were calls",
+            "About two thirds",
+          ],
+          [
+            "Corporate tax client value (Google, one firm)",
+            "About $2,000 in fees",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Canadian dollars, December 2025 to November 2026. Your numbers will vary with your city, services and follow-up.",
+      },
+      {
+        type: "h2",
+        text: "Your 30-day plan",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Pick one or two high-value services to lead with.",
+          "Build one campaign per service with exact and phrase match keywords.",
+          "Add a starter negative keyword list.",
+          "Set up call tracking and form tracking, and remove fake conversions.",
+          "Build a landing page for each service.",
+          "Start on Maximize Clicks with a cost-per-click cap.",
+          "Check search terms twice a week for the first month.",
+          "Answer every call, and call every form within the hour.",
+          "At day 30, match leads to clients in your CRM and adjust.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Is Google Ads worth it for accountants?",
+            "Usually, yes, if you advertise high-value services. Across six firms we manage, calls and form fills cost about $99 each, and a single corporate tax client was worth about $2,000 in fees.",
+          ],
+          [
+            "How much does Google Ads cost for an accounting firm?",
+            "Most firms start between $750 and $3,000 a month in ad spend, depending on city size and services. Local clicks often cost $3 to $10, while terms like \"small business accountant\" can cost over $80.",
+          ],
+          [
+            "What keywords should accountants bid on?",
+            "Specific services and situations, like corporate tax return, unfiled tax returns or non-resident tax, plus local terms like tax accountant in your city. Avoid broad and do-it-yourself terms.",
+          ],
+          [
+            "Should accountants use Google Ads or Facebook ads?",
+            "Google captures people already searching, so it's usually the place to start. Facebook works well for urgent problems and industry niches that people don't search for.",
+          ],
+          [
+            "How long does Google Ads take to work for an accounting firm?",
+            "You can get calls in the first week, but give a campaign 60 to 90 days to learn and to see which leads become clients.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want a second opinion on your Google Ads?",
+        text: "We'll look at your keywords, tracking and budget and show you where the money is going. Book a call and I'll walk you through it.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
     slug: "facebook-ads-for-accountants",
     tag: "Facebook Ads",
     title: "Facebook Ads for Accountants: The Complete Guide (With Real Data)",
