@@ -13,7 +13,7 @@ import {
   type BlogPost,
 } from "@/lib/blog-posts";
 import { absUrl, faqJsonLd, pageHead } from "@/lib/seo";
-import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
+import shaun from "@/assets/shaun-kaushal-avatar.webp";
 
 export const Route = createFileRoute("/blog/$slug")({
   loader: ({ params }) => {
@@ -443,7 +443,7 @@ function BlogArticle() {
                 alt=""
                 width={40}
                 height={40}
-                className="h-10 w-10 rounded-full border-2 border-gold object-cover object-[50%_43%]"
+                className="h-10 w-10 rounded-full border-2 border-gold object-cover"
               />
               <span className="font-semibold text-foreground underline decoration-gold/60 underline-offset-4 transition-colors group-hover:text-gold">
                 {AUTHOR.name}
@@ -494,7 +494,7 @@ function BlogArticle() {
                   height={96}
                   loading="lazy"
                   decoding="async"
-                  className="aspect-square h-24 w-24 shrink-0 rounded-full border-2 border-[#a8823a] object-cover object-[50%_43%]"
+                  className="aspect-square h-24 w-24 shrink-0 rounded-full border-2 border-[#a8823a] object-cover"
                 />
                 <div>
                   <p className="text-[11px] font-bold tracking-[0.16em] text-[#94701f] uppercase">
