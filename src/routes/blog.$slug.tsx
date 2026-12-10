@@ -456,6 +456,13 @@ function BlogArticle() {
             <span className="hidden h-5 w-px bg-muted-foreground/30 sm:block" aria-hidden="true" />
             <span>{readingTime(post)} min read</span>
           </div>
+          <p className="mx-auto mt-6 max-w-2xl text-xs leading-relaxed text-muted-foreground/70">
+            Disclaimer: The content provided in this article is for educational
+            and informational purposes only. It does not constitute a guarantee
+            of marketing results, business growth, lead generation, or financial
+            performance. Results vary depending on individual circumstances,
+            implementation, and market conditions.
+          </p>
         </div>
       </section>
 
