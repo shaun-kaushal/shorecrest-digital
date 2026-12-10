@@ -1351,6 +1351,407 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "seo-for-accountants",
+    tag: "SEO/AEO",
+    title: "SEO for Accountants: The Complete Guide",
+    date: "December 1, 2026",
+    excerpt: "How accounting, tax and bookkeeping firms get found on Google and in AI search: keywords, local SEO, your website, content, backlinks and how to measure it, with real search data.",
+    metaTitle: "SEO for Accountants: The Complete Guide",
+    metaDescription: "How accounting firms get found on Google and AI search: keywords, local SEO and your Google Business Profile, website, content, backlinks and tracking.",
+    image: "/blog-seo-for-accountants.webp",
+    imageAlt: "SEO for accountants: the complete guide",
+    summary: [
+      "SEO for an accounting firm has two parts: local SEO (your Google Business Profile and the map results) and your website ranking for the services you sell. Most firms should start with local.",
+      "Target services and situations people actually search, like \"tax accountant\" plus your city or \"unfiled tax returns\". Industry terms get almost no searches at the city level, though a few, like \"dental cpa\", have real national volume.",
+      "Fewer people click on Google results than a year ago, especially when an AI Overview shows up. So SEO now means being the firm that Google, AI tools and people all trust: reviews, real expertise and mentions on other sites.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "SEO is the slowest way to get clients and, once it works, the cheapest. You don't pay per click. But you also can't switch it on next week. So the firms that win at SEO are the ones that understand what actually moves the needle and stick with it.",
+      },
+      {
+        type: "p",
+        text: "This guide covers all of it: how search works for accounting firms right now, what to target, local SEO, your website, content, backlinks, AI search and how to measure results. We use Google Keyword Planner data throughout, and we link out to deeper guides on each piece. The focus is on firms in the US, with notes for Canada where the rules differ.",
+      },
+      {
+        type: "h2",
+        text: "Is SEO worth it for accounting firms?",
+      },
+      {
+        type: "p",
+        text: "Yes, if you're patient and you pick the right battles. People search for accountants constantly. In the US, \"cpa near me\" gets about 90,500 searches a month, \"tax preparation near me\" about 135,000, and \"accountant near me\" about 40,500, according to Google Keyword Planner. In Canada, \"accountant near me\" gets about 9,900.",
+      },
+      {
+        type: "p",
+        text: "And the clicks are valuable. When we look at what firms pay for the same searches on Google Ads, \"accountant near me\" averages about $18 CAD a click in the US, and \"small business accountant\" about $86. Every click you earn from SEO is one you didn't have to buy.",
+      },
+      {
+        type: "p",
+        text: "The catch is time. Expect 3 to 6 months before you see real movement in the local results, and 6 to 12 months for competitive website rankings. If you need clients next month, run ads while SEO builds. We compare the options in [Facebook ads vs. Google Ads vs. SEO](/blog/facebook-ads-vs-google-ads-vs-seo).",
+      },
+      {
+        type: "h2",
+        text: "How search has changed (and why it matters)",
+      },
+      {
+        type: "p",
+        text: "Google results look different than they did two years ago. For a lot of questions, an AI Overview now answers at the top, and fewer people scroll down to click.",
+      },
+      {
+        type: "p",
+        text: "A study by Seer Interactive tracked over 3,000 search terms across 42 organizations. For informational searches with an AI Overview, the share of people clicking an organic result fell 61% between mid-2024 and September 2025. Even on searches without an AI Overview, clicks fell 41%. People are getting answers from Google, ChatGPT and other AI tools without clicking.",
+      },
+      {
+        type: "p",
+        text: "There's a bright side in the same study. Brands cited inside the AI Overview got 35% more organic clicks than those that weren't. So the goal isn't just ranking anymore. It's being the source Google and AI tools trust enough to quote.",
+      },
+      {
+        type: "p",
+        text: "What does that mean for an accountant? Two things. First, local searches like \"tax accountant near me\" still send people straight to the map results and your Google Business Profile, so local SEO matters more than ever. Second, generic how-to articles (\"what is a T4\") get swallowed by AI answers. The content that still earns clicks is specific, experienced and local.",
+      },
+      {
+        type: "h2",
+        text: "The two halves of accounting SEO",
+      },
+      {
+        type: "table",
+        head: [
+          "",
+          "Local SEO",
+          "Website SEO",
+        ],
+        rows: [
+          [
+            "Where you show up",
+            "The map results and Google Maps",
+            "The regular results below the map",
+          ],
+          [
+            "What drives it",
+            "Google Business Profile, reviews, distance, citations",
+            "Service pages, content, backlinks, technical health",
+          ],
+          [
+            "How fast it moves",
+            "Weeks to a few months",
+            "Several months to a year",
+          ],
+          [
+            "Best for",
+            "\"Near me\" and \"[service] in [city]\" searches",
+            "Specific services, niches and questions",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Most firms should start with local SEO. It moves faster, the searches are high intent, and your competition is a handful of firms nearby, not every accounting website in the country.",
+      },
+      {
+        type: "h2",
+        text: "Step 1: Pick the right keywords",
+      },
+      {
+        type: "p",
+        text: "Everything starts here. If you target the wrong searches, nothing else matters.",
+      },
+      {
+        type: "p",
+        text: "The pattern we see again and again: services and situations get searched, industries mostly don't. In our Keyword Planner research, terms like \"accountant for dentists\" or \"CPA for contractors\" get close to zero searches in most cities. Nationally, a few niches do have real volume, like \"dental cpa\" at about 720 searches a month in the US, which matters if you serve that niche remotely. But situation searches have real volume almost everywhere:",
+      },
+      {
+        type: "table",
+        head: [
+          "Keyword (US)",
+          "Monthly searches",
+        ],
+        rows: [
+          [
+            "tax accountant",
+            "12,100",
+          ],
+          [
+            "bookkeeping services",
+            "18,100",
+          ],
+          [
+            "small business accountant",
+            "6,600",
+          ],
+          [
+            "tax resolution services",
+            "2,400",
+          ],
+          [
+            "back taxes help",
+            "1,600",
+          ],
+          [
+            "cpa for small business",
+            "1,300",
+          ],
+          [
+            "real estate cpa",
+            "1,000",
+          ],
+          [
+            "unfiled tax returns",
+            "480",
+          ],
+          [
+            "crypto tax accountant",
+            "210",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: Google Keyword Planner, US, 12-month average. For Canadian firms, terms like \"T1134\" (about 1,600 searches a month) and \"section 85 rollover\" (about 880) show that very specific tax topics can be worth a page of their own.",
+      },
+      {
+        type: "p",
+        text: "Map each keyword to the page that should rank for it: local terms to your home page or location page, each service to its own service page, and questions to articles. We walk through the whole process in our guide to SEO keyword research for accountants.",
+      },
+      {
+        type: "h2",
+        text: "Step 2: Win local SEO and your Google Business Profile",
+      },
+      {
+        type: "p",
+        text: "Google says local results are based mainly on three things: relevance (how well your profile matches the search), distance (how far you are from the person searching) and prominence (how well known your firm is, including reviews, links and mentions across the web).",
+      },
+      {
+        type: "p",
+        text: "You can't move your office closer to everyone. But you can control relevance and prominence:",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Choose the most accurate primary category, like Accountant, Certified Public Accountant, Tax Preparation Service or Bookkeeping Service, and add secondary categories for other services.",
+          "Fill in every field: services, description, hours (including evenings in tax season), service areas, attributes.",
+          "Add real photos of your office and team.",
+          "Get a steady stream of Google reviews, and reply to every one.",
+          "Make sure your name, address and phone number match everywhere online.",
+          "Post updates and answer common questions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Reviews deserve special attention, but never filter who gets asked. Sending only happy clients to Google is called review gating and it breaks Google's rules. See [review gating](/blog/review-gating-accounting-firms) for the right way to ask. We cover the rest of local SEO, from categories to citations, in our guide to [local SEO for accounting firms](/blog/local-seo-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Step 3: Build a website Google (and people) understand",
+      },
+      {
+        type: "p",
+        text: "Your website needs to do two jobs: help Google understand exactly what you do and where, and turn visitors into calls. Most accounting websites fail the first job because they cram every service onto one \"Services\" page.",
+      },
+      {
+        type: "list",
+        items: [
+          "One page per core service, with its own heading, explanation, pricing approach and FAQ.",
+          "One page per office or main service area, if you serve more than one city.",
+          "A clear page structure: home, services, about (with real bios and credentials), reviews, contact, articles.",
+          "Fast loading on phones. Google's Core Web Vitals give clear targets.",
+          "Structured data (schema) that tells Google your firm name, address, services and reviews.",
+          "Calls to action for people ready to talk and for people still researching.",
+        ],
+      },
+      {
+        type: "p",
+        text: "That last point matters more than most firms think. Only a small share of visitors are ready to book today. We explain how to talk to the rest in [your accounting website only talks to the 5% ready to buy](/blog/accounting-website-conversion). We cover the full build, from structure to speed, in our guide to designing an accounting website for SEO.",
+      },
+      {
+        type: "h2",
+        text: "Step 4: Create content worth finding",
+      },
+      {
+        type: "p",
+        text: "Content is still how you rank for specific services and questions. But the bar is higher now. Google's own guidance says AI tools are fine to use, but publishing lots of pages without adding value can break its spam policy on scaled content abuse. And finance is what Google calls a \"Your Money or Your Life\" topic, where accuracy and real expertise count for more.",
+      },
+      {
+        type: "p",
+        text: "So write what only your firm can write:",
+      },
+      {
+        type: "list",
+        items: [
+          "Answers to the questions clients actually ask you, in your words.",
+          "Real examples (anonymized) of problems you've solved.",
+          "Local specifics: state or provincial rules, local deadlines, local industries.",
+          "Clear authorship, with the accountant's name, credentials and a short bio.",
+          "Updates when the rules change, with the date.",
+        ],
+      },
+      {
+        type: "p",
+        text: "You don't need to publish weekly. Two strong, specific articles a month will beat eight generic ones. AI can help with research, outlines and technical tasks, as long as a qualified person reviews everything. We show exactly how in our guide to using Claude for SEO.",
+      },
+      {
+        type: "h2",
+        text: "Step 5: Earn backlinks and mentions",
+      },
+      {
+        type: "p",
+        text: "Backlinks (links from other websites to yours) are still one of the strongest signals that your site is trustworthy. Google counts links, articles and directory listings as part of prominence for local results too.",
+      },
+      {
+        type: "p",
+        text: "For accounting firms, the best links usually come from relationships you already have: professional associations, local business groups, chambers of commerce, partners like lawyers and financial planners, software directories and local media looking for a tax expert to quote. Never buy links. Google's spam policies treat paid links meant to manipulate rankings as link spam. We cover a full list of ideas in our guide to earning backlinks.",
+      },
+      {
+        type: "h2",
+        text: "Step 6: Show up in AI search",
+      },
+      {
+        type: "p",
+        text: "More people are asking ChatGPT, Google's AI Mode and other assistants to recommend an accountant. There's no separate trick for this. The same things that build trust with Google build trust with AI tools: a complete Google Business Profile, consistent details across the web, reviews, clear service pages and being mentioned on other reputable sites.",
+      },
+      {
+        type: "p",
+        text: "A few specific steps help:",
+      },
+      {
+        type: "list",
+        items: [
+          "Make sure your service pages state plainly what you do, who for and where. AI tools quote clear sentences.",
+          "Add an FAQ to each service page.",
+          "Keep your details consistent on directories that AI tools read, like your Google, Bing and Apple Maps listings.",
+          "Claim your firm's profiles where you can. We explain one in [how to claim your ChatGPT business profile](/blog/chatgpt-business-profile-accounting-firms).",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Step 7: Measure what matters",
+      },
+      {
+        type: "p",
+        text: "Rankings are a leading metric, not the goal. Track the full path:",
+      },
+      {
+        type: "table",
+        head: [
+          "What to track",
+          "Where",
+          "Why",
+        ],
+        rows: [
+          [
+            "Impressions and clicks by page and keyword",
+            "Google Search Console",
+            "Shows what you rank for and where you're growing",
+          ],
+          [
+            "Calls, direction requests and website clicks",
+            "Google Business Profile performance",
+            "Shows if local SEO is working",
+          ],
+          [
+            "Form fills and booked calls from organic",
+            "Google Analytics 4 and your CRM",
+            "Shows leads from SEO",
+          ],
+          [
+            "Signed clients and revenue from organic",
+            "Your CRM",
+            "The number that actually matters",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Check monthly, not daily. SEO moves slowly, and a single week tells you almost nothing.",
+      },
+      {
+        type: "h2",
+        text: "Common SEO mistakes accounting firms make",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "One page for every service.",
+            "Google can't rank one page for ten different services.",
+          ],
+          [
+            "Targeting industries nobody searches.",
+            "Check search volume before you build a page.",
+          ],
+          [
+            "Generic, AI-written articles.",
+            "They don't rank and they don't build trust.",
+          ],
+          [
+            "Inconsistent business details.",
+            "Different phone numbers or addresses across directories confuse Google.",
+          ],
+          [
+            "Ignoring reviews.",
+            "Reviews are one of the strongest local signals you control.",
+          ],
+          [
+            "Buying cheap backlinks.",
+            "It can get your site penalized.",
+          ],
+          [
+            "Judging SEO after a month.",
+            "Give it 6 months before you decide.",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Your 90-day SEO plan",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Month 1: Research keywords, fix your Google Business Profile, and make your name, address and phone consistent everywhere.",
+          "Month 1: Set up Google Search Console, Google Analytics 4 and call tracking.",
+          "Month 2: Build or rewrite one page for each core service, with an FAQ.",
+          "Month 2: Start asking every happy client for a Google review, using the same process for everyone.",
+          "Month 3: Publish two specific articles that answer real client questions.",
+          "Month 3: Get listed on your associations, local chamber and partner sites.",
+          "Every month: Check Search Console and your CRM, and adjust.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "How long does SEO take for an accounting firm?",
+            "Local SEO can improve within a few weeks to a few months. Ranking your website for competitive services usually takes 6 to 12 months of steady work.",
+          ],
+          [
+            "Is SEO or Google Ads better for accountants?",
+            "Google Ads brings leads in days but you pay for every click. SEO takes months but each click is free once you rank. Most firms run ads while SEO builds.",
+          ],
+          [
+            "What keywords should accountants target for SEO?",
+            "Services and situations people actually search, like tax accountant in your city, bookkeeping services or unfiled tax returns. Check search volume before building pages for industries.",
+          ],
+          [
+            "Do accountants still need SEO with AI search?",
+            "Yes. AI tools rely on the same signals: a complete Google Business Profile, reviews, clear service pages and mentions on other sites. Firms cited in AI answers also tend to get more clicks.",
+          ],
+          [
+            "How much does SEO cost for an accounting firm?",
+            "It depends on whether you do it yourself or hire help. Firms doing it in-house mostly spend time. Agencies typically charge a monthly retainer, and the work should include local SEO, service pages, content and link building.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want to know where your firm stands on Google?",
+        text: "We'll review your Google Business Profile, website and rankings and show you the fastest wins. Book a call and I'll walk you through it.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
     slug: "accounting-firm-offers",
     tag: "Positioning",
     title:
@@ -6019,6 +6420,1358 @@ export const blogPosts: BlogPost[] = [
         type: "cta",
         title: "Need ads that people actually stop for?",
         text: "We plan and produce Facebook ad creative for accounting and tax firms, from selfie video scripts to carousels. Book a call and I'll show you what would work for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "local-seo-accounting-firms",
+    tag: "SEO/AEO",
+    title: "Local SEO for Accountants: How to Rank Your Google Business Profile",
+    date: "February 20, 2026",
+    excerpt: "How accounting firms get into the map results for \"accountant near me\" and \"tax preparer in [city]\": categories, reviews, citations, location pages and what to post.",
+    metaTitle: "Local SEO for Accountants: Rank Your Google Profile",
+    metaDescription: "How accounting firms rank in Google's map results: Business Profile categories, reviews, citations, location pages and what actually moves rankings.",
+    image: "/blog-local-seo-accounting-firms.webp",
+    imageAlt: "Local SEO for accountants and Google Business Profile",
+    summary: [
+      "Google ranks local results on relevance, distance and prominence. You can't change distance, so focus on the other two.",
+      "Your primary category, a complete profile and a steady flow of reviews are the biggest levers you control.",
+      "Back it up with consistent listings across the web and a page on your website for each location you serve.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "When someone searches \"accountant near me\" or \"tax preparer in Phoenix\", the first thing they usually see is the map, with three firms listed under it. Those three get most of the calls. Getting into that group is what local SEO is about.",
+      },
+      {
+        type: "p",
+        text: "The good news is that you're not competing with every accounting website in the country, just the firms near you. And most of them haven't done the basics. This guide covers what moves the map results and what doesn't. For how local SEO fits with the rest of your search strategy, see our [complete guide to SEO for accountants](/blog/seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "How Google ranks local results",
+      },
+      {
+        type: "p",
+        text: "Google says its local results are based mainly on three things:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Relevance:",
+            "how well your Business Profile matches what someone searched. Complete, detailed information helps Google make the match.",
+          ],
+          [
+            "Distance:",
+            "how far you are from the person searching, or from the place named in the search.",
+          ],
+          [
+            "Prominence:",
+            "how well known your firm is. Google says this includes information from across the web, like links, articles and directories, and that your review count and rating factor in.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Distance is mostly out of your hands. That's why a firm across town can outrank you for someone standing near their office. So the work is making your relevance and prominence strong enough to show up in a wider radius. Google also says plainly that there's no way to pay for a better local ranking.",
+      },
+      {
+        type: "h2",
+        text: "Get your categories right",
+      },
+      {
+        type: "p",
+        text: "Your primary category is one of the most important settings in your whole profile, and a lot of firms get it wrong. Pick the one that matches the searches you most want to show up for:",
+      },
+      {
+        type: "table",
+        head: [
+          "If you mostly do",
+          "Primary category to consider",
+        ],
+        rows: [
+          [
+            "General accounting for businesses",
+            "Accountant",
+          ],
+          [
+            "Work led by licensed CPAs",
+            "Certified Public Accountant",
+          ],
+          [
+            "Tax returns and tax help",
+            "Tax Preparation Service",
+          ],
+          [
+            "Monthly bookkeeping",
+            "Bookkeeping Service",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Then add secondary categories for other things you genuinely offer, like Tax Consultant or Payroll Service. Don't add categories for services you don't provide. It won't help, and it attracts the wrong calls.",
+      },
+      {
+        type: "h2",
+        text: "Fill in everything",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Business name exactly as it appears on your sign and website. No keywords stuffed in.",
+          "Address, or a service area if you don't meet clients at your office.",
+          "Phone number that rings somewhere it gets answered.",
+          "Hours, including special hours for tax season and holidays.",
+          "Services, each with a short description.",
+          "A business description that says who you help, with what and where.",
+          "Photos of your office, your team and your signage.",
+          "Website link pointing to your home page or location page.",
+          "Appointment link, if you use online booking.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Hours matter more than most firms realize. If you're closed when someone searches, Google may show a competitor who's open. We explain why evening availability can mean more calls in [how to get more phone calls from your Google Business Profile](/blog/gbp-phone-calls).",
+      },
+      {
+        type: "h2",
+        text: "Reviews: the lever you control most",
+      },
+      {
+        type: "p",
+        text: "Review count and rating are part of prominence, and they're also what people look at before they call. A firm with 120 reviews at 4.8 stars looks like the safe choice next to one with 9.",
+      },
+      {
+        type: "p",
+        text: "What works:",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask every client, at the moment they're happiest: right after you file, after you resolve a notice, after you save them money.",
+          "Make it easy. Send the direct review link by text or email.",
+          "Ask everyone the same way. Don't filter who gets asked based on whether they're happy. That's review gating, and it breaks Google's rules.",
+          "Reply to every review within a few days, good or bad. Never confirm someone is a client or share details about their taxes in a reply.",
+          "Aim for a steady flow, a few every month, rather than a burst once a year.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And never write fake reviews or pay for them. In the US, the FTC's rule on fake reviews took effect in 2024 and allows penalties for buying or faking them.",
+      },
+      {
+        type: "h2",
+        text: "Make your details match everywhere",
+      },
+      {
+        type: "p",
+        text: "Google cross-checks your firm against other sites. If your address is different on Yelp, your old phone number is on a directory and your firm name is spelled two ways, that weakens trust. These listings are called citations.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Google Business Profile",
+          "Bing Places and Apple Business Connect (Apple Maps)",
+          "Yelp, BBB and your local chamber of commerce",
+          "Professional directories, like your state CPA society or provincial CPA body where available",
+          "Software directories, like QuickBooks ProAdvisor or Xero advisor listings",
+          "Facebook and LinkedIn",
+        ],
+      },
+      {
+        type: "p",
+        text: "Use the exact same name, address and phone number on all of them. Getting listed on associations and local groups also earns you links, which help your website too. We cover more of those in [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Back it up with your website",
+      },
+      {
+        type: "p",
+        text: "Your website and your profile work together. Google looks at your site to understand what you do and where. So:",
+      },
+      {
+        type: "list",
+        items: [
+          "Link your profile to a page that clearly states your city and services.",
+          "If you serve several cities, create a real page for each, with local details, not the same page with the city name swapped.",
+          "Put your name, address and phone in the footer, matching your profile.",
+          "Add LocalBusiness or AccountingService structured data.",
+          "Embed a map on your contact page.",
+        ],
+      },
+      {
+        type: "p",
+        text: "We go deeper into page structure and speed in [how to design an accounting website for SEO](/blog/accounting-website-design-seo).",
+      },
+      {
+        type: "h2",
+        text: "Posts, Q&A and photos",
+      },
+      {
+        type: "p",
+        text: "Google lets you post updates to your profile. They're not a huge ranking factor on their own, but they keep your profile fresh and give searchers more reasons to call. Post about deadlines, new services, office hours in tax season and short tips. Add new photos every few months.",
+      },
+      {
+        type: "p",
+        text: "If you don't have time to write posts every week, AI can help draft them, as long as you check them before they go live. We show how in [how accountants can use Claude for SEO](/blog/claude-seo-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Which searches to track",
+      },
+      {
+        type: "p",
+        text: "Local rankings change depending on where someone is standing, so one search from your office doesn't tell the whole story. Track a short list of searches across your area:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"accountant near me\" and \"accountant [city]\"",
+          "\"tax preparer near me\" and \"tax preparation [city]\"",
+          "\"CPA [city]\"",
+          "\"bookkeeper [city]\", if you offer bookkeeping",
+        ],
+      },
+      {
+        type: "p",
+        text: "Not sure which ones get searched in your area? Start with [SEO keyword research for accountants](/blog/seo-keyword-research-accountants). Then watch your Business Profile performance report for calls, direction requests and website clicks. That's the clearest sign local SEO is working.",
+      },
+      {
+        type: "h2",
+        text: "A 30-day local SEO checklist",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Pick the right primary and secondary categories.",
+          "Fill in every field and add 10 or more real photos.",
+          "Set tax-season and holiday hours.",
+          "Fix your name, address and phone on your top 10 listings.",
+          "Start asking every client for a review, the same way every time.",
+          "Reply to every existing review.",
+          "Link your profile to a page that names your city and services.",
+          "Post one update a week.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "How do accountants rank higher on Google Maps?",
+            "Choose the right primary category, complete every field in your Google Business Profile, earn a steady flow of reviews, keep your details consistent across the web and link to a strong local page on your website.",
+          ],
+          [
+            "What Google Business Profile category should an accounting firm use?",
+            "Pick the one that matches your main service, such as Accountant, Certified Public Accountant, Tax Preparation Service or Bookkeeping Service, and add secondary categories for other services you offer.",
+          ],
+          [
+            "How many reviews does an accounting firm need?",
+            "There's no magic number. Aim to have more recent reviews than the firms you compete with in the map results, and keep adding a few every month.",
+          ],
+          [
+            "Can I rank in a city where I don't have an office?",
+            "It's hard in the map results, because distance matters. A strong service-area setup and a genuinely useful page for that city can help you show up in the regular results there.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want more calls from Google Maps?",
+        text: "We set up and manage Google Business Profiles for accounting firms, from categories to reviews. Book a call and I'll show you what's holding your profile back.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "backlinks-for-accountants",
+    tag: "SEO/AEO",
+    title: "How Accountants Can Earn Backlinks and Build Site Authority",
+    date: "February 6, 2026",
+    excerpt: "Backlinks still tell Google your firm is trustworthy. Here are practical ways accounting firms can earn them without buying links or risking a penalty.",
+    metaTitle: "Backlinks for Accountants: How to Build Authority",
+    metaDescription: "Practical ways accounting firms earn backlinks: associations, partners, local media, guest articles and useful resources, plus which link tactics to avoid.",
+    image: "/blog-backlinks-for-accountants.webp",
+    imageAlt: "How accountants can earn backlinks and build site authority",
+    summary: [
+      "Backlinks are links from other websites to yours. Google treats good ones as a sign of trust, for both website rankings and local results.",
+      "The best links for accountants come from relationships you already have: associations, local groups, referral partners, software directories and local media.",
+      "Never buy links or join link schemes. Google's spam policies treat them as link spam, and a penalty can undo years of work.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Two firms can have equally good websites and still rank very differently. A big reason is backlinks: other websites linking to yours. To Google, a link from a trusted site is like a referral. The more trusted referrals you have, the more Google trusts you.",
+      },
+      {
+        type: "p",
+        text: "The good news for accountants is that you probably have more link opportunities than you think. You're part of associations, you work with other professionals and local media always need tax experts. This guide covers how to turn that into links. For how backlinks fit into the bigger picture, see our [complete guide to SEO for accountants](/blog/seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Why backlinks still matter",
+      },
+      {
+        type: "p",
+        text: "Google has said for years that links help it discover pages and understand how important they are. For local results, Google says prominence is based partly on information from across the web, like links, articles and directories. So backlinks help both your website rankings and your spot in the map results.",
+      },
+      {
+        type: "p",
+        text: "They also matter for AI search. AI tools tend to recommend firms that are mentioned on other reputable sites, not just firms that describe themselves well.",
+      },
+      {
+        type: "h2",
+        text: "What makes a good link",
+      },
+      {
+        type: "table",
+        head: [
+          "Good links",
+          "Links to avoid",
+        ],
+        rows: [
+          [
+            "From real organizations you're connected to",
+            "Paid links or \"guest posts\" sold by the hundred",
+          ],
+          [
+            "Relevant to accounting, business or your city",
+            "Random sites with no connection to you",
+          ],
+          [
+            "On a page people actually read",
+            "Link farms and directory networks",
+          ],
+          [
+            "Earned because you're useful",
+            "Link exchanges done just for links",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "One link from your state CPA society or a local newspaper is worth more than a hundred links from sites nobody visits.",
+      },
+      {
+        type: "h2",
+        text: "12 ways accountants can earn backlinks",
+      },
+      {
+        type: "h3",
+        text: "Links from organizations you belong to",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Professional associations.",
+            "Many state CPA societies, provincial CPA bodies, the National Association of Enrolled Agents and bookkeeping associations have member directories.",
+          ],
+          [
+            "Chambers of commerce and business groups.",
+            "Most list members with a link. Many also feature members in newsletters.",
+          ],
+          [
+            "Alumni associations.",
+            "Your university may list alumni businesses or feature alumni in articles.",
+          ],
+          [
+            "Software partner directories.",
+            "If you're a QuickBooks ProAdvisor, Xero partner or similar, your listing usually links to your site.",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Links from relationships",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Referral partners.",
+            "Lawyers, financial planners, mortgage brokers and real estate agents often have a \"trusted partners\" page. Offer to list them on yours too, but only where the referral is real.",
+          ],
+          [
+            "Clients.",
+            "Some business clients will happily mention you on their site, for example in a \"our partners\" section. Never make it a condition of anything.",
+          ],
+          [
+            "Local sponsorships.",
+            "Sponsoring a local team, charity event or school fundraiser often comes with a link from their site. Choose ones you'd support anyway.",
+          ],
+          [
+            "Speaking and workshops.",
+            "Teach a tax session for a local business group, library or university. Event pages usually link to the speaker.",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Links you earn by being useful",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Local media.",
+            "Reporters need tax experts every tax season and every time rules change. Reach out to local news sites, and respond to journalist request services.",
+          ],
+          [
+            "Guest articles.",
+            "Write a genuinely useful article for an industry publication your clients read, like a trade association for contractors or a real estate investor group.",
+          ],
+          [
+            "Tools and resources.",
+            "A simple calculator, deadline calendar or checklist can attract links from people who want to share it. We cover ideas in [website tools that bring in leads](/blog/accounting-website-tools).",
+          ],
+          [
+            "Original data.",
+            "If you can share anonymized patterns from your work, like how far behind most catch-up clients are, other sites will cite it.",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Unlinked mentions and citations",
+      },
+      {
+        type: "p",
+        text: "Sometimes a site mentions your firm without linking. Search for your firm name now and then, and politely ask the site to add a link. It's one of the easiest wins.",
+      },
+      {
+        type: "p",
+        text: "Business listings (also called citations) matter too, especially for local results. Make sure your name, address and phone number are identical everywhere. We cover the full list in [local SEO for accounting firms](/blog/local-seo-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "What to never do",
+      },
+      {
+        type: "p",
+        text: "Google's spam policies say that buying or selling links meant to manipulate rankings, excessive link exchanges and automated link building count as link spam. Sites caught doing it can lose rankings or be removed from results.",
+      },
+      {
+        type: "list",
+        items: [
+          "Don't buy links, \"SEO packages\" promising hundreds of backlinks, or private blog network links.",
+          "Don't trade links with every firm that asks.",
+          "Don't use keyword-stuffed anchor text everywhere, like \"best tax accountant in Dallas\".",
+          "Don't buy expired domains to redirect their links to your site. Google added a specific policy on expired domain abuse in 2024.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If someone offers you hundreds of backlinks for a few hundred dollars, that's the kind Google penalizes.",
+      },
+      {
+        type: "h2",
+        text: "Make your site worth linking to",
+      },
+      {
+        type: "p",
+        text: "People link to pages that are useful. Before you start outreach, make sure you have something worth linking to:",
+      },
+      {
+        type: "list",
+        items: [
+          "Clear service pages with real information, not just \"contact us for a quote\".",
+          "Guides that answer specific questions better than anything else online.",
+          "A professional, fast website that people trust at a glance.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your site needs work first, start with [how to design an accounting website for SEO](/blog/accounting-website-design-seo). And if you're not sure which pages to build, [SEO keyword research for accountants](/blog/seo-keyword-research-accountants) will tell you what people are searching for.",
+      },
+      {
+        type: "h2",
+        text: "A simple monthly routine",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Get listed on one new association, directory or partner site.",
+          "Pitch one local journalist or publication.",
+          "Ask one partner or client about a mention.",
+          "Search for unlinked mentions of your firm name.",
+          "Track new links in Google Search Console under Links.",
+        ],
+      },
+      {
+        type: "p",
+        text: "You can speed up the research side, like finding publications and drafting pitches, with AI. We show how in [how accountants can use Claude for SEO](/blog/claude-seo-accounting-firms). Just write the final pitch yourself. Journalists can tell.",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "How do accountants get backlinks?",
+            "Start with organizations you already belong to, like associations, chambers of commerce and software partner directories. Then build links through referral partners, local media, speaking and useful resources on your site.",
+          ],
+          [
+            "Should accountants buy backlinks?",
+            "No. Google's spam policies treat paid links meant to manipulate rankings as link spam, which can cost you rankings.",
+          ],
+          [
+            "How many backlinks does an accounting firm need?",
+            "There's no set number. A handful of strong, relevant links often matters more than hundreds of weak ones. Compare yourself to the firms ranking above you.",
+          ],
+          [
+            "Do directory listings count as backlinks?",
+            "Some do, and consistent listings also help local SEO. Focus on real directories people use, like associations, chambers and software partner listings.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want to build your firm's authority?",
+        text: "We help accounting firms earn the links and mentions that move rankings. Book a call and I'll show you the best opportunities for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "claude-seo-accounting-firms",
+    tag: "SEO/AEO",
+    title: "How Accountants Can Use Claude to Handle Technical and Content SEO",
+    date: "January 23, 2026",
+    excerpt: "How accounting firms can use Claude, Anthropic's AI assistant, to speed up SEO: keyword research, page briefs, schema, Search Console analysis, technical fixes and content, without breaking Google's rules.",
+    metaTitle: "How Accountants Can Use Claude for SEO",
+    metaDescription: "How accounting firms use Claude for SEO: keywords, Search Console analysis, schema, technical fixes and content, plus where a human still has to check.",
+    image: "/blog-claude-seo-accounting-firms.webp",
+    imageAlt: "How accountants can use Claude for technical and content SEO",
+    summary: [
+      "Claude is good at the slow parts of SEO: grouping keywords, analyzing Search Console exports, writing schema, drafting briefs and checking pages.",
+      "Google allows AI-assisted content, but publishing lots of pages without adding value breaks its scaled content abuse policy. Use AI to help, not to mass-produce.",
+      "Accounting is a high-trust topic. A qualified person has to check every fact, number and rule before anything goes live.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "SEO has a lot of slow, repetitive work: sorting keywords, writing meta descriptions, checking pages, formatting schema, turning a client question into a structured article. That's exactly the kind of work AI is good at.",
+      },
+      {
+        type: "p",
+        text: "We use Claude, Anthropic's AI assistant, for much of this at Shorecrest, and this guide shows how accountants can do the same. It also covers where you have to be careful, because accounting is a topic where one wrong number can cost a client money. For the full SEO picture, see our [complete guide to SEO for accountants](/blog/seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "First, the rules",
+      },
+      {
+        type: "p",
+        text: "Google's guidance is clear: AI-assisted content is fine, but using AI to generate many pages without adding value for users can violate its spam policy on scaled content abuse. Google judges the result, not the tool.",
+      },
+      {
+        type: "p",
+        text: "And finance is what Google calls a \"Your Money or Your Life\" topic. Google holds those pages to a higher standard of accuracy and expertise. So the rule for accountants is simple: Claude can do the drafting, sorting and checking. A qualified person owns every fact.",
+      },
+      {
+        type: "h2",
+        text: "Set it up once: a Project for your firm",
+      },
+      {
+        type: "p",
+        text: "In Claude, a Project lets you save instructions and reference files that apply to every chat inside it. Set one up for your firm's SEO with:",
+      },
+      {
+        type: "list",
+        items: [
+          "A short description of your firm: services, locations, ideal clients and what makes you different.",
+          "Your writing style: a few examples of emails or articles that sound like you.",
+          "Rules: the jurisdictions you work in, terms to avoid (like \"guaranteed\"), and that every rule or number must be flagged for checking.",
+          "Reference material: your service list, pricing approach and common client questions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Now every request starts with that context, so you're not explaining your firm from scratch each time.",
+      },
+      {
+        type: "h2",
+        text: "Technical SEO tasks",
+      },
+      {
+        type: "h3",
+        text: "Analyze your Search Console data",
+      },
+      {
+        type: "p",
+        text: "Export your performance report from Google Search Console as a spreadsheet and give it to Claude. Ask things like:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Which pages get lots of impressions but few clicks? Suggest better titles and meta descriptions for each.\"",
+          "\"Which searches are we ranking on page two for? Group them by the page that should rank.\"",
+          "\"Which pages lost clicks compared with the previous period?\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "This is usually where the fastest wins hide: pages already close to page one that need a better title or a bit more depth.",
+      },
+      {
+        type: "h3",
+        text: "Write structured data (schema)",
+      },
+      {
+        type: "p",
+        text: "Schema is code that tells Google your firm name, address, services, reviews and FAQs. Claude can write it for you. Give it your details and ask for AccountingService or LocalBusiness schema, plus FAQPage schema for a service page. Then test it with Google's Rich Results Test before adding it to your site.",
+      },
+      {
+        type: "h3",
+        text: "Audit pages",
+      },
+      {
+        type: "p",
+        text: "Paste in a page's text or HTML and ask Claude to check it against a list: one clear H1, a title under about 60 characters, a meta description, internal links, image alt text, a clear call to action. It's a fast way to review a whole site, page by page.",
+      },
+      {
+        type: "h3",
+        text: "Fix code",
+      },
+      {
+        type: "p",
+        text: "If your site is custom-built, Claude Code (Anthropic's coding tool) can make changes directly in your site's code, like adding schema, fixing broken links or compressing images. Have your developer review the changes before they go live. On platforms like WordPress, Squarespace or Wix, Claude can still tell you exactly which settings to change.",
+      },
+      {
+        type: "h2",
+        text: "Content SEO tasks",
+      },
+      {
+        type: "h3",
+        text: "Keyword grouping and page planning",
+      },
+      {
+        type: "p",
+        text: "Give Claude a keyword list from Google Keyword Planner and ask it to group the keywords by search intent and suggest which page should target each group. It's also good at spotting gaps, like a service you offer with no page. We cover the research side in [SEO keyword research for accountants](/blog/seo-keyword-research-accountants).",
+      },
+      {
+        type: "h3",
+        text: "Briefs before drafts",
+      },
+      {
+        type: "p",
+        text: "Instead of asking for a finished article, ask for a brief first: the main question, who's asking, the sections, the FAQs and what makes it different from what already ranks. Then you add your experience: the real example, the local rule, the mistake you see clients make. That's the part AI can't invent, and it's what makes content rank.",
+      },
+      {
+        type: "h3",
+        text: "Drafting and editing",
+      },
+      {
+        type: "p",
+        text: "Once the brief has your input, Claude can draft the article in your style. Then edit it. Check every number, deadline and rule against official sources like the IRS or CRA. Add your name and credentials as the author.",
+      },
+      {
+        type: "h3",
+        text: "The small stuff",
+      },
+      {
+        type: "list",
+        items: [
+          "Titles and meta descriptions for every page.",
+          "Image alt text.",
+          "Google Business Profile posts. See [local SEO for accounting firms](/blog/local-seo-accounting-firms) for what to post.",
+          "FAQ answers for service pages.",
+          "Outreach emails to associations, partners and journalists. Rewrite them in your own words before sending. See [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Prompts you can copy",
+      },
+      {
+        type: "table",
+        head: [
+          "Task",
+          "Prompt",
+        ],
+        rows: [
+          [
+            "Titles",
+            "\"Here are 10 pages with their current title and main keyword. Write a new title under 60 characters for each that includes the keyword and a reason to click.\"",
+          ],
+          [
+            "Brief",
+            "\"Create a brief for a service page on catch-up tax filing for small businesses in Texas. Include the questions clients ask, sections and FAQs. Flag anything that needs checking.\"",
+          ],
+          [
+            "Schema",
+            "\"Write AccountingService JSON-LD for our firm using these details. Include address, phone, hours and services.\"",
+          ],
+          [
+            "Audit",
+            "\"Review this page against our SEO checklist and list the top 5 fixes in order of impact.\"",
+          ],
+          [
+            "Search Console",
+            "\"From this export, list pages ranking 8 to 20 with over 200 impressions, and suggest what to add to each.\"",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Where you still need a human",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Every tax rule, deadline, threshold and number.",
+          "Anything that sounds like advice for a specific situation.",
+          "Your real examples and opinions.",
+          "Compliance with your professional rules on advertising.",
+          "The final decision on what gets published.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Also keep client information out of any AI tool unless your firm has approved it and you understand how the data is handled. You don't need client data for SEO anyway.",
+      },
+      {
+        type: "h2",
+        text: "How AI fits with the rest of your site",
+      },
+      {
+        type: "p",
+        text: "AI can help you produce better pages faster, but it can't fix a website that's hard to use or a structure Google can't understand. Make sure the foundation is right first. We cover that in [how to design an accounting website for SEO](/blog/accounting-website-design-seo).",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Can accountants use AI to write SEO content?",
+            "Yes. Google allows AI-assisted content, but publishing many pages without adding value can break its spam policy on scaled content abuse. Use AI to research and draft, then add your expertise and check every fact.",
+          ],
+          [
+            "Is Claude good for SEO?",
+            "It's useful for keyword grouping, analyzing Search Console exports, writing schema, auditing pages and drafting content. A person still needs to check accuracy, especially for tax topics.",
+          ],
+          [
+            "Will Google penalize AI-written accounting content?",
+            "Google judges the content, not the tool. Thin, generic or inaccurate pages can rank poorly or break spam policies whether a person or AI wrote them.",
+          ],
+          [
+            "What SEO tasks can AI not do for an accounting firm?",
+            "It can't add your real experience, verify tax rules for you or decide what's right for your clients. Those still need a qualified person.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want SEO done for you, with AI and a human?",
+        text: "We use AI to move faster and people to make sure it's right. Book a call and I'll show you what we'd do first for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "accounting-website-design-seo",
+    tag: "Website",
+    title: "How to Design an Accounting Firm Website for SEO",
+    date: "January 9, 2026",
+    excerpt: "How to structure an accounting firm website so Google understands it and visitors call: service pages, location pages, speed, schema, internal links and calls to action.",
+    metaTitle: "How to Design an Accounting Website for SEO",
+    metaDescription: "How accounting firms should structure their website for SEO: service and location pages, speed, mobile, schema, internal links and calls to action.",
+    image: "/blog-accounting-website-design-seo.webp",
+    imageAlt: "How to design an accounting firm website for SEO",
+    summary: [
+      "Give every core service and every main location its own page. One \"Services\" page can't rank for ten services.",
+      "Each page needs one clear topic, a clear heading, an FAQ, proof and a way to contact you, and it has to load fast on a phone.",
+      "Tie it together with internal links, structured data and your Google Business Profile so Google understands exactly what you do and where.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "A lot of accounting websites look fine and still don't rank. The usual reason isn't the design. It's the structure. Google can't tell what the firm does, for whom or where, because everything is crammed onto a few pages.",
+      },
+      {
+        type: "p",
+        text: "This guide covers how to structure an accounting website so it ranks and turns visitors into calls. If you're starting from scratch, read it before you hire a designer. For how the website fits into the rest of your SEO, see our [complete guide to SEO for accountants](/blog/seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Start with the structure",
+      },
+      {
+        type: "p",
+        text: "Here's a simple structure that works for most firms:",
+      },
+      {
+        type: "table",
+        head: [
+          "Page",
+          "Purpose",
+        ],
+        rows: [
+          [
+            "Home",
+            "Who you help, with what, where. Links to every service.",
+          ],
+          [
+            "One page per core service",
+            "Ranks for that service. Example: corporate tax, bookkeeping, catch-up filing, tax planning.",
+          ],
+          [
+            "One page per location",
+            "Only if you serve more than one city or have more than one office.",
+          ],
+          [
+            "About",
+            "Real bios, credentials and photos. Builds trust.",
+          ],
+          [
+            "Reviews or results",
+            "Proof, without promising outcomes.",
+          ],
+          [
+            "Articles",
+            "Answers to client questions. Supports your service pages.",
+          ],
+          [
+            "Contact or booking",
+            "Phone, form, map, hours.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Which services get their own page should come from what people search, not just what you offer. Some services get plenty of searches. Others barely any. We show how to check in [SEO keyword research for accountants](/blog/seo-keyword-research-accountants).",
+      },
+      {
+        type: "h2",
+        text: "How to build a service page",
+      },
+      {
+        type: "p",
+        text: "Each service page should focus on one service and answer everything someone would want to know before calling:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "A clear heading",
+            "with the service and, if relevant, the location: \"Corporate Tax Accountant in Austin\".",
+          ],
+          [
+            "Who it's for",
+            "and the problems you solve, in the words clients use.",
+          ],
+          [
+            "What's included",
+            "and how the process works, step by step.",
+          ],
+          [
+            "How pricing works.",
+            "Even a range or \"flat fee per year\" builds trust.",
+          ],
+          [
+            "Proof:",
+            "reviews, credentials, types of clients you work with.",
+          ],
+          [
+            "An FAQ",
+            "with the questions you hear on calls.",
+          ],
+          [
+            "Two calls to action:",
+            "one for people ready to talk, one for people still researching.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "That last point is easy to miss. Most visitors aren't ready to book today. Give them something to take with them, like a checklist or a guide. We cover this in [your accounting website only talks to the 5% ready to buy](/blog/accounting-website-conversion).",
+      },
+      {
+        type: "h2",
+        text: "Location pages done right",
+      },
+      {
+        type: "p",
+        text: "If you serve several cities, a page for each can help you rank there. But Google treats near-identical pages with the city name swapped as low value. Each location page should have something real:",
+      },
+      {
+        type: "list",
+        items: [
+          "Your office address and a map, if you have an office there.",
+          "Local details: state or provincial rules, local industries you serve, local deadlines.",
+          "Reviews from clients in that area.",
+          "Photos of that office or team.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And it should match the Google Business Profile for that location. We explain how the two work together in [local SEO for accounting firms](/blog/local-seo-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Speed and mobile",
+      },
+      {
+        type: "p",
+        text: "Most people looking for a local accountant are on their phone. Google measures page experience with Core Web Vitals, and gives clear targets:",
+      },
+      {
+        type: "table",
+        head: [
+          "Metric",
+          "What it measures",
+          "Good score",
+        ],
+        rows: [
+          [
+            "Largest Contentful Paint (LCP)",
+            "How fast the main content loads",
+            "2.5 seconds or less",
+          ],
+          [
+            "Interaction to Next Paint (INP)",
+            "How fast the page responds to taps",
+            "200 milliseconds or less",
+          ],
+          [
+            "Cumulative Layout Shift (CLS)",
+            "How much the page jumps around",
+            "0.1 or less",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Check your scores in Google Search Console or PageSpeed Insights. The usual fixes are compressing images, removing heavy sliders and video backgrounds, and cutting plugins you don't use.",
+      },
+      {
+        type: "p",
+        text: "On mobile, make the phone number tap-to-call and visible at the top. Many of your leads will call rather than fill out a form.",
+      },
+      {
+        type: "h2",
+        text: "The technical basics",
+      },
+      {
+        type: "checklist",
+        items: [
+          "One H1 per page, describing the page's topic.",
+          "A unique title (under about 60 characters) and meta description for every page.",
+          "Clean, readable URLs, like /services/corporate-tax.",
+          "Your name, address and phone in the footer, matching your Google Business Profile.",
+          "AccountingService or LocalBusiness structured data, plus FAQPage on pages with FAQs.",
+          "An XML sitemap submitted in Google Search Console.",
+          "HTTPS on every page.",
+          "Descriptive alt text on images.",
+          "No broken links or pages that return errors.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If this list feels technical, AI can help with a lot of it, from writing schema to checking titles. We show how in [how accountants can use Claude for SEO](/blog/claude-seo-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Internal links",
+      },
+      {
+        type: "p",
+        text: "Internal links connect your pages and tell Google which ones matter most. Link from your home page to every service. Link from articles to the service they relate to. Link between related services. Use descriptive link text, like \"our catch-up filing service\", not \"click here\".",
+      },
+      {
+        type: "h2",
+        text: "Trust signals",
+      },
+      {
+        type: "p",
+        text: "Accounting is a high-trust decision. Google also looks for signs of experience and expertise on finance topics. Make them easy to find:",
+      },
+      {
+        type: "list",
+        items: [
+          "Real team photos and bios with credentials (CPA, EA, CPA in Canada).",
+          "Professional memberships, with links where possible.",
+          "Reviews, embedded or quoted with permission.",
+          "Author names and credentials on articles.",
+          "A clear privacy policy, especially if you collect information on forms.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Memberships and partner listings are also a source of backlinks. See [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "A quick website SEO audit",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Does every core service have its own page?",
+          "Does each page have one clear topic and heading?",
+          "Is the phone number tappable at the top on mobile?",
+          "Do your pages pass Core Web Vitals?",
+          "Do your name, address and phone match your Google Business Profile?",
+          "Is structured data in place and valid?",
+          "Do your articles link to your service pages?",
+          "Is there a next step for people who aren't ready to book?",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What pages should an accounting firm website have?",
+            "A home page, one page per core service, location pages if you serve several cities, an about page with bios, reviews, articles and a contact page.",
+          ],
+          [
+            "Do accounting firms need a separate page for each service?",
+            "Yes, for any service you want to rank for. One page covering ten services is hard for Google to rank for any of them.",
+          ],
+          [
+            "How fast should an accounting website load?",
+            "Google's target for Largest Contentful Paint is 2.5 seconds or less. Check your scores in Search Console or PageSpeed Insights.",
+          ],
+          [
+            "Does website design affect SEO?",
+            "Structure, speed, mobile usability and clear content all affect SEO. Colors and fonts matter less than whether Google and visitors can quickly understand what you do.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want a website that ranks and brings in calls?",
+        text: "We build and fix accounting firm websites with SEO built in from the start. Book a call and I'll review yours.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "seo-keyword-research-accountants",
+    tag: "SEO/AEO",
+    title: "SEO Keyword Research for Accountants: What to Target",
+    date: "December 26, 2025",
+    excerpt: "Which searches an accounting firm should actually target for SEO, how to find them for free and how to match each one to the right page, with real search volume data.",
+    metaTitle: "SEO Keyword Research for Accountants",
+    metaDescription: "How accounting firms find the right SEO keywords: local, service and situation searches, real search volumes, free tools and how to map keywords to pages.",
+    image: "/blog-seo-keyword-research-accountants.webp",
+    imageAlt: "SEO keyword research for accountants",
+    summary: [
+      "Target four kinds of searches: local (\"accountant near me\"), services (\"bookkeeping services\"), situations (\"unfiled tax returns\") and questions.",
+      "Check volume before building pages. Industry terms barely get searched at the city level, while specific tax topics often do. A few industries, like \"dental cpa\", have real national volume.",
+      "Give each group of keywords one page, and judge them by the clients they bring, not by search volume alone.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most accounting firms pick SEO keywords by guessing. They write a page for \"accountant for dentists\" because they work with dentists, or target \"tax services\" because that's what they do. Then nothing happens.",
+      },
+      {
+        type: "p",
+        text: "Keyword research fixes that. It tells you what people actually type, how often, and which searches are worth a page. This guide covers how to do it for free, with real numbers from Google Keyword Planner. For where keywords fit in the bigger picture, see our [complete guide to SEO for accountants](/blog/seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "The four kinds of searches",
+      },
+      {
+        type: "table",
+        head: [
+          "Type",
+          "Example",
+          "Best page",
+        ],
+        rows: [
+          [
+            "Local",
+            "\"accountant near me\", \"CPA Denver\"",
+            "Home page or location page, plus your Google Business Profile",
+          ],
+          [
+            "Service",
+            "\"bookkeeping services\", \"small business accountant\"",
+            "A service page",
+          ],
+          [
+            "Situation",
+            "\"unfiled tax returns\", \"IRS letter help\"",
+            "A service page or a detailed guide",
+          ],
+          [
+            "Question",
+            "\"do I need an accountant for my LLC\"",
+            "An article that links to a service page",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Local and situation searches usually bring the most ready-to-hire people. Question searches bring people earlier in the process, and many get answered by AI Overviews now, so pick those carefully.",
+      },
+      {
+        type: "h2",
+        text: "What people actually search",
+      },
+      {
+        type: "p",
+        text: "Here's what some common searches look like in the US, as monthly averages from Google Keyword Planner:",
+      },
+      {
+        type: "table",
+        head: [
+          "Keyword (US)",
+          "Monthly searches",
+        ],
+        rows: [
+          [
+            "tax preparation near me",
+            "135,000 (much higher in tax season)",
+          ],
+          [
+            "cpa near me",
+            "90,500",
+          ],
+          [
+            "accountant near me",
+            "40,500",
+          ],
+          [
+            "bookkeeping services",
+            "18,100",
+          ],
+          [
+            "tax accountant",
+            "12,100",
+          ],
+          [
+            "small business accountant",
+            "6,600",
+          ],
+          [
+            "tax planning services",
+            "2,400",
+          ],
+          [
+            "back taxes help",
+            "1,600",
+          ],
+          [
+            "real estate cpa",
+            "1,000",
+          ],
+          [
+            "unfiled tax returns",
+            "480",
+          ],
+          [
+            "crypto tax accountant",
+            "210",
+          ],
+          [
+            "s corp accountant",
+            "90",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "A few patterns jump out. \"Near me\" searches are huge, which is why local SEO matters so much. We cover that in [local SEO for accounting firms](/blog/local-seo-accounting-firms). Business services have steady volume all year. And specific niches like real estate or crypto have smaller numbers, but the people searching know exactly what they need.",
+      },
+      {
+        type: "p",
+        text: "In Canada, very specific tax terms can be surprisingly popular. \"T1134\" gets about 1,600 searches a month and \"section 85 rollover\" about 880. Those are perfect topics for a firm that does that work.",
+      },
+      {
+        type: "h2",
+        text: "Industries vs. situations",
+      },
+      {
+        type: "p",
+        text: "This is the mistake we see most. Firms build pages for industries, like dentists, contractors or therapists, because that's how they think about their clients. But in our Keyword Planner research, most industry terms get close to zero searches at the city level.",
+      },
+      {
+        type: "table",
+        head: [
+          "Industry keyword (US, national)",
+          "Monthly searches",
+        ],
+        rows: [
+          [
+            "dental cpa",
+            "720",
+          ],
+          [
+            "accountant for contractors",
+            "320",
+          ],
+          [
+            "accountant for dentists",
+            "260",
+          ],
+          [
+            "accountant for therapists",
+            "40",
+          ],
+          [
+            "cpa for contractors",
+            "40",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Nationally, some of these have real volume, which is useful if you serve a niche across the country. But split 720 searches across every city in the US and there's almost nothing left for one town. Most people don't search by their industry. They search by their problem. A contractor types \"behind on business taxes\" or \"bookkeeper for small business\", not \"accountant for contractors\". So:",
+      },
+      {
+        type: "list",
+        items: [
+          "Build pages around services and situations first.",
+          "Mention the industries you serve on those pages, with examples.",
+          "Build a dedicated industry page when you serve that niche nationally and the numbers justify it, like dental CPA work.",
+        ],
+      },
+      {
+        type: "p",
+        text: "We saw the same pattern in paid search. On Google Ads, industry campaigns cost over 10x more per lead than service campaigns. We break that down in [Google Ads for accountants](/blog/google-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "How to do keyword research for free",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "List your services and the problems clients bring you.",
+            "Use the words clients say on calls, not industry terms.",
+          ],
+          [
+            "Check volume in Google Keyword Planner.",
+            "It's free inside a Google Ads account. Enter your services and your city or state.",
+          ],
+          [
+            "Look at Google itself.",
+            "Type a keyword and note the autocomplete suggestions and the \"People also ask\" questions.",
+          ],
+          [
+            "Check Google Search Console.",
+            "If your site is live, it shows the searches you already appear for.",
+          ],
+          [
+            "Look at who ranks.",
+            "If the top results are big national sites, it's a hard keyword. If they're local firms, you have a chance.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "AI can speed up steps 1 and 5, and group a long keyword list into pages in seconds. We show how in [how accountants can use Claude for SEO](/blog/claude-seo-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Map keywords to pages",
+      },
+      {
+        type: "p",
+        text: "Each page should target one main keyword and a few close variations. Don't make two pages compete for the same keyword. Here's an example for a firm in Houston:",
+      },
+      {
+        type: "table",
+        head: [
+          "Page",
+          "Main keyword",
+          "Variations",
+        ],
+        rows: [
+          [
+            "Home",
+            "accountant houston",
+            "cpa houston, accounting firm houston",
+          ],
+          [
+            "Bookkeeping service page",
+            "bookkeeping services houston",
+            "small business bookkeeper houston",
+          ],
+          [
+            "Back taxes service page",
+            "unfiled tax returns help",
+            "behind on taxes, back tax filing",
+          ],
+          [
+            "Article",
+            "do I need a cpa for my llc",
+            "llc tax accountant",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Once you know your pages, structure your site around them. See [how to design an accounting website for SEO](/blog/accounting-website-design-seo).",
+      },
+      {
+        type: "h2",
+        text: "How to prioritize",
+      },
+      {
+        type: "p",
+        text: "Don't chase the biggest numbers. Score each keyword on three things:",
+      },
+      {
+        type: "list",
+        items: [
+          "Value: how much is a client from this search worth to you?",
+          "Intent: is this person ready to hire, or just curious?",
+          "Difficulty: who's ranking now, and can you realistically beat them?",
+        ],
+      },
+      {
+        type: "p",
+        text: "A keyword with 200 searches a month from business owners who need catch-up filing can be worth more than one with 20,000 from people looking for a free return.",
+      },
+      {
+        type: "p",
+        text: "Harder keywords usually need more authority behind them, which comes from links and mentions on other sites. That's covered in [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Keep it updated",
+      },
+      {
+        type: "p",
+        text: "Search behavior changes with the seasons and the rules. Tax preparation searches spike in tax season. New rules create new searches overnight. Check your Search Console data every month and revisit your keyword list every quarter.",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What keywords should accountants use for SEO?",
+            "Local terms like accountant or CPA plus your city, service terms like bookkeeping services, situation terms like unfiled tax returns, and the questions clients ask you.",
+          ],
+          [
+            "How do I find keywords for my accounting firm?",
+            "Use Google Keyword Planner for volume, Google autocomplete and People also ask for ideas, and Google Search Console for searches you already appear in.",
+          ],
+          [
+            "Should accountants target industry keywords?",
+            "Usually not as the main SEO focus. Most industry terms get very few searches. Target services and situations, and mention industries on those pages.",
+          ],
+          [
+            "How many keywords should one page target?",
+            "One main keyword and a handful of close variations. Give different topics their own pages.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want a keyword plan for your firm?",
+        text: "We'll research what your clients actually search and map it to the pages you need. Book a call and I'll walk you through it.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
