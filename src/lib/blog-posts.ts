@@ -68,6 +68,14 @@ export function getToc(post: BlogPost) {
     .map((b) => ({ id: slugify(b.text), text: b.text }));
 }
 
+/** Inline links in article text use markdown syntax: [anchor text](/path). */
+export const INLINE_LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
+
+/** Article text with link markup removed, for word counts and schema. */
+export function stripLinks(text: string) {
+  return text.replace(INLINE_LINK, "$1");
+}
+
 /** Rough reading time at ~230 words per minute. */
 export function readingTime(post: BlogPost) {
   const text = post.content
@@ -81,7 +89,7 @@ export function readingTime(post: BlogPost) {
       return "";
     })
     .join(" ");
-  return Math.max(1, Math.round(text.split(/\s+/).length / 230));
+  return Math.max(1, Math.round(stripLinks(text).split(/\s+/).length / 230));
 }
 
 export const blogPosts: BlogPost[] = [
@@ -403,7 +411,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "My recommendation: start with an instant form that has qualifying questions, and make the follow-up fast. If lead quality becomes the problem, test a landing page with a survey.",
+        text: "My recommendation: start with an instant form that has qualifying questions, and make the follow-up fast. If lead quality becomes the problem, test a landing page with a survey. We go through every option in [how to improve Facebook lead quality](/blog/improve-facebook-lead-quality).",
       },
       {
         type: "h3",
@@ -4161,6 +4169,1280 @@ export const blogPosts: BlogPost[] = [
         type: "cta",
         title: "Want help building your first asset?",
         text: "We build intake forms, calculators and other tools for accounting, bookkeeping and tax firms, and run the ads that drive traffic to them. If your website isn't doing any work for you yet, book a call and we'll find the right asset for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "facebook-ads-overdue-tax-filing",
+    tag: "Facebook Ads",
+    title: "Facebook Ads for Overdue Tax Filing and Tax Debt Clients",
+    date: "May 1, 2026",
+    excerpt: "Back tax filing is one of the best services an accounting firm can sell on Facebook. Here's how to find people who are years behind, what to say to them, and what it cost in a real account.",
+    metaTitle: "Facebook Ads for Overdue Tax Filing Clients",
+    metaDescription: "How accounting firms use Facebook ads to reach people behind on their taxes: the angles, copy, offer and follow-up that worked, with real lead cost data.",
+    image: "/blog-facebook-ads-overdue-tax-filing.webp",
+    imageAlt: "Facebook ads for overdue tax filing and tax debt clients",
+    summary: [
+      "Overdue filing is one of the cheapest services to advertise on Facebook. In one firm's account, \"behind on taxes\" ads cost $13 a lead, while tax-savings ads cost $48 to $111.",
+      "People who are behind feel shame and dread, so the ad has to remove judgment fast and answer \"will you report me?\" and \"what will this cost?\"",
+      "Sell a clear catch-up offer with flat or staged pricing, keep \"debt\" and promises out of the ad copy, and call every lead back within the hour.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "If you want one service to start with on Facebook, make it overdue tax filing. People who are years behind on their returns already know they have a problem. They've been avoiding it, it's sitting on their chest, and when an ad names it, they stop scrolling.",
+      },
+      {
+        type: "p",
+        text: "I've run these campaigns for tax and bookkeeping firms in the US and Canada, and this article breaks down what worked: who these people are, which ad angles brought in the cheapest leads, what to say (and what not to say), and how to turn the leads into signed clients. If you want the bigger picture first, start with our [complete guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Why overdue filing works so well on Facebook",
+      },
+      {
+        type: "p",
+        text: "Facebook doesn't work like Google. Nobody opens Instagram looking for an accountant. So the ad has to interrupt someone with a problem they already feel. That's exactly what back taxes are.",
+      },
+      {
+        type: "p",
+        text: "Here's what that looked like in one Canadian firm's ad account. Same firm, same market, different angles:",
+      },
+      {
+        type: "table",
+        head: [
+          "Ad angle",
+          "Cost per lead (CAD)",
+        ],
+        rows: [
+          [
+            "Behind on your taxes",
+            "$12.83",
+          ],
+          [
+            "Catch up no matter how far behind",
+            "$19.63",
+          ],
+          [
+            "Ignoring a tax notice",
+            "$23.23",
+          ],
+          [
+            "Too many CRA notices",
+            "$29.79",
+          ],
+          [
+            "Overpaying in taxes",
+            "$48.37",
+          ],
+          [
+            "Pay less in taxes",
+            "$93.28",
+          ],
+          [
+            "Six-figure earners",
+            "$111.41",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: the firm's Meta Ads account. That's almost a 9x gap between the cheapest and most expensive angle. The urgent ones won by a mile, and across the whole account, Facebook ads brought in 98 signed clients.",
+      },
+      {
+        type: "p",
+        text: "The reason being is simple. \"You might be overpaying\" is a maybe. \"You haven't filed in four years\" is a problem keeping someone up at night.",
+      },
+      {
+        type: "h2",
+        text: "Who you're actually talking to",
+      },
+      {
+        type: "p",
+        text: "We went through over 200 sales calls with people who were behind on their taxes. The same things came up again and again. More than half had unfiled returns. About 4 in 10 worried they couldn't afford to fix it. About a third were missing records. A smaller group was already dealing with tax debt, penalties or active collection letters.",
+      },
+      {
+        type: "p",
+        text: "And the feelings were the same too: shame, dread, avoidance, overwhelm. A lot of them felt alone in it, and some were quietly angry at a previous accountant who let things slide.",
+      },
+      {
+        type: "p",
+        text: "Their biggest fears, in their own words, were:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Am I going to be judged?\"",
+          "\"Is it too late to fix this?\"",
+          "\"Will you report me to the IRS or CRA?\"",
+          "\"How much is this going to cost me?\"",
+          "\"Do I have to explain everything from the beginning?\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "Now, every one of those fears is a reason not to fill out your form. So the job of the ad is to answer them before they come up.",
+      },
+      {
+        type: "h2",
+        text: "The ad angles that work",
+      },
+      {
+        type: "p",
+        text: "These are the angles that consistently brought in leads for our clients. Notice that every one leads with the symptom, not the service:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Behind on filing.",
+            "\"Years behind on your taxes? Here's how catching up actually works.\" Simple, direct, and the cheapest angle in our data.",
+          ],
+          [
+            "The unopened letter.",
+            "\"Got a tax letter you haven't opened yet?\" A lot of people have one sitting on the counter. In the US, that might be a CP14 balance due notice or a CP2000. In Canada, a CRA notice of assessment or a request for information.",
+          ],
+          [
+            "No judgment.",
+            "\"Most owners we help are 2 to 4 years behind. No lecture.\" This kills the shame in one line.",
+          ],
+          [
+            "Flat fee.",
+            "\"Flat-rate catch-up filing. No surprise hourly bills.\" Price certainty is a big deal for someone who's scared of the bill.",
+          ],
+          [
+            "Before it gets worse.",
+            "\"The IRS (or CRA) doesn't always call first.\" Unfiled returns can surface through slips, 1099s and third-party data before anyone contacts you. Use this carefully, and without threats.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Not every angle will win for your firm, so test three or four at once. Creative is targeting now, and in one campaign, two ads to the same audience with the same offer cost $20 and $113 per lead. If you want to go deeper on formats, here's our breakdown of [which ad creative to use and when](/blog/facebook-ad-creative-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "What not to say in the ad",
+      },
+      {
+        type: "p",
+        text: "This is where firms get in trouble. Meta doesn't allow ads that assert or imply something about a person's financial situation, and it's strict about promises. So the copy that feels the most powerful is often the copy that gets rejected.",
+      },
+      {
+        type: "table",
+        head: [
+          "Don't",
+          "Do",
+        ],
+        rows: [
+          [
+            "\"Drowning in tax debt?\"",
+            "\"Most owners we help are 2 to 4 years behind on filing.\"",
+          ],
+          [
+            "\"Get the IRS off your back.\"",
+            "\"Got a letter from the IRS or CRA? Here's what to do next.\"",
+          ],
+          [
+            "\"We'll make your tax problems disappear.\"",
+            "\"Here's what the first 7 days of catching up look like.\"",
+          ],
+          [
+            "\"Guaranteed penalty relief.\"",
+            "\"Flat-rate catch-up filing. No surprise hourly bills.\"",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep the words \"debt\", \"garnishment\" and \"guarantee\" out of your ads. You can talk about tax debt on your website and in this kind of article. In the ad itself, talk about filing, letters and catching up. We go through the full list of rules, and how to keep your account in good standing, in our guide to [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Build the offer before the ad",
+      },
+      {
+        type: "p",
+        text: "An ad can't fix a vague offer. \"We help with back taxes\" isn't an offer. This is:",
+      },
+      {
+        type: "list",
+        items: [
+          "A clear first step: a free 15-minute review of where they stand.",
+          "What happens next: \"We pull your IRS or CRA records, list what's missing and give you a flat quote.\"",
+          "How pricing works: a flat fee per year filed, or staged payments by milestone.",
+          "A timeline: \"Here's what the first 7 days look like.\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "Every one of those removes an unknown. And unknowns are what keep people stuck. In the US, many firms anchor the scope to what the IRS usually expects to see filed, which is often the last six years. In Canada, some clients may be candidates for the CRA's Voluntary Disclosures Program. Mention those things on the call, not in the ad.",
+      },
+      {
+        type: "h2",
+        text: "Instant form or landing page?",
+      },
+      {
+        type: "p",
+        text: "For overdue filing, we usually start with Meta's instant form because it's the cheapest way to get volume. One Canadian firm running an overdue-filing instant form under the Special Ad Category paid about $26 CAD per lead.",
+      },
+      {
+        type: "p",
+        text: "Add 2 or 3 questions that help you prioritize, written without judgment:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Roughly how many years are unfiled? No judgment.\" With options like 1, 2 to 3, 4 or more, and \"I'm not sure, that's fine\".",
+          "\"Is this for a business or personal return?\"",
+          "\"Have you received any letters from the IRS or CRA?\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you're getting plenty of leads but too many are a poor fit, that's a lead quality problem, and there are a few ways to fix it. We cover them in [how to improve Facebook lead quality](/blog/improve-facebook-lead-quality).",
+      },
+      {
+        type: "h2",
+        text: "The follow-up is where you win",
+      },
+      {
+        type: "p",
+        text: "Someone who's been avoiding their taxes for years will lose their nerve quickly. If you don't reach them within the hour, a lot of them go back to avoiding it. And many will fill out a form for two or three firms on the same day.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Send a text within 5 minutes, even after hours: \"Hi, it's Sam from the firm. Got your request. No judgment here, most people we help are a few years behind.\"",
+          "Call within the hour during business hours. Give one person the job.",
+          "Follow up on days 1, 2, 4 and 7. Each message answers one fear: cost, judgment, how long it takes.",
+          "Before the call, send a short video from the accountant so they know who they're talking to.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And on the call itself, the goal isn't to diagnose their whole tax history. It's to make them feel safe and give them a clear plan. If you're getting conversations but not clients, the problem usually isn't Facebook. Here's [why Facebook leads don't turn into clients](/blog/facebook-leads-not-converting), and how to fix it.",
+      },
+      {
+        type: "h2",
+        text: "What to expect",
+      },
+      {
+        type: "p",
+        text: "For context, in that same firm's account, about 3 in every 100 leads became a signed client, at a cost of about $1,000 per client. The average first engagement was worth about $3,500. That's roughly a 3.5x return on the ad spend from the first engagement alone, and catch-up clients often stay on for yearly filing and bookkeeping.",
+      },
+      {
+        type: "p",
+        text: "Your numbers will be different. US costs are usually higher, and your follow-up will matter as much as the ads. But the pattern holds: lead with the problem, remove the shame, make the price clear and call back fast.",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Can accounting firms advertise tax debt help on Facebook?",
+            "Yes, but carefully. Meta doesn't allow ads that imply a person's financial situation, so avoid phrases like \"drowning in tax debt\". Lead with filing, letters and catching up, and keep words like \"debt\" and \"guarantee\" out of the ad copy.",
+          ],
+          [
+            "How much do Facebook ads for back tax filing cost?",
+            "In one firm's account, overdue-filing angles cost $13 to $30 CAD per lead, compared with $48 to $111 for tax-savings angles. US costs are often higher. Judge results by cost per signed client, not cost per lead.",
+          ],
+          [
+            "What should the ad offer people who are behind on taxes?",
+            "A clear first step, like a short review of where they stand, plus a flat or staged price and a simple timeline. Removing unknowns does more than any discount.",
+          ],
+          [
+            "Do I need the Special Ad Category for back tax ads?",
+            "If you advertise in the US, or your ads talk about money problems, turn it on. It limits targeting, so the ad copy has to speak directly to people who are behind.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want to sell catch-up filing on Facebook?",
+        text: "We run overdue-filing campaigns for tax and accounting firms, from the ads to the follow-up. Book a call and I'll show you what it could look like for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "meta-ads-compliance-accounting-firms",
+    tag: "Facebook Ads",
+    title: "Meta Ads Compliance for Accounting Firms: How to Avoid Getting Banned",
+    date: "April 17, 2026",
+    excerpt: "Accounting firms get ads rejected and accounts restricted for the same handful of reasons. Here's how to stay compliant with Meta's rules and your professional rules, and keep your account in good standing.",
+    metaTitle: "Meta Ads Compliance for Accounting Firms",
+    metaDescription: "How accounting firms keep Facebook ads compliant: the Special Ad Category, copy rules, professional standards and keeping your ad account in good standing.",
+    image: "/blog-meta-ads-compliance-accounting-firms.webp",
+    imageAlt: "Meta ads compliance for accounting firms",
+    summary: [
+      "Most rejections come from two things: copy that implies someone's financial situation, and promises like \"guaranteed\" results.",
+      "If you advertise in the US or talk about money problems, use the Special Ad Category for financial products and services, and write ads that target with words, not settings.",
+      "Meta judges the whole account, not just one ad. A verified business, a matching landing page and fewer rejected ads keep you in good standing.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Getting an ad rejected is annoying. Getting your ad account restricted is a real problem. Your campaigns stop, your leads stop, and getting it back can take weeks.",
+      },
+      {
+        type: "p",
+        text: "Accounting firms are more exposed to this than most businesses, because Meta treats money-related ads with extra care. I've seen a firm's account restricted over a single ad that implied a guarantee. So this article covers how to stay on the right side of Meta's rules, your professional rules, and how to look trustworthy in Meta's eyes. For everything else about running the ads, see our [complete guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants).",
+      },
+      {
+        type: "p",
+        text: "One note before we start: Meta changes its policies often. Treat this as a practical guide, and check the current rules in Ads Manager and Meta's Advertising Standards before you launch.",
+      },
+      {
+        type: "h2",
+        text: "Rule 1: Know when the Special Ad Category applies",
+      },
+      {
+        type: "p",
+        text: "In January 2025, Meta replaced its Credit category with a broader one called financial products and services. It's required for financial services ads from advertisers based in the US or showing ads to people in the US. Meta's standards also say advertisers targeting Canada and parts of Europe need to self-identify as it rolls out there.",
+      },
+      {
+        type: "p",
+        text: "Meta's examples are things like credit, insurance, investments and bank accounts. Tax and bookkeeping aren't on that list. But Meta reviews and classifies ads on its own, and an ad that mentions taxes owed, debt or money stress can get flagged. If it's flagged and you didn't declare the category, the ad gets rejected.",
+      },
+      {
+        type: "p",
+        text: "So our approach is simple: turn it on for US campaigns and for any campaign that touches money problems. When it's on:",
+      },
+      {
+        type: "list",
+        items: [
+          "Age is fixed at 18 to 65+, and all genders are included.",
+          "Locations must cover at least a 15-mile (25 km) radius, so no ZIP or postal code targeting.",
+          "No lookalike audiences or saved audiences, and detailed targeting is limited.",
+          "Some customer lists can't be used.",
+        ],
+      },
+      {
+        type: "p",
+        text: "That sounds like a big loss, and it changes how you write ads. You can't rely on settings to find the right people anymore, so the copy has to do it. That's why [ad creative matters more than targeting](/blog/facebook-ad-creative-accounting-firms) for accounting firms now.",
+      },
+      {
+        type: "h2",
+        text: "Rule 2: Never imply someone's financial situation",
+      },
+      {
+        type: "p",
+        text: "This is the rule most firms break without realizing it. Meta's personal attributes policy says ads can't assert or imply things about a person, including their financial status. The test is simple: does the ad sound like it knows something about the reader?",
+      },
+      {
+        type: "table",
+        head: [
+          "Gets rejected",
+          "Usually approved",
+        ],
+        rows: [
+          [
+            "\"Are you drowning in tax debt?\"",
+            "\"Most owners we help are 2 to 4 years behind on filing.\"",
+          ],
+          [
+            "\"You owe the IRS and you know it.\"",
+            "\"Got a letter from the IRS or CRA? Here's what to do next.\"",
+          ],
+          [
+            "\"Struggling to pay your taxes?\"",
+            "\"Flat-rate catch-up filing. No surprise hourly bills.\"",
+          ],
+          [
+            "\"Your business is losing money to taxes.\"",
+            "\"Many business owners overpay because their books are behind.\"",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Notice the pattern. The approved versions talk about other people, the situation or the service. They never point at \"you\" and state a money problem.",
+      },
+      {
+        type: "p",
+        text: "Full transparency: some of the best-performing ads we've run opened with a direct question like \"Years behind on your business taxes?\" They ran and they worked. But that phrasing is in a gray area and Meta can reject it at any time. If you use it, have a safer version ready.",
+      },
+      {
+        type: "h2",
+        text: "Rule 3: No promises",
+      },
+      {
+        type: "p",
+        text: "Words like \"guaranteed\", \"eliminate\" and \"make it disappear\" are the fastest way to a rejection, and repeated rejections are how accounts get restricted. Avoid:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Guaranteed refund\" or \"guaranteed penalty relief\".",
+          "\"We'll wipe out your tax debt\" or \"settle for pennies on the dollar\".",
+          "Specific savings claims you can't back up, like \"save $20,000 this year\".",
+          "Before-and-after money claims about a specific client.",
+          "Fake urgency, like countdown timers or \"the IRS is coming\".",
+        ],
+      },
+      {
+        type: "p",
+        text: "You can still be specific. Specific about the process (\"we pull your records and file what's missing\"), the price (\"flat fee per year filed\") and the timeline (\"your plan in 7 days\"). Specific process beats vague promises, and it converts better too. You can see how we apply this to one of the most sensitive offers in [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing).",
+      },
+      {
+        type: "h2",
+        text: "Rule 4: Your professional rules apply to ads too",
+      },
+      {
+        type: "p",
+        text: "Meta's rules are only half of it. Your ads are advertising under your professional standards as well:",
+      },
+      {
+        type: "list",
+        items: [
+          "In the US, IRS Circular 230 (Section 10.30) covers advertising and solicitation for anyone practicing before the IRS. It prohibits false, fraudulent or misleading claims.",
+          "The AICPA Code of Professional Conduct has its own rules on advertising and solicitation, and your state board may add more, including rules on testimonials.",
+          "In Canada, your provincial CPA body sets advertising rules for members.",
+        ],
+      },
+      {
+        type: "p",
+        text: "In practice, that means no promised outcomes, no credentials you don't hold, no claims about other firms, and care with testimonials. If a client review mentions a dollar result, check your board's rules before you put it in an ad.",
+      },
+      {
+        type: "h2",
+        text: "How to stay in good standing with Meta",
+      },
+      {
+        type: "p",
+        text: "Here's the part most firms miss. Meta doesn't just judge each ad on its own. It looks at the whole account: who runs it, how often ads get rejected, and how people react to them. A clean history buys you some trust. A messy one makes every new ad more likely to get flagged.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Verify your business in Meta Business Manager and turn on two-factor authentication for everyone with access.",
+          "Have at least two admins, so one locked-out person doesn't lock out the business.",
+          "Verify your website domain.",
+          "Make sure the landing page matches the ad. Same offer, same wording, same firm name.",
+          "Include a privacy policy link. Instant forms require one, and your website should have one too.",
+          "Check Account Quality in Meta Business Suite every week for rejected ads or warnings.",
+          "Fix and resubmit rejected ads instead of making near-copies. A pile of rejections looks like someone testing the rules.",
+          "Don't open new ad accounts to get around a restriction. Request a review instead.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "What \"favorable\" looks like to Meta",
+      },
+      {
+        type: "p",
+        text: "Meta wants ads that people respond to and don't hide or report. In Ads Manager, each ad has quality, engagement rate and conversion rate rankings compared with other ads competing for the same audience. Ads that rank below average cost more to show.",
+      },
+      {
+        type: "p",
+        text: "The fastest way to keep those rankings healthy is to write like a real person, not an ad. Show your face, use plain language, and match the ad to what people find after they click. It also helps to make it clear who the ad is for, so the wrong people don't click and bounce. That's also one of the easiest ways to [improve your lead quality](/blog/improve-facebook-lead-quality).",
+      },
+      {
+        type: "h2",
+        text: "What to do if your ad gets rejected or your account gets restricted",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Read the reason.",
+            "Ads Manager and Account Quality tell you which policy the ad broke. Don't guess.",
+          ],
+          [
+            "Fix the actual problem.",
+            "Usually that's one phrase. Rewrite it, don't just swap a word for a synonym.",
+          ],
+          [
+            "Request a review",
+            "if you think the decision was wrong. Be short and specific.",
+          ],
+          [
+            "Don't keep resubmitting",
+            "the same ad. Repeated rejections count against the account.",
+          ],
+          [
+            "If the account is restricted,",
+            "request a review through Account Quality, and pause new ads until it's resolved.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "And remember that compliance is only the first step. A compliant ad that brings in leads you can't close is still losing money. If that's where you're stuck, read [why Facebook leads don't turn into clients](/blog/facebook-leads-not-converting).",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Do accounting firms need the Special Ad Category on Meta?",
+            "It's required for financial products and services ads from advertisers based in or targeting the US, and Meta says it's rolling out in Canada and parts of Europe. Tax and bookkeeping aren't on Meta's example list, but ads about money problems can be classified that way, so many firms turn it on to avoid rejections.",
+          ],
+          [
+            "Why do accounting firm ads get rejected on Facebook?",
+            "The most common reasons are copy that implies the reader's financial situation, promises like \"guaranteed\" results, and a landing page that doesn't match the ad.",
+          ],
+          [
+            "Can my Facebook ad account get banned for tax ads?",
+            "Accounts can be restricted after repeated policy violations. Keep the copy free of personal financial claims and promises, fix rejected ads properly and keep your business verified.",
+          ],
+          [
+            "Can accountants use client testimonials in Facebook ads?",
+            "Often yes, but check your professional rules first. Your state board or provincial CPA body may restrict testimonials, and any result shown can't be misleading.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want ads that stay compliant and still convert?",
+        text: "We write and run Meta ads for accounting and tax firms with compliance built in from day one. Book a call and I'll review where your ads stand.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "improve-facebook-lead-quality",
+    tag: "Facebook Ads",
+    title: "How to Improve Facebook Ad Lead Quality for Accounting Firms",
+    date: "April 3, 2026",
+    excerpt: "Getting plenty of Facebook leads but not enough good ones? Here's how accounting firms can fix lead quality with better forms, survey questions, landing pages and by telling Meta who actually became a client.",
+    metaTitle: "How to Improve Facebook Lead Quality for Accountants",
+    metaDescription: "How accounting firms improve Facebook lead quality: instant forms vs landing pages, qualifying questions, adding friction and Conversion Leads.",
+    image: "/blog-improve-facebook-lead-quality.webp",
+    imageAlt: "How to improve Facebook ad lead quality for accounting firms",
+    summary: [
+      "Instant forms bring the most leads for the lowest cost, but also the most people who weren't paying attention. Landing pages bring fewer, more serious leads.",
+      "If you have plenty of volume, add friction on purpose: a higher intent form, 2 or 3 qualifying questions, or a landing page with a survey that filters people out.",
+      "Tell Meta which leads became clients with Conversion Leads. Expect the cost per lead to rise. In one account, raw leads cost $17 while qualified leads cost $109.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "\"The leads are junk.\" If I had a dollar for every time a firm owner told me that, I wouldn't need to run ads. And to be honest with you, sometimes they're right. Facebook can bring in a lot of people who never pick up the phone.",
+      },
+      {
+        type: "p",
+        text: "But lead quality isn't luck. It comes from a handful of settings and decisions you control. This article covers the ones that make the biggest difference for accounting firms. If you're newer to Facebook ads, our [complete guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants) covers the whole setup first.",
+      },
+      {
+        type: "h2",
+        text: "First, check it's really a lead quality problem",
+      },
+      {
+        type: "p",
+        text: "Before you change anything, look at what's happening after the lead comes in. In one firm's CRM, about half of the leads never moved past the \"New Lead\" stage. Some of that was the CRM not being updated. But a lot of it was leads that never got a real conversation.",
+      },
+      {
+        type: "p",
+        text: "So ask three questions:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Are we reaching them?",
+            "If you're calling the next day, the lead isn't bad, it's cold. Call within the hour and text within 5 minutes.",
+          ],
+          [
+            "Are they the wrong people?",
+            "Wrong service, wrong location, no budget, wrong type of client. That's a real quality problem, and the rest of this article fixes it.",
+          ],
+          [
+            "Are they the right people who don't sign?",
+            "If you're having good conversations and not closing, that's a sales problem, not a Facebook problem. Here's [why Facebook leads don't turn into clients](/blog/facebook-leads-not-converting).",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Only the second one is truly about lead quality. And only fixing the right problem helps.",
+      },
+      {
+        type: "h2",
+        text: "Instant forms vs. landing pages",
+      },
+      {
+        type: "p",
+        text: "This is the biggest decision for lead quality. Here's the trade-off:",
+      },
+      {
+        type: "table",
+        head: [
+          "",
+          "Instant form",
+          "Landing page",
+        ],
+        rows: [
+          [
+            "How it works",
+            "Form opens inside Facebook, details pre-filled",
+            "Person clicks to your website and fills out a form",
+          ],
+          [
+            "Cost per lead",
+            "Lower",
+            "Higher",
+          ],
+          [
+            "Volume",
+            "Higher",
+            "Lower",
+          ],
+          [
+            "Quality",
+            "Mixed. Easy to submit without thinking",
+            "Usually more serious, because it takes effort",
+          ],
+          [
+            "Best for",
+            "Urgent, simple offers with fast follow-up",
+            "Higher-value services that need explaining",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "For a sense of the range: a Canadian firm running an overdue-filing instant form paid about $26 CAD per lead. A US fractional CFO firm sending people to a website form paid $136 USD per lead. Different offers and markets, so it's not a fair test, but it shows why most firms start with instant forms.",
+      },
+      {
+        type: "p",
+        text: "My rule of thumb: start with an instant form. If you're getting plenty of volume but too many poor fits, add friction. That's next.",
+      },
+      {
+        type: "h2",
+        text: "Fix 1: Use the higher intent form",
+      },
+      {
+        type: "p",
+        text: "When you build an instant form, Meta lets you choose between \"more volume\" and \"higher intent\". Higher intent adds a review step, so people have to confirm their details before they submit. It cuts down on accidental and half-hearted submissions. For accounting firms, I'd use it by default.",
+      },
+      {
+        type: "h2",
+        text: "Fix 2: Add qualifying questions",
+      },
+      {
+        type: "p",
+        text: "The fastest fix is to ask 2 or 3 questions that sort good leads from poor ones. Use multiple choice, not open text, so it's quick for them and easy for you to sort:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"What do you need help with?\" Back taxes, bookkeeping, a tax notice, business tax planning.",
+          "\"Is this for a business or personal return?\"",
+          "\"What's your business's yearly revenue?\" Use ranges.",
+          "\"How many years are unfiled? No judgment.\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "Now, here's the thing. You don't have to reject anyone on the form. The point is to know who to call first. A business with $500,000 in revenue and four years unfiled gets a call in 5 minutes. A personal return with one year behind might get a text and a booking link.",
+      },
+      {
+        type: "p",
+        text: "Meta's instant forms also support conditional questions, so the next question can change based on the answer. Use it to route people, not to make the form longer.",
+      },
+      {
+        type: "h2",
+        text: "Fix 3: Add more survey questions when volume is high",
+      },
+      {
+        type: "p",
+        text: "If you're getting more leads than your team can handle, that's a good problem. It means you can afford to filter harder. Add one or two more questions that only a serious buyer would answer, like:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"When do you want to get started?\" This month, in the next 3 months, just looking.",
+          "\"Have you worked with an accountant before?\"",
+          "\"Are you the person who makes this decision?\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "Every question you add will lower your lead volume and raise your cost per lead. That's the point. You're trading cheap leads for leads worth calling. Watch cost per booked consultation, not cost per lead, to know if it's working.",
+      },
+      {
+        type: "h2",
+        text: "Fix 4: Send people to a landing page with a survey",
+      },
+      {
+        type: "p",
+        text: "If the form still isn't filtering enough, move to a landing page. A page gives you room to do two things a form can't:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Explain the offer.",
+            "Who it's for, who it isn't for, how pricing works and what happens next. People who read that and still apply are much more serious.",
+          ],
+          [
+            "Disqualify people politely.",
+            "Use a short survey before the booking calendar. If someone isn't a fit, show them a helpful resource instead of your calendar.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "A line like \"This is for business owners with at least $250,000 in revenue\" will scare off some people. Good. Those weren't going to sign anyway. In GoHighLevel or similar tools, you can route people by their survey answers to different pages and different follow-up.",
+      },
+      {
+        type: "p",
+        text: "Landing pages also make it easier to add a short video, which helps a lot for services that need explaining. More on that in our guide to [Facebook ad creative for accounting firms](/blog/facebook-ad-creative-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Fix 5: Write ads that filter",
+      },
+      {
+        type: "p",
+        text: "Your ad copy is your first filter. If the ad says \"Need help with your taxes?\", everyone with a tax return clicks. If it says \"For contractors who are 2 or more years behind on business taxes\", the wrong people scroll past.",
+      },
+      {
+        type: "p",
+        text: "This matters even more under the Special Ad Category, where you can't narrow the audience with settings. Be specific about who it's for, and do it without implying anything about the reader's money. If you're not sure where that line is, read our guide to [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Fix 6: Tell Meta who became a client",
+      },
+      {
+        type: "p",
+        text: "By default, Meta looks for more people who fill out forms. Not clients. Just people who fill out forms. And it's very good at finding them.",
+      },
+      {
+        type: "p",
+        text: "Meta's Conversion Leads goal fixes that. Your CRM sends updates back to Meta, like \"qualified\" or \"signed\", and Meta starts looking for more people like the ones who actually became clients. It only works with instant forms, and it works best when the stage you optimize for converts somewhere between 1% and 40% of leads. Otherwise there's too little data or it isn't selective enough.",
+      },
+      {
+        type: "p",
+        text: "Be ready for the numbers. When one of our firms started optimizing for qualified leads, raw leads cost about $17 each, but qualified leads cost about $109. That's the real cost of a good lead. It was always there, just hidden in a pile of cheap ones.",
+      },
+      {
+        type: "h2",
+        text: "A simple plan",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Fix follow-up first: text in 5 minutes, call within the hour.",
+          "Switch your instant form to higher intent.",
+          "Add 2 or 3 multiple choice qualifying questions.",
+          "Write ads that say exactly who they're for.",
+          "If volume is high, add 1 or 2 more questions or test a landing page with a survey.",
+          "Connect your CRM to Meta and test Conversion Leads.",
+          "Judge everything by cost per booked consultation and cost per signed client.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you sell catch-up filing, you can see how these pieces fit together in our breakdown of [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing).",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Why are my Facebook leads low quality?",
+            "Usually it's a mix of instant forms that are too easy to submit, ads that don't say who they're for and slow follow-up. Add qualifying questions, use the higher intent form and call leads within the hour.",
+          ],
+          [
+            "Should accounting firms use instant forms or landing pages?",
+            "Start with instant forms for volume and lower cost. If too many leads are poor fits, test a landing page with a short survey, which brings fewer but more serious leads.",
+          ],
+          [
+            "How many questions should a Facebook lead form have?",
+            "Start with 2 or 3 multiple choice questions. If you have more leads than you can handle, add one or two more to filter harder.",
+          ],
+          [
+            "What is Meta's Conversion Leads goal?",
+            "It's a performance goal for instant form campaigns. Your CRM tells Meta which leads became qualified or signed, and Meta finds more people like them.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Tired of leads that go nowhere?",
+        text: "We set up forms, surveys and follow-up that filter for the clients you actually want. Book a call and I'll show you where your leads are falling through.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "facebook-leads-not-converting",
+    tag: "Facebook Ads",
+    title: "Why Your Facebook Leads Aren't Turning Into Clients",
+    date: "March 20, 2026",
+    excerpt: "If you're talking to Facebook leads and still not signing clients, the problem probably isn't Facebook. Here's how accounting firms can find the real gap, and fix the sales side.",
+    metaTitle: "Why Your Facebook Leads Aren't Becoming Clients",
+    metaDescription: "Accounting firms getting Facebook leads but no clients: how to find whether it's lead quality, follow-up or sales, and how to close more consultations.",
+    image: "/blog-facebook-leads-not-converting.webp",
+    imageAlt: "Why your Facebook leads aren't turning into clients",
+    summary: [
+      "Find the stage where leads drop off: reached, booked, showed up or signed. Each one has a different fix.",
+      "If people are booking calls and not signing, it's usually a sales gap, not a Facebook problem.",
+      "Tell prospects what happens on the call, ask the right questions, give a clear price and plan, and ask for the decision before you hang up.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "It's easy to blame Facebook. The leads are bad, they're tire kickers, they're just shopping around. And sometimes that's true. But I've seen this time and time again: a firm fixes its lead quality, gets real people on the phone, and still doesn't sign many of them.",
+      },
+      {
+        type: "p",
+        text: "At that point, it isn't a Facebook problem. It's a sales problem. And the good news is that a sales problem is a lot cheaper to fix than a marketing one. This article walks through how to find the real gap and what to do about it. For the ad side of things, see our [complete guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Find where leads drop off",
+      },
+      {
+        type: "p",
+        text: "Leads to clients doesn't paint the full picture. You need to see each stage. Pull the last 90 days from your CRM and fill this in:",
+      },
+      {
+        type: "table",
+        head: [
+          "Stage",
+          "What it tells you",
+          "If it's low",
+        ],
+        rows: [
+          [
+            "Leads reached",
+            "Is your follow-up fast enough?",
+            "Speed and persistence",
+          ],
+          [
+            "Consultations booked",
+            "Are the leads interested and qualified?",
+            "Lead quality and the first call",
+          ],
+          [
+            "Consultations attended",
+            "Did they trust you enough to show up?",
+            "Reminders and a pre-call video",
+          ],
+          [
+            "Clients signed",
+            "Did the call give them a reason to say yes?",
+            "Your sales process",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Every stage leaks a little. The question is which one leaks the most. Fixing that one stage is usually worth more than doubling your ad budget.",
+      },
+      {
+        type: "h2",
+        text: "If you're not reaching them, it's speed",
+      },
+      {
+        type: "p",
+        text: "Facebook leads go cold fast. A well-known study in Harvard Business Review found that companies that contacted leads within an hour were about seven times more likely to qualify them than those who waited longer. And people often fill out forms for two or three firms at once.",
+      },
+      {
+        type: "p",
+        text: "In one firm's CRM, about half the leads never moved past \"New Lead\". Before you blame the ads, make sure someone is texting within 5 minutes and calling within the hour, with a few follow-ups over the first week.",
+      },
+      {
+        type: "h2",
+        text: "If they're not booking, check quality and the first call",
+      },
+      {
+        type: "p",
+        text: "If you're reaching people but few of them book a consultation, either they're the wrong people or the first conversation isn't giving them a reason to take the next step. We go through how to filter for better leads in [how to improve Facebook lead quality](/blog/improve-facebook-lead-quality). The first call should be short: confirm what they need, make them feel safe, and book the consultation while you have them on the phone.",
+      },
+      {
+        type: "h2",
+        text: "If they book and don't sign, it's a sales gap",
+      },
+      {
+        type: "p",
+        text: "This is the one firms don't like to hear. If people are taking time out of their day to talk to you and still not signing, the ad did its job. Something on the call didn't.",
+      },
+      {
+        type: "p",
+        text: "I'll be honest about my own experience here. I went back through 44 of my own sales calls and graded them. Rapport was fine. But I almost never asked for the sale. Calls ended with \"I'll send you the details\" and no clear next step. In about 4 out of 10 lost deals, I found out the person wasn't a fit only after I'd pitched. And in about 1 in 5, the person who made the decision wasn't even on the call.",
+      },
+      {
+        type: "p",
+        text: "None of that is Facebook's fault. Here's what fixed it.",
+      },
+      {
+        type: "h3",
+        text: "1. Educate them on the process before the call",
+      },
+      {
+        type: "p",
+        text: "Most people have never hired an accountant this way. They don't know what the call is, how long it takes or whether they'll be pressured. Uncertainty makes people cancel, show up guarded or say \"let me think about it\".",
+      },
+      {
+        type: "p",
+        text: "So tell them. In the confirmation text and email, spell it out: \"This is a 20-minute call. We'll ask about your situation, tell you what we'd do and give you a price. If it's not a fit, we'll tell you.\" A short video from the accountant before the call does this even better.",
+      },
+      {
+        type: "h3",
+        text: "2. Ask before you pitch",
+      },
+      {
+        type: "p",
+        text: "Don't explain your services in the first five minutes. Ask questions first:",
+      },
+      {
+        type: "list",
+        items: [
+          "What's going on, and why now?",
+          "What have you tried before, and what happened?",
+          "Who else is involved in this decision, and are they on this call?",
+          "What would it mean for you to have this sorted?",
+          "Is anything stopping you from getting started this month?",
+        ],
+      },
+      {
+        type: "p",
+        text: "Then repeat their problem back in their words before you explain how you'd help. People don't care who you are until they know you can help them.",
+      },
+      {
+        type: "h3",
+        text: "3. Give one clear price and plan",
+      },
+      {
+        type: "p",
+        text: "\"It depends\" is not an answer people can say yes to. Give a clear scope, a clear price (or a clear range with what moves it) and what happens in the first week. If cost is a worry, offer a payment plan or staged pricing. Price certainty wins.",
+      },
+      {
+        type: "h3",
+        text: "4. Ask for the decision",
+      },
+      {
+        type: "p",
+        text: "This is the step most accountants skip, because it feels pushy. It isn't. Something like: \"Based on what you've told me, this is what I'd recommend. Do you want to get started?\" Then stop talking.",
+      },
+      {
+        type: "p",
+        text: "If they hesitate, ask what's making them hesitate. Usually it's one specific worry you can answer right there. \"Send me a proposal\" often means \"I'm not sure yet\", and a proposal sitting in an inbox rarely closes itself.",
+      },
+      {
+        type: "h3",
+        text: "5. Follow up like it matters",
+      },
+      {
+        type: "p",
+        text: "Some people really do need time. Book the follow-up call before you hang up, send the agreement within an hour, and check in within a few days. Don't let a warm lead go quiet for two weeks.",
+      },
+      {
+        type: "h2",
+        text: "Make sure the ad and the call match",
+      },
+      {
+        type: "p",
+        text: "One more thing that hurts close rates: an ad that promises one thing and a call that sells another. If the ad says \"flat-rate catch-up filing\" and the call turns into a long talk about monthly packages, people feel misled.",
+      },
+      {
+        type: "p",
+        text: "Keep the promise consistent from the ad to the landing page to the call. And keep it honest. Over-promising in the ad doesn't just risk your ad account (see [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms)), it sets up a call you can't close.",
+      },
+      {
+        type: "p",
+        text: "The same goes for creative. Ads that show a real person from your firm, talking plainly, attract people who already trust you a little before the call. More on that in our guide to [Facebook ad creative for accounting firms](/blog/facebook-ad-creative-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "A quick self-check",
+      },
+      {
+        type: "checklist",
+        items: [
+          "We text new leads within 5 minutes and call within the hour.",
+          "One person owns follow-up.",
+          "Every booked call gets a confirmation that explains what happens on the call.",
+          "We ask questions before we explain our services.",
+          "All decision makers are on the call.",
+          "We give one clear price and plan on the call.",
+          "We ask for the decision before hanging up.",
+          "Every lost lead gets a reason logged in the CRM.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If your offer is overdue filing, the sales call has its own challenges, mostly fear and shame. We cover how to handle those in [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing).",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Why are my Facebook leads not converting?",
+            "Find the stage where they drop off. If you're not reaching them, speed up follow-up. If they don't book, look at lead quality. If they book and don't sign, it's usually the sales process.",
+          ],
+          [
+            "How fast should accounting firms call Facebook leads?",
+            "Text within 5 minutes and call within the hour. Leads go cold quickly, and many people contact more than one firm on the same day.",
+          ],
+          [
+            "How do I close more accounting consultations?",
+            "Explain what happens on the call before it starts, ask questions before you pitch, give one clear price and plan, make sure decision makers are on the call and ask for the decision.",
+          ],
+          [
+            "Are Facebook leads worse than referrals?",
+            "They're usually colder, because the person doesn't know you yet. That's why fast follow-up, a short video and a clear process matter more for Facebook leads.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Getting leads but not clients?",
+        text: "We look at your whole process, from the ad to the signed client, and fix the stage that's leaking. Book a call and we'll find it together.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "facebook-ad-creative-accounting-firms",
+    tag: "Facebook Ads",
+    title: "Facebook Ad Creative for Accounting Firms: What to Use and When",
+    date: "March 6, 2026",
+    excerpt: "Images, carousels, selfie videos, client stories and webinars all have a job in an accounting firm's Facebook ads. Here's which format to use for which service, and why video matters when people don't understand what you sell yet.",
+    metaTitle: "Facebook Ad Creative for Accounting Firms",
+    metaDescription: "Which Facebook ad formats work for accounting firms: images, carousels, selfie videos, client stories and webinars, and when video closes the education gap.",
+    image: "/blog-facebook-ad-creative-accounting-firms.webp",
+    imageAlt: "Facebook ad creative for accounting firms: what to use and when",
+    summary: [
+      "Creative is targeting now. In one campaign, two ads with the same audience and offer cost $20 and $113 per lead.",
+      "Match the format to how much the buyer already understands. Urgent problems sell with a simple image. Services like tax planning need video to explain them.",
+      "Give Meta a range of genuinely different ads, not small variations, and refresh them before the same people see them too often.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most accounting firms spend hours on targeting and minutes on the ad itself. It should be the other way around.",
+      },
+      {
+        type: "p",
+        text: "Here's why. In one campaign we ran for a tax firm, with the same audience and the same offer, one ad cost $20 per lead and another cost $113. The only difference was the creative. That's nearly 6x the cost from one decision. This article covers the formats that work for accounting firms and when to use each one. For the full picture on running the ads, see our [complete guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Why creative matters more than ever",
+      },
+      {
+        type: "p",
+        text: "Meta's ad system now leans heavily on the ad itself to decide who sees it. Meta's own guidance is to give it a range of genuinely different ads, so it can match the right message to the right person. Small tweaks to one ad don't count.",
+      },
+      {
+        type: "p",
+        text: "And if you're under the Special Ad Category, which most firms advertising in the US should be, you can't narrow your audience much anyway. So the ad has to do the targeting. An ad about contractors with messy books finds contractors. We explain the rules behind that in [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Start with how much the buyer understands",
+      },
+      {
+        type: "p",
+        text: "Before you pick a format, ask one question: does the person seeing this ad already understand what they need?",
+      },
+      {
+        type: "list",
+        items: [
+          "Problem aware: they know they have a problem but haven't looked for help yet. \"I'm three years behind on taxes.\" They don't need much explaining. Name the problem and give them a next step.",
+          "Problem unaware: they don't know there's a problem. \"I'm probably paying too much tax, but I don't know that.\" They need to learn something before they'll act.",
+          "Solution aware: they know what fixes it and they're comparing options. These people are usually searching on Google, not scrolling Facebook.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The bigger the gap between what someone understands and what you're selling, the more the ad has to teach. And nothing teaches faster than video.",
+      },
+      {
+        type: "h2",
+        text: "The formats, and when to use each",
+      },
+      {
+        type: "h3",
+        text: "Single image",
+      },
+      {
+        type: "p",
+        text: "Simple, fast to make and great for urgent, easy-to-understand problems. One clear line of text on an image that people recognize: a sealed tax envelope, a shoebox of receipts, a calendar with a deadline circled.",
+      },
+      {
+        type: "p",
+        text: "Best for: overdue filing, tax notices, catch-up bookkeeping. These are problems people already feel, which is why images worked so well in our [overdue tax filing campaigns](/blog/facebook-ads-overdue-tax-filing).",
+      },
+      {
+        type: "h3",
+        text: "Carousel",
+      },
+      {
+        type: "p",
+        text: "A carousel lets you show several cards people swipe through. It's great for teaching in small steps or showing a process.",
+      },
+      {
+        type: "p",
+        text: "Best for: \"5 signs your books are costing you money\", \"What happens in your first week with us\", or a step-by-step of how catch-up filing works. Use it when you need a bit more explaining than one image can do.",
+      },
+      {
+        type: "h3",
+        text: "Selfie video",
+      },
+      {
+        type: "p",
+        text: "A partner or accountant talking to their phone camera for 20 to 60 seconds. No studio, no script on a teleprompter, just a real person explaining something clearly.",
+      },
+      {
+        type: "p",
+        text: "This is the format I push the most, and the reason being is simple: people don't trust companies, people trust people. Accounting is a high-trust vertical, and seeing the actual person they'd work with lowers the biggest barrier. It also tends to look like normal content, so people don't scroll past it as an ad.",
+      },
+      {
+        type: "p",
+        text: "Best for: almost everything, and especially any service that needs explaining.",
+      },
+      {
+        type: "h3",
+        text: "Client stories and UGC",
+      },
+      {
+        type: "p",
+        text: "UGC means user-generated content: videos that look like they were filmed by a regular person, not a brand. For accounting firms, the best version is a real client explaining what it was like to work with you.",
+      },
+      {
+        type: "p",
+        text: "Best for: building trust with people who are close to deciding, and retargeting people who have already seen your ads. One caution: check your state board or provincial CPA body's rules on testimonials, and never show a dollar result as a promise.",
+      },
+      {
+        type: "h3",
+        text: "Text-style posts",
+      },
+      {
+        type: "p",
+        text: "A plain post that reads like a normal update from a person, sometimes with a simple background. It doesn't look like an ad, so it gets read.",
+      },
+      {
+        type: "p",
+        text: "Best for: testing new angles cheaply. If a message works as a text post, it usually works in every other format too.",
+      },
+      {
+        type: "h3",
+        text: "Webinars and longer videos",
+      },
+      {
+        type: "p",
+        text: "For bigger decisions, like tax planning for business owners, a 30 to 45 minute webinar or a longer video does the teaching that an ad can't. The ad gets the registration. The webinar builds the trust. The consultation closes.",
+      },
+      {
+        type: "h2",
+        text: "Why tax planning needs video",
+      },
+      {
+        type: "p",
+        text: "Let's say, for example, you want to sell tax planning on Facebook. Here's the problem: most business owners don't know what tax planning is. They think it's their accountant filing their return. They're not going to opt into something they don't fully understand.",
+      },
+      {
+        type: "p",
+        text: "So you have to close the educational gap. You can do that in the ad itself (a 60-second video explaining one strategy and who it's for), on the landing page (a short video from the partner above the form), or with a webinar. Ideally, all three work together.",
+      },
+      {
+        type: "p",
+        text: "This is also why tax-savings ads cost more per lead in our data, $48 to $111 compared with $13 to $30 for urgent problems. The buyer needs more convincing. Video is how you do that without the cost per lead getting out of hand.",
+      },
+      {
+        type: "h2",
+        text: "Match the format to the service",
+      },
+      {
+        type: "table",
+        head: [
+          "Service",
+          "Buyer",
+          "Formats to lead with",
+        ],
+        rows: [
+          [
+            "Overdue filing and tax notices",
+            "Problem aware, urgent",
+            "Single image, selfie video, text-style post",
+          ],
+          [
+            "Catch-up bookkeeping",
+            "Problem aware",
+            "Image, carousel showing the process",
+          ],
+          [
+            "Switching accountants",
+            "Frustrated, comparing",
+            "Selfie video, client stories",
+          ],
+          [
+            "Tax planning and advisory",
+            "Often problem unaware",
+            "Selfie video, longer video or webinar, video on the landing page",
+          ],
+          [
+            "Niche offers (contractors, traders)",
+            "Depends on the niche",
+            "Selfie video that names the niche in the first line",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "The hook decides everything",
+      },
+      {
+        type: "p",
+        text: "Whatever the format, the first line or first two seconds decide whether anyone sees the rest. Name the problem the way the client would say it to a friend. \"Years behind on your taxes?\" beats \"Comprehensive tax resolution services\" every time.",
+      },
+      {
+        type: "p",
+        text: "Keep it plain and real. Over-polished stock photos and AI graphics tend to get scrolled past, and they don't build trust. And make it clear who the ad is for, so the wrong people skip it. That's one of the cheapest ways to [improve your lead quality](/blog/improve-facebook-lead-quality).",
+      },
+      {
+        type: "h2",
+        text: "How many ads, and how often to refresh",
+      },
+      {
+        type: "list",
+        items: [
+          "Start with 3 to 6 genuinely different ads: different angles and different formats, not five colors of the same image.",
+          "Give each one a fair chance before judging. Don't kill an ad after one day.",
+          "Watch frequency, which is how many times the average person has seen your ad. When it climbs past about 5 and cost per lead rises, add new creative.",
+          "When something wins, make it in a new format. A winning image becomes a selfie video, and a winning video becomes a carousel.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And remember that good creative brings people to the call, but it doesn't sign them. If people are booking and not becoming clients, read [why Facebook leads don't turn into clients](/blog/facebook-leads-not-converting).",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What type of Facebook ads work best for accountants?",
+            "Selfie videos from a real person at the firm work well for most services. Simple images work for urgent problems like overdue filing. Services that need explaining, like tax planning, need video.",
+          ],
+          [
+            "Should accounting firms use video in Facebook ads?",
+            "Yes, especially for services people don't fully understand. Video closes the education gap and builds trust, because people trust people more than firms.",
+          ],
+          [
+            "How many Facebook ads should an accounting firm run?",
+            "Start with 3 to 6 genuinely different ads, and refresh them when frequency rises above about 5 and cost per lead starts to climb.",
+          ],
+          [
+            "Can accountants use client testimonials in ads?",
+            "Often yes, but check your state board or provincial CPA body's rules first, and never present a client's result as a promise.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Need ads that people actually stop for?",
+        text: "We plan and produce Facebook ad creative for accounting and tax firms, from selfie video scripts to carousels. Book a call and I'll show you what would work for your firm.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
