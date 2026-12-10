@@ -86,6 +86,687 @@ export function readingTime(post: BlogPost) {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "facebook-ads-for-accountants",
+    tag: "Facebook Ads",
+    title: "Facebook Ads for Accountants: The Complete Guide (With Real Data)",
+    date: "December 4, 2026",
+    excerpt: "Everything we've learned running Facebook and Instagram ads for accounting, tax and bookkeeping firms, backed by real numbers: close to $100,000 in ad spend, 3,394 leads and 98 signed clients from one firm alone.",
+    metaTitle: "Facebook Ads for Accountants: The Complete Guide",
+    metaDescription: "How accounting firms get clients from Facebook ads: what to sell, Meta's financial ad rules, setup, creative, follow-up and real cost-per-lead data.",
+    image: "/blog-facebook-ads-for-accountants.webp",
+    imageAlt: "Facebook ads for accountants: the complete guide",
+    summary: [
+      "Facebook ads work for accounting firms when you sell an urgent problem, like unfiled returns or a tax notice. In our data, urgent angles cost $13 to $30 a lead while tax-savings angles cost $48 to $111.",
+      "If your ads count as financial services, Meta's Special Ad Category limits your targeting, so the creative has to do the targeting. Keep promises and personal-situation language out of your copy.",
+      "Judge the ads by cost per signed client, not cost per lead. For one firm, about 3 in 100 leads became clients, and half the leads in the CRM never moved past \"New Lead\".",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Facebook ads work for accounting firms when three things line up: the ad sells an urgent problem the business owner already has, it follows Meta's rules for financial services ads, and someone calls the lead back within minutes. Get those right and Facebook and Instagram can bring in signed clients every month. Miss one and you either burn the budget or end up with your ads rejected.",
+      },
+      {
+        type: "p",
+        text: "This guide isn't theory. I pulled the numbers straight from the ad accounts and CRMs of the accounting firms we run ads for, so you can see what actually happened: what it cost, which ads worked, which ones flopped, and how many leads turned into clients. Where a number comes from our own accounts, I'll say so. And I've kept the firms anonymous.",
+      },
+      {
+        type: "h2",
+        text: "Do Facebook ads work for accounting firms?",
+      },
+      {
+        type: "p",
+        text: "Yes, but not the way most firms run them. Here's the clearest example I have. One Canadian tax and bookkeeping firm we work with has run Meta lead ads since 2024. These are the account totals.",
+      },
+      {
+        type: "table",
+        head: [
+          "Metric",
+          "Result",
+        ],
+        rows: [
+          [
+            "Ad spend",
+            "$97,746 CAD",
+          ],
+          [
+            "Impressions",
+            "5.2 million",
+          ],
+          [
+            "Leads",
+            "3,394",
+          ],
+          [
+            "Average cost per lead",
+            "$28.80",
+          ],
+          [
+            "Signed clients traced to Facebook in their CRM",
+            "98",
+          ],
+          [
+            "Value of those clients' first engagements",
+            "$343,785",
+          ],
+          [
+            "Return on ad spend (first engagement only)",
+            "About 3.5x",
+          ],
+          [
+            "Cost per signed client",
+            "About $1,000",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: the firm's Meta Ads account and GoHighLevel CRM, 2024 to December 2026. Figures are in Canadian dollars. Client values are what the firm recorded for the first engagement, so they don't include repeat years. And the CRM only counts clients it could trace back to an ad, so the real number is likely higher.",
+      },
+      {
+        type: "p",
+        text: "So a very simple way to read that: about 3 in every 100 leads became a paying client, each client cost about $1,000 to sign, and the average first engagement was worth about $3,500. That's a good trade, and it gets better every year a client stays.",
+      },
+      {
+        type: "p",
+        text: "Now, the part nobody shows you: plenty of their campaigns lost money. Some ad angles cost five to eight times more per lead than others. The rest of this guide is about the difference.",
+      },
+      {
+        type: "h2",
+        text: "Facebook vs. Google: when each one fits",
+      },
+      {
+        type: "p",
+        text: "Google captures demand. Someone types \"tax accountant near me\" and you show up. Facebook creates demand. Nobody opens Instagram looking for an accountant, so your ad has to interrupt them and make them think, \"Wait, that's me.\"",
+      },
+      {
+        type: "table",
+        head: [
+          "",
+          "Facebook and Instagram ads",
+          "Google Search ads",
+        ],
+        rows: [
+          [
+            "How people find you",
+            "Your ad interrupts their scroll",
+            "They search for you",
+          ],
+          [
+            "Best for",
+            "Urgent problems people put off: unfiled returns, tax notices, messy books",
+            "People ready to hire now: \"CPA near me\", specific services",
+          ],
+          [
+            "Targeting",
+            "Mostly done by the ad itself",
+            "Done by keywords",
+          ],
+          [
+            "Cost per lead in our accounts",
+            "Often $15 to $40 CAD for urgent offers",
+            "Higher per lead, but higher intent",
+          ],
+          [
+            "Biggest risk",
+            "Cheap leads that never pick up the phone",
+            "Broad keywords that eat the budget",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "The reason this is important is because almost every Facebook mistake I see comes from treating it like Google. Running a \"we do taxes\" ad on Facebook is like putting a billboard on the highway that just says \"Accountant\". In my experience, most firms end up wanting both: Google for people already searching, and Facebook for the much bigger group that knows they have a problem but hasn't started looking.",
+      },
+      {
+        type: "h2",
+        text: "What to sell on Facebook",
+      },
+      {
+        type: "image",
+        src: "/blog-facebook-ads-cost-per-lead-by-angle.webp",
+        alt: "Bar chart of cost per lead by ad angle for one firm: behind on taxes $13, no matter what $20, ignoring a tax notice $23, too many CRA notices $30, overpaying in taxes $48, pay less in taxes $93, six-figure earners $111",
+        width: 800,
+        height: 960,
+      },
+      {
+        type: "p",
+        text: "This is the single biggest lever, and most firms get it wrong. On Facebook, urgent problems sell. Nice-to-haves don't.",
+      },
+      {
+        type: "p",
+        text: "The chart shows cost per lead for different ad angles at the same firm. Ads about being behind on filing or dealing with a tax notice cost $13 to $30 per lead. Ads about paying less tax cost $48 to $93. And an ad aimed at six-figure earners cost $111 per lead.",
+      },
+      {
+        type: "p",
+        text: "That surprises firm owners, because tax planning is the higher-value service. But think about it from the scroller's side. \"You might be overpaying\" is a maybe. \"You have five years of unfiled returns and the CRA (or IRS) is starting to notice\" is a problem keeping them up at night.",
+      },
+      {
+        type: "p",
+        text: "The services that tend to work best on Facebook:",
+      },
+      {
+        type: "list",
+        items: [
+          "Back tax filing and catch-up for people who are behind on their returns.",
+          "IRS or CRA notice response for people who got a letter and don't know what to do.",
+          "Catch-up bookkeeping for owners whose books are months or years behind.",
+          "Switching accountants for owners frustrated with slow responses or surprise bills.",
+          "Niche offers for a specific industry, like tax and accounting for day traders or contractors.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Tax planning and advisory can still work, but they usually need more education first: a guide, a video or a webinar before the consultation. Lead with the urgent problem, then grow the relationship.",
+      },
+      {
+        type: "p",
+        text: "And you don't need to advertise everything you do. Pick one problem, one type of client and one clear next step.",
+      },
+      {
+        type: "h2",
+        text: "Meta's rules for financial services ads",
+      },
+      {
+        type: "p",
+        text: "This section can save your ad account, so don't skip it.",
+      },
+      {
+        type: "h3",
+        text: "The Special Ad Category for financial products and services",
+      },
+      {
+        type: "p",
+        text: "In January 2025, Meta replaced its old Credit category with a broader one called financial products and services. It's required for financial services campaigns from advertisers based in the US or showing ads to people in the US. Meta's ad standards also say advertisers targeting Canada and parts of Europe must self-identify as the requirement rolls out there.",
+      },
+      {
+        type: "p",
+        text: "Meta's examples are credit, insurance, bank accounts, investment services and payment services. Tax and bookkeeping services aren't on that list, but Meta reviews and classifies ads itself, and an ad that talks about taxes, debt or money can get flagged. In our accounts, we turn the category on for US campaigns and for any campaign that touches money problems, so it doesn't get rejected later.",
+      },
+      {
+        type: "p",
+        text: "When the category is on, your targeting is limited:",
+      },
+      {
+        type: "list",
+        items: [
+          "No lookalike audiences or saved audiences.",
+          "Age is fixed at 18 to 65+, and all genders must be included.",
+          "No ZIP or postal code targeting. Locations must cover at least a 15-mile (25 km) radius.",
+          "Fewer detailed targeting options, and some customer lists can't be used.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Meta updates these rules often, so check the current version in Ads Manager when you set up the campaign. The lesson doesn't change, though: you can't rely on narrow targeting to find the right people. Your ad has to do that job.",
+      },
+      {
+        type: "h3",
+        text: "Copy that gets ads rejected or accounts restricted",
+      },
+      {
+        type: "p",
+        text: "Meta doesn't allow ads that assert or imply things about a person's financial situation, and it pushes back hard on promises. I've seen a firm's ad account restricted over an ad that implied a guarantee. Here's the practical version:",
+      },
+      {
+        type: "table",
+        head: [
+          "Risky",
+          "Safer",
+        ],
+        rows: [
+          [
+            "\"Are you drowning in tax debt?\"",
+            "\"Most owners we help are 2 to 4 years behind on filing.\"",
+          ],
+          [
+            "\"We'll make your tax problems disappear.\"",
+            "\"Here's what the first 7 days of catching up look like.\"",
+          ],
+          [
+            "\"Guaranteed refund\" or \"guaranteed results\"",
+            "\"Flat-rate catch-up filing. No surprise hourly bills.\"",
+          ],
+          [
+            "\"Get the IRS off your back.\"",
+            "\"Got a letter from the IRS or CRA? Here's what to do next.\"",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Full transparency: some of our best-performing ads opened with a direct question like \"Years behind on your business taxes?\" They ran and they worked. But that phrasing sits in a gray area, and Meta can reject it at any time. If you use it, keep a safer version ready to swap in.",
+      },
+      {
+        type: "h3",
+        text: "Your professional advertising rules still apply",
+      },
+      {
+        type: "p",
+        text: "Your ads are advertising under your professional rules too. In the US, that means IRS Circular 230 and your state board of accountancy. In Canada, it's your provincial CPA body. So no promised outcomes, no titles or credentials you don't hold, and no claims about other firms.",
+      },
+      {
+        type: "h2",
+        text: "How to set up the campaign",
+      },
+      {
+        type: "p",
+        text: "Here's the setup we use as a starting point for most accounting firms. It's simple on purpose.",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Objective: Leads.",
+            "Not Traffic, not Awareness. In one account, traffic campaigns got clicks for 13 to 45 cents each and produced zero leads. Awareness campaigns reached people for about a dollar per thousand views, with almost no clicks. Cheap, and useless for signing clients.",
+          ],
+          [
+            "Declare the Special Ad Category",
+            "if it applies to you, before you build anything. It changes which targeting options you'll see.",
+          ],
+          [
+            "Lead form: start with Meta's instant form.",
+            "In our accounts, instant forms usually bring in more leads at a lower cost than sending people to a website. Use the \"higher intent\" form type, which adds a review screen before people submit, and add 2 or 3 qualifying questions.",
+          ],
+          [
+            "One campaign, one or two ad sets.",
+            "Small budgets don't need ten ad sets. Fewer ad sets give Meta more data to learn from.",
+          ],
+          [
+            "Broad targeting",
+            "in your service area. Let the ads do the targeting (more on that below).",
+          ],
+          [
+            "Automatic placements.",
+            "Let Meta show ads on Facebook, Instagram, Reels and Stories, and make sure your creative has vertical versions.",
+          ],
+          [
+            "3 to 6 genuinely different ads to start.",
+            "Different angles, not five versions of the same image.",
+          ],
+          [
+            "Connect the form to your CRM",
+            "so leads land in your pipeline instantly and trigger a text and email.",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Instant form or landing page?",
+      },
+      {
+        type: "p",
+        text: "Instant forms are faster and cheaper per lead because people never leave Facebook. The trade-off is quality: it's easy to submit a form with pre-filled details without really thinking. Landing pages bring fewer leads, but people who make it through a page and a short survey are usually more serious.",
+      },
+      {
+        type: "p",
+        text: "For a comparison, a US fractional CFO firm we worked with sent ads to a website form under the Special Ad Category. They paid $136 USD per lead, with a cost of $120 per thousand impressions. A Canadian firm running an overdue-filing instant form with the category turned on paid $26 CAD per lead. Different offers and markets, so it's not an apples-to-apples test, but it shows the range.",
+      },
+      {
+        type: "p",
+        text: "My recommendation: start with an instant form that has qualifying questions, and make the follow-up fast. If lead quality becomes the problem, test a landing page with a survey.",
+      },
+      {
+        type: "h3",
+        text: "Questions to put on the form",
+      },
+      {
+        type: "p",
+        text: "Keep it to 2 or 3 questions, written in plain language, with one that screens out people you can't help:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Roughly how many years are unfiled? No judgment.\" Options: 1, 2 to 3, 4 or more, and \"I'm not sure, that's fine\".",
+          "\"Is this for a business or personal return?\"",
+          "\"What's your business's yearly revenue?\" Use ranges, so you can prioritize who to call first.",
+          "\"What's the best time to reach you?\"",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Targeting: let the ad do the work",
+      },
+      {
+        type: "p",
+        text: "A lot of firms spend hours building the perfect interest audience: business owners, small business, QuickBooks, entrepreneurship. Then they wonder why it doesn't work.",
+      },
+      {
+        type: "p",
+        text: "Our data shows why. When one firm targeted \"six-figure earners\" and specific industries, it paid $63 to $72 per thousand impressions. Broad campaigns for the same firm in 2025 and 2026 paid $12 to $27. Narrow audiences cost more to reach, and the people in them didn't convert better.",
+      },
+      {
+        type: "p",
+        text: "Here's what works better. Go broad, and write ads for a specific person. An ad about catching up on three years of unfiled returns finds people with that problem. An ad about messy books for contractors finds contractors. Meta's system learns who responds and goes after more people like them.",
+      },
+      {
+        type: "p",
+        text: "If you aren't under the Special Ad Category and want to test interests, run them against a broad ad set at the same budget for about two weeks and let the numbers decide.",
+      },
+      {
+        type: "h2",
+        text: "Creative: what actually works",
+      },
+      {
+        type: "p",
+        text: "Since 2025, Meta's ad system has leaned even harder on the ad itself to decide who sees it. Meta's own guidance is to give it a range of genuinely different ads, not small variations of one, so it can match the right ad to the right person. Creative is targeting now.",
+      },
+      {
+        type: "p",
+        text: "And creative makes a huge difference. In one campaign for the same firm, with the same audience and the same offer, one ad cost $20 per lead and another cost $113. Different hook, nearly six times the cost. That's why you never judge an offer on one ad.",
+      },
+      {
+        type: "h3",
+        text: "Hooks that work for accounting firms",
+      },
+      {
+        type: "p",
+        text: "The best hooks name the problem in the first line, the way the client would say it to a friend. These are drawn from ads that worked in our accounts and from over 200 sales calls with people who were behind on their taxes:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Years behind on your taxes? Here's how catching up actually works.\"",
+          "\"The IRS (or CRA) doesn't always call first.\"",
+          "\"Got a tax letter you haven't opened yet?\"",
+          "\"Most owners we help are 2 to 4 years behind. No lecture.\"",
+          "\"Flat-rate catch-up filing. No surprise hourly bills.\"",
+          "\"Your books are a mess and tax season is coming. Here's the fix.\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "From those sales calls, the feelings that came up most were shame, dread and avoidance. The most common fears were being judged, \"is it too late\", \"will you contact the IRS or CRA\" and cost. Good ads answer those fast.",
+      },
+      {
+        type: "h3",
+        text: "Formats to test",
+      },
+      {
+        type: "list",
+        items: [
+          "A partner or accountant talking to their phone camera for 20 to 40 seconds. People don't trust companies, people trust people.",
+          "A simple image with one clear line of text, like a sealed tax envelope or a shoebox of receipts.",
+          "A plain text-style post that looks like a normal update, not an ad.",
+          "A short before-and-after client story, with the client's permission and no promised outcomes.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Glossy stock photos and over-polished AI graphics tend to get scrolled past. Accounting is a high-trust vertical, and ads that look real do better.",
+      },
+      {
+        type: "h3",
+        text: "A simple ad copy formula",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Hook:",
+            "name the problem in one line.",
+          ],
+          [
+            "Remove the shame:",
+            "\"You're not the only one, and it's fixable.\"",
+          ],
+          [
+            "Explain what happens:",
+            "\"We pull your records, file what's missing and set up a plan.\"",
+          ],
+          [
+            "Remove the cost fear:",
+            "flat rate, payment plan or a clear first step.",
+          ],
+          [
+            "One call to action:",
+            "\"Book a call\" or \"See if we can help\".",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Here's a real example that worked for one firm, with details changed slightly: \"Years behind on your business taxes? The CRA doesn't always call first. Unfiled returns show up through tax slips, sales tax filings and third-party data long before you hear from them. We step in before that turns into action: account reviews, transcript pulls, catch-up filing and a complete records update. Flat-rate, no surprise hourly bills. Book your consultation today.\" For US firms, swap in the IRS, 1099s and W-2s.",
+      },
+      {
+        type: "h2",
+        text: "Follow-up: where most of the money is lost",
+      },
+      {
+        type: "p",
+        text: "Here's the stat that should worry every firm owner. In that same firm's CRM, 1,475 of 2,907 leads, about half, never moved past the \"New Lead\" stage. Some of that is the CRM not being updated. But a lot of it is leads that never got a real conversation.",
+      },
+      {
+        type: "p",
+        text: "Leads from Facebook go cold fast. People often fill out a form for two or three firms the same day, and the first one to call usually wins. So the follow-up matters as much as the ad.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Text within 5 minutes of the form coming in, even after hours.",
+          "Call within the hour during business hours. Have one person own this, not \"the partners\".",
+          "Follow up on days 1, 2, 4 and 7, with each message answering one worry: cost, being judged, how long it takes.",
+          "Give an easy next step, like \"reply with a number\" or a booking link.",
+          "Send a short video from the accountant before booked calls to cut down on no-shows.",
+          "Move every lead to the right stage in your CRM, so you can see what's working.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you're using GoHighLevel or a similar CRM, set this up as an automation before you spend a dollar on ads. It's the difference between a campaign that loses money and one that pays for itself.",
+      },
+      {
+        type: "h2",
+        text: "Tracking: measure signed clients, not leads",
+      },
+      {
+        type: "p",
+        text: "Leads are a vanity metric. A $15 lead that never picks up the phone is more expensive than a $60 lead that signs. These are the numbers to watch every week:",
+      },
+      {
+        type: "table",
+        head: [
+          "Metric",
+          "What it tells you",
+          "Where to find it",
+        ],
+        rows: [
+          [
+            "Cost per lead",
+            "Whether the ad is getting attention",
+            "Meta Ads Manager",
+          ],
+          [
+            "Contact rate",
+            "Whether your follow-up is reaching people",
+            "Your CRM",
+          ],
+          [
+            "Booked consultations",
+            "Whether leads are serious",
+            "Your calendar or CRM",
+          ],
+          [
+            "Cost per signed client",
+            "Whether the ads are profitable",
+            "Ad spend divided by new clients",
+          ],
+          [
+            "Value per client",
+            "Whether you're attracting the right clients",
+            "Your billing",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "Teach Meta what a good lead looks like",
+      },
+      {
+        type: "p",
+        text: "By default, Meta looks for more people who fill out forms. Not clients, just form-fillers. You can fix that with Meta's Conversion Leads performance goal: your CRM sends updates back to Meta, like \"qualified\" or \"signed\", and Meta looks for more people like the ones who actually became clients. It only works with instant forms, and it works best when the stage you optimize for converts somewhere between 1% and 40% of leads.",
+      },
+      {
+        type: "p",
+        text: "In an A/B test of more than 1,000 advertisers using this setup, reported by Make, one of Meta's integration partners, cost per quality lead came in 21% lower than with the standard Leads goal. But be ready for what the numbers look like. When one of our firms optimized for qualified leads, raw leads cost $17 each, but qualified leads cost $109. That's the real number. It was just hidden before.",
+      },
+      {
+        type: "p",
+        text: "Ask every new client how they found you, too. Some people see your ad, search your name on Google and call. The ad gets no credit in Ads Manager, but it did the work.",
+      },
+      {
+        type: "h2",
+        text: "Budget: how much to spend",
+      },
+      {
+        type: "p",
+        text: "Work backward from what a client is worth. So a very simple example: let's say a new business client is worth $3,000 a year and stays about three years. That's $9,000. I'd want the cost to sign that client to stay under about a third of that, so $3,000. If one in three consultations becomes a client, you can afford up to $1,000 per consultation.",
+      },
+      {
+        type: "p",
+        text: "Now, of course, your real cost is higher than what Ads Manager shows. Your team's time, the follow-up and the tools all add to it. Plan for real costs to run well above what the platform reports.",
+      },
+      {
+        type: "p",
+        text: "For a minimum, most firms need at least $1,500 a month in ad spend to get enough leads for Meta to learn and for you to judge results. Less than that and you're guessing. Give a new campaign 4 to 6 weeks before deciding whether it works.",
+      },
+      {
+        type: "table",
+        head: [
+          "Benchmark from our accounts (CAD)",
+          "Typical range",
+        ],
+        rows: [
+          [
+            "Cost per 1,000 impressions, broad",
+            "$12 to $30",
+          ],
+          [
+            "Click-through rate",
+            "1% to 2.4%",
+          ],
+          [
+            "Cost per lead, urgent offers",
+            "$15 to $40",
+          ],
+          [
+            "Cost per lead, savings or planning offers",
+            "$48 to $111",
+          ],
+          [
+            "Cost per signed client (one firm, all-in ad spend)",
+            "About $1,000",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "These are from our own accounts, mostly Canadian campaigns. US costs are often higher. Your numbers will depend on your market, offer and follow-up.",
+      },
+      {
+        type: "h2",
+        text: "Scaling and creative fatigue",
+      },
+      {
+        type: "p",
+        text: "Once something works, don't just keep raising the budget forever. There are three ways to scale:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Vertical:",
+            "raise the budget on what's working, in steps, until the same people start seeing your ad too often and cost per lead climbs.",
+          ],
+          [
+            "Horizontal:",
+            "add new angles that speak to a different reason to call, like switching accountants or a tax notice.",
+          ],
+          [
+            "Diagonal:",
+            "take a winning message and put it in a new format: a video version of an image ad, or a founder-led version of a text ad.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Watch frequency, which is how many times the average person has seen your ad. When it climbs past 5 and cost per lead starts rising, it's time for new creative. Our biggest campaign ran at a frequency of about 4 across a full year, and it stayed healthy because new ads kept rotating in.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "list",
+        items: [
+          "Running Traffic or Awareness campaigns and expecting clients.",
+          "Advertising the firm (\"full-service accounting\") instead of a specific problem.",
+          "Leading with tax savings when an urgent problem would sell faster.",
+          "Building narrow interest audiences instead of letting the ad target.",
+          "Skipping the Special Ad Category when it applies, then getting rejected.",
+          "Promising outcomes or implying someone's financial situation in the copy.",
+          "Judging an offer on one ad.",
+          "Letting leads sit for hours, or never moving them out of \"New Lead\".",
+          "Measuring cost per lead instead of cost per signed client.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Your 30-day launch checklist",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Pick one urgent problem and one type of client to start.",
+          "Write a clear offer: what happens, what it costs or how pricing works, and the next step.",
+          "Check whether the Special Ad Category applies, and check your professional advertising rules.",
+          "Build an instant form with 2 or 3 qualifying questions.",
+          "Connect the form to your CRM with an instant text, an email and a follow-up sequence.",
+          "Assign one person to call every lead within the hour.",
+          "Create 3 to 6 genuinely different ads, including at least one video of a real person.",
+          "Launch one Leads campaign with broad targeting and automatic placements.",
+          "Review cost per lead after week one and pause clear losers.",
+          "After 30 days, look at booked consultations and signed clients, not just leads.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Do Facebook ads work for accountants?",
+            "Yes, when the ad leads with an urgent problem like unfiled returns or a tax notice, follows Meta's rules for financial services ads and the firm calls leads back quickly. For one firm we work with, Facebook ads brought in 98 signed clients worth about 3.5 times the ad spend on their first engagement alone.",
+          ],
+          [
+            "How much do Facebook ads cost for an accounting firm?",
+            "In our accounts, urgent offers like catch-up filing usually cost $15 to $40 CAD per lead, while tax-savings angles cost $48 to $111. Cost per signed client for one firm was about $1,000. Most firms need at least $1,500 a month in ad spend to get useful data.",
+          ],
+          [
+            "Do accounting firms have to use Meta's Special Ad Category?",
+            "It's required for financial products and services ads from advertisers based in or targeting the US, and Meta says it applies to Canada and parts of Europe as it rolls out. Tax and bookkeeping aren't on Meta's example list, but ads about money problems can get classified that way, so check your campaign settings.",
+          ],
+          [
+            "Are instant forms or landing pages better for accountants?",
+            "Instant forms usually bring more leads at a lower cost. Landing pages with a short survey bring fewer but often more serious leads. Start with an instant form that has qualifying questions, then test a landing page if lead quality is the problem.",
+          ],
+          [
+            "Can I target business owners on Facebook?",
+            "Only in a limited way, especially under the Special Ad Category. It usually works better to target broadly and let the ad's message speak to the business owners you want.",
+          ],
+          [
+            "What should accounting firms advertise on Facebook?",
+            "Urgent problems sell best: back tax filing, IRS or CRA notice response, catch-up bookkeeping and switching accountants. Tax planning can work too, but usually needs more education before the consultation.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want Facebook ads that bring in clients, not just leads?",
+        text: "We run Facebook and Instagram ads for accounting, tax and bookkeeping firms, with problem-led ads, lead screening and fast follow-up. Book a call and I'll show you what a campaign would look like for your firm.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
     slug: "accounting-firm-offers",
     tag: "Positioning",
     title:
@@ -2881,195 +3562,6 @@ export const blogPosts: BlogPost[] = [
         type: "cta",
         title: "Not sure where to start?",
         text: "If you want a second source of clients besides referrals but don't know which channel fits, book a strategy call. We'll map out who you want to serve, what a client is worth, and which channel gets you there fastest.",
-        label: "Book a Strategy Call",
-        to: "/strategy",
-      },
-    ],
-  },
-  {
-    slug: "facebook-ads-for-accountants",
-    tag: "Facebook Ads",
-    title: "Facebook Ads for Accountants: What Works and What Gets You Banned",
-    date: "July 10, 2026",
-    excerpt:
-      "Most accounting firms that try Facebook and Instagram ads either burn the budget or run into Meta's ad restrictions. Here are the seven mistakes I see most, and what to do instead.",
-    metaTitle: "Facebook Ads for Accountants: What Works and What Doesn't",
-    metaDescription:
-      "Facebook ads for accountants work when the ad leads with the problem, follows Meta's rules and gets called back fast. Here are 7 mistakes and the fixes.",
-    image: "/blog-facebook-ads-for-accountants.webp",
-    imageAlt:
-      "Facebook ads for accountants: what works and what gets you restricted",
-    summary: [
-      "Facebook doesn't capture demand like Google does. It interrupts people, so the ad has to name a problem they already have, not advertise your firm.",
-      "If your ads count as financial services, Meta's Special Ad Category limits your targeting. Let the creative do the targeting, and keep personal-situation language and promises out of your copy.",
-      "Judge Facebook ads by cost per signed client, not cost per lead. A short survey and a callback within minutes matter as much as the ad itself.",
-    ],
-    content: [
-      {
-        type: "p",
-        text: "Facebook ads for accountants work when three things line up: the ad names a problem the business owner already has, it follows Meta's rules for financial services ads, and someone calls the lead back within minutes. Miss any one of those and you either burn the budget or end up with your ads rejected.",
-      },
-      {
-        type: "p",
-        text: "I've run Facebook and Instagram ads for accounting, tax and bookkeeping firms in the US and Canada, and I see the same mistakes over and over. So let's go through them one at a time, and what to do instead.",
-      },
-      { type: "h2", text: "Why Facebook works differently than Google" },
-      {
-        type: "p",
-        text: "On Google, someone types \"tax accountant near me\" and you show up. They're already looking. Facebook is the opposite. Nobody opens Instagram looking for an accountant. They're scrolling, and your ad interrupts them.",
-      },
-      {
-        type: "p",
-        text: "That changes everything about how the ad has to work. On Google, you capture demand that already exists. On Facebook, you have to get someone to stop and think, \"Wait, that's me.\" And the reason this is important is because almost every mistake below comes from treating Facebook like Google.",
-      },
-      { type: "h2", text: "Mistake 1: Advertising your firm instead of the problem" },
-      {
-        type: "p",
-        text: "\"Full-service accounting for small businesses. Call today.\" Nobody stops scrolling for that. It's about you, and the person scrolling doesn't care who you are until they know you can help them.",
-      },
-      {
-        type: "p",
-        text: "The ads that work lead with the problem the owner is already living with. The letter from the IRS or CRA sitting unopened on the counter. Books that haven't been touched since spring. The quiet dread that comes back every time tax season gets close.",
-      },
-      {
-        type: "p",
-        text: "From analyzing over 200 sales calls with people who were behind on their taxes, the feelings that came up most were shame, dread and avoidance. So the best ads do two things fast: name the problem, then take the shame away. Something like \"Most business owners we help are a few years behind. No lecture, just a plan.\"",
-      },
-      { type: "h2", text: "Mistake 2: Ignoring Meta's Special Ad Category" },
-      {
-        type: "p",
-        text: "Meta has a Special Ad Category for financial products and services. It replaced the old Credit category in January 2025, and it's required for financial services ads run by US advertisers or shown to US audiences. Meta also expects advertisers targeting Canada to label these ads.",
-      },
-      {
-        type: "p",
-        text: "Whether a tax or bookkeeping ad falls into it depends on what you're promoting and how Meta classifies it, so check your campaign settings and declare the category when it applies. If you run it under the category, your targeting gets limited. In general:",
-      },
-      {
-        type: "list",
-        items: [
-          "No lookalike audiences.",
-          "No narrowing by age or gender.",
-          "No ZIP or postal code targeting. Locations must include at least a 15-mile radius.",
-          "Fewer detailed targeting options, and some customer lists can't be used.",
-        ],
-      },
-      {
-        type: "p",
-        text: "Meta updates these rules often, so check the current version in Ads Manager when you set up the campaign. What doesn't change is the lesson: you can't rely on narrow targeting to find the right people. Your ad has to do that job.",
-      },
-      { type: "h2", text: "Mistake 3: Copy that gets ads rejected" },
-      {
-        type: "p",
-        text: "This is the one that hurts the most, because it can take down the whole ad account, not just one ad. I've seen a firm's ad account deactivated over an ad that implied a guarantee.",
-      },
-      { type: "p", text: "Here's what to keep out of your copy:" },
-      {
-        type: "olist",
-        items: [
-          [
-            "Anything that implies you know the reader's financial situation.",
-            "\"Are you behind on your taxes?\" or \"Drowning in tax debt?\" implies you know the reader's financial situation, and Meta's ad policies don't allow that. Talk about the situation instead: \"Most owners we help are 2 to 4 years behind. Here's what the first 7 days look like.\"",
-          ],
-          [
-            "Promises and guarantees.",
-            "No \"guaranteed results\", no \"we'll make your tax problems disappear\".",
-          ],
-          [
-            "Debt and collections language.",
-            "Words like \"debt\", \"garnishment\" or \"get the IRS off your back\" tend to get flagged, and they lean on fear anyway.",
-          ],
-        ],
-      },
-      {
-        type: "p",
-        text: "And remember your ads are advertising under your professional rules too: IRS Circular 230 and your state board in the US, or your provincial CPA body in Canada.",
-      },
-      { type: "h2", text: "Mistake 4: Fighting the targeting instead of using the creative" },
-      {
-        type: "p",
-        text: "A lot of firms spend hours building the perfect interest audience: business owners, small business, QuickBooks, entrepreneurship. Then they wonder why it doesn't work.",
-      },
-      {
-        type: "p",
-        text: "Here's what I find works better. Go broad, and write ads for a specific person. An ad about catching up on three years of unfiled returns finds people with that problem. An ad about messy books for contractors finds contractors. Meta's system learns who responds and goes after more people like them.",
-      },
-      {
-        type: "p",
-        text: "If you want to test interests, run them against a broad ad set at the same budget for about two weeks and let the numbers decide.",
-      },
-      { type: "h2", text: "Mistake 5: Ads that look like ads" },
-      {
-        type: "p",
-        text: "Glossy stock photos and AI-polished graphics look like every other ad, and people scroll right past them. Accounting is a high-trust vertical. People don't trust companies, people trust people.",
-      },
-      {
-        type: "p",
-        text: "The ads that do best for my clients usually look like a normal post: an accountant talking to their phone camera for 30 seconds, a simple image with plain text, a real person explaining what happens when you finally deal with it. If the partner won't go on camera, a team member is better than a stock photo.",
-      },
-      {
-        type: "p",
-        text: "Once something works, don't just raise the budget forever. Put the same message in a new format, like a static image, a short video or a founder talking to the camera, and test new angles alongside it.",
-      },
-      { type: "h2", text: "Mistake 6: Letting leads sit" },
-      {
-        type: "p",
-        text: "This is where most of the money gets lost, and it has nothing to do with the ad. The biggest leak is after someone fills out the form.",
-      },
-      {
-        type: "list",
-        items: [
-          "Add a short survey to the form. Something like \"No judgment. Roughly how many years are unfiled?\" with an \"I'm not sure, that's fine\" option. It screens out tire kickers and tells you who to call first.",
-          "Text within 5 minutes. Then call. People who fill out a form on Facebook often fill one out for another firm the same day.",
-          "Follow up for a week. A short sequence on days 1, 2, 4 and 7, each message dealing with one worry (cost, being judged, how long it takes) with an easy next step like \"reply with a number\".",
-        ],
-      },
-      { type: "h2", text: "Mistake 7: Judging the ads by cost per lead" },
-      {
-        type: "p",
-        text: "Leads are a vanity metric. A $15 lead that never picks up the phone is more expensive than a $60 lead that books a consultation and signs.",
-      },
-      {
-        type: "p",
-        text: "So a very simple example. Let's say a new business client is worth $3,000 a year and stays about three years. That's $9,000. I'd want the cost to sign that client to stay under about a third of that, so $3,000. If one in three consultations turns into a client, you can afford up to $1,000 per consultation and still be in a great spot.",
-      },
-      {
-        type: "p",
-        text: "Now, of course, your real cost is higher than what Ads Manager shows. Your team's time, the setter and the follow-up all add to it, so plan for real costs to run well above what the platform reports. But once you look at it this way, you stop chasing cheap leads and start chasing clients.",
-      },
-      {
-        type: "p",
-        text: "And when it's time to refresh: when the same people are seeing your ad five or more times and your cost per consultation starts climbing, it's time for new creative.",
-      },
-      { type: "h2", text: "FAQ" },
-      {
-        type: "faq",
-        items: [
-          [
-            "Do Facebook ads work for accountants?",
-            "Yes, when the ad leads with a specific problem, follows Meta's financial services rules and the firm calls leads back quickly. They work especially well for urgent problems like unfiled returns or bookkeeping that's fallen behind.",
-          ],
-          [
-            "Do accounting firms have to use the Special Ad Category?",
-            "It's required for financial products and services ads run by US advertisers or shown to US audiences, and Meta expects it for some other countries, including Canada. Check how Meta classifies your ad when you set up the campaign, and declare it when it applies.",
-          ],
-          [
-            "Can I target business owners on Facebook?",
-            "Only in a limited way, especially under the Special Ad Category. It usually works better to target broadly and let the ad's message speak to the business owners you want.",
-          ],
-          [
-            "How much should an accounting firm spend on Facebook ads?",
-            "Work backward from what a client is worth to you. Decide what you can afford to spend to sign one client, then budget for enough consultations to hit your goal.",
-          ],
-          [
-            "Is Instagram different from Facebook for accountants?",
-            "They run from the same Ads Manager, and the same rules apply. Short, natural-looking videos tend to do well on both.",
-          ],
-        ],
-      },
-      {
-        type: "cta",
-        title: "Want Facebook ads that bring in clients, not just leads?",
-        text: "We run Facebook and Instagram ads for accounting, tax and bookkeeping firms, with problem-led ads, lead screening and fast follow-up. Book a call and I'll show you what a campaign would look like for your firm.",
         label: "Book a Strategy Call",
         to: "/strategy",
       },
