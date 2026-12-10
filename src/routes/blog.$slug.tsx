@@ -396,20 +396,7 @@ function BlogArticle() {
   return (
     <main>
       {/* Hero */}
-      <section className="relative overflow-hidden">
-        <img
-          src={post.image}
-          width={666}
-          height={370}
-          fetchPriority="high"
-          alt=""
-          aria-hidden="true"
-          className="absolute inset-0 h-full w-full scale-110 object-cover blur-md brightness-[0.25]"
-        />
-        <div
-          className="hero-bg absolute inset-0 opacity-85"
-          aria-hidden="true"
-        />
+      <section className="hero-bg relative overflow-hidden">
         <div className="relative mx-auto max-w-4xl px-6 pt-[168px] pb-24 text-center">
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center justify-center gap-x-2 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">
