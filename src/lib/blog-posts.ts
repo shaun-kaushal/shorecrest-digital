@@ -7777,6 +7777,425 @@ export const blogPosts: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "accounting-firm-sales-process",
+    tag: "Conversions",
+    title: "How Accountants Can Improve Their Sales Process and Close More Clients",
+    date: "December 12, 2025",
+    excerpt: "Most accounting firms don't have a lead problem, they have a sales process problem. Here's a step-by-step process for responding faster, running better discovery calls, handling objections and following up until you close.",
+    metaTitle: "How Accountants Can Close More Clients: A Sales Process",
+    metaDescription: "A practical sales process for accounting firms: speed to lead, discovery questions, objection handling, follow-up and the numbers to track to sign more clients.",
+    image: "/blog-accounting-firm-sales-process.webp",
+    imageAlt: "How accountants can improve their sales process and close more clients",
+    summary: [
+      "Most firms lose clients on the call, not in the ad or the website. Speed, discovery and follow-up decide who signs.",
+      "Respond to new leads within 5 minutes, let the prospect do about 80% of the talking, and follow up with value until you get a clear yes or no.",
+      "Track contact rate, show rate and close rate every week. The weakest number tells you what to fix first.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Are you an accountant who finds it hard to sell your services on a call with a prospect? You're not alone. From my experience working with firms, the accounting side is rarely the problem. Most owners are excellent at the work. It's the selling that's a completely different skillset, and it can quietly cost you new clients every month.",
+      },
+      {
+        type: "p",
+        text: "I've reviewed a lot of sales calls from the firms we work with, and the same patterns come up again and again. Most firms don't record their calls, don't track their close rate, and spend most of the call talking. So this article is a simple, practical sales process you can put in place this month, from the moment a lead comes in to the moment they sign.",
+      },
+      {
+        type: "p",
+        text: "If you're already getting leads and not signing enough of them, start with our article on [why your Facebook leads aren't turning into clients](/blog/facebook-leads-not-converting) to find out which stage is leaking. Then come back here for the fixes.",
+      },
+      {
+        type: "h2",
+        text: "Why accountants lose clients on the call",
+      },
+      {
+        type: "p",
+        text: "Your prospects aren't just buying accounting services. They're buying trust, reliability, empathy and the confidence that you can solve their problem.",
+      },
+      {
+        type: "p",
+        text: "The mistake I see most often is talking too much about accounting before understanding what the prospect actually needs. You want to prove your expertise, so you explain everything you know. But prospects already assume you're knowledgeable, and in a time when AI can answer almost any accounting question, knowledge alone doesn't set you apart. The relationship does.",
+      },
+      {
+        type: "p",
+        text: "The process below has seven steps. You don't need all seven on day one, but you do need all seven eventually.",
+      },
+      {
+        type: "h2",
+        text: "Step 1: Respond to every lead within 5 minutes",
+      },
+      {
+        type: "p",
+        text: "This is the single biggest lever, and it costs nothing. People who fill out a form or send a message are often contacting two or three firms at once. The first firm to reach them usually gets the conversation. Wait a few hours and you're interrupting their afternoon instead of catching them while the problem is top of mind.",
+      },
+      {
+        type: "p",
+        text: "The standard we use with firms is simple: respond within 5 minutes during business hours, every time. Here's what to do the moment a lead comes in:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Check the lead source.",
+            "Look at what they filled out and what they responded to, so you know what's on their mind before you dial.",
+          ],
+          [
+            "Call first, don't text first.",
+            "A live call is much more likely to turn into a booked conversation than a text.",
+          ],
+          [
+            "No answer? Leave a short voicemail.",
+            "Then send a text and an email within 10 minutes of the call attempt.",
+          ],
+          [
+            "Set a callback task.",
+            "Put a reminder in your CRM for about two hours later so the lead doesn't get forgotten.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "If a lead comes in after hours, send a text and email within 10 minutes anyway, even if it's 9pm. Something as simple as \"I just saw your inquiry, I'll call you first thing tomorrow morning\" shows you're on it. Then call at 8 or 9am before the rest of your day gets in the way.",
+      },
+      {
+        type: "p",
+        text: "And keep the goal of that first call small. You're not trying to close the deal. You're trying to earn a discovery call. Lower the bar for the first contact and you'll hit it a lot more consistently.",
+      },
+      {
+        type: "h2",
+        text: "Step 2: Build trust before you talk about services",
+      },
+      {
+        type: "p",
+        text: "Most accounting conversations feel transactional. \"How can I help you?\" is fine, but what if you asked, \"So how did you start your business?\"",
+      },
+      {
+        type: "p",
+        text: "That one question changes the call. You go from a logical, slightly boring conversation to something more personal, where the prospect feels you genuinely care about their business. Which you do, but you need to show it.",
+      },
+      {
+        type: "p",
+        text: "The second part is asking open-ended questions so the prospect does most of the talking. A good target is an 80/20 split: they talk 80% of the time, and you steer with questions the other 20%.",
+      },
+      {
+        type: "p",
+        text: "A lot of accountants are passionate about their field, so they tend to pour out everything they know, as if they're talking to another accountant. That confuses and intimidates a business owner, and they walk away feeling like nobody listened. Simplify the language and speak theirs.",
+      },
+      {
+        type: "h2",
+        text: "Step 3: Run a real discovery call",
+      },
+      {
+        type: "p",
+        text: "Most people try to sell accounting services by explaining their services. That's backwards. A prospect doesn't sign because you explained your process well. They sign because they felt understood, and because the conversation showed a gap between where they are and where they want to be.",
+      },
+      {
+        type: "p",
+        text: "The best discovery call ends with the prospect saying, \"We really need to get this sorted out.\" They convinced themselves. A simple structure we teach is SPACE:",
+      },
+      {
+        type: "table",
+        head: [
+          "Area",
+          "What you're finding out",
+          "Example question",
+        ],
+        rows: [
+          [
+            "Situation",
+            "How things work today",
+            "How do you handle your bookkeeping and taxes right now?",
+          ],
+          [
+            "Pain",
+            "What's not working",
+            "What made you look into this now? Has something specific happened?",
+          ],
+          [
+            "Aspiration",
+            "Where they want to be",
+            "What would you want this to look like six months from now?",
+          ],
+          [
+            "Consequence",
+            "The cost of doing nothing",
+            "Have there been any close calls with the IRS or CRA, or any penalties?",
+          ],
+          [
+            "Experience",
+            "Their history with accountants",
+            "What worked and what didn't with your last accountant?",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Three rules make these questions work:",
+      },
+      {
+        type: "list",
+        items: [
+          "Reflect the pain back before moving on. \"So the main issue is you're not getting current numbers and it's affecting your decisions. Is that right?\"",
+          "Dig one level deeper on anything significant. \"Tell me more about that.\"",
+          "Don't pitch the moment you see a fit. Let the pain fully surface first, and take notes so you can reference their exact words later.",
+        ],
+      },
+      {
+        type: "p",
+        text: "When you've covered the five areas, summarize what you heard and ask if it's accurate. Only after they confirm do you present your services, and when you do, connect every feature back to something they said.",
+      },
+      {
+        type: "h2",
+        text: "Step 4: Sell value, not just price",
+      },
+      {
+        type: "p",
+        text: "A lot of business owners want the best deal, and that's fine. But generally you want to stand firm on your pricing and handle the concern by showing more value. A Lamborghini costs more than a Toyota because it offers more perceived and actual value. Your firm can work the same way. Here are four ways to show it:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Online reputation.",
+            "People buy what other people buy. Google reviews, social proof and a clear brand make you look more valuable before the call even starts.",
+          ],
+          [
+            "Case studies.",
+            "Tell them about a client with a similar problem and what you achieved. \"We helped X clients save Y% in taxes\" works on a call and on your service pages.",
+          ],
+          [
+            "A pricing breakdown.",
+            "Show where the value comes from. That level of transparency builds trust.",
+          ],
+          [
+            "Lower the friction.",
+            "If the prospect is hesitant, start small, like a personal tax return, and build the relationship from there. The clients that stick are usually the ones where the relationship is strong, not just the deliverables.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "There's also a fifth move that most firms skip: go the extra mile before they sign. For a larger or higher-ticket client, put together a short customized plan, even 10 minutes of work, and walk them through it on a video call. It may be unnecessary for a simple service, but for a business client it separates you from every other accountant they talk to.",
+      },
+      {
+        type: "h2",
+        text: "Step 5: Handle objections without arguing",
+      },
+      {
+        type: "p",
+        text: "An objection isn't a rejection. It usually means the prospect still has an unanswered question. Most objections come down to price, trust, timing or fit. The method is simple: agree, ask a question to find out what's behind it, then connect back to what they told you in discovery. Never argue.",
+      },
+      {
+        type: "table",
+        head: [
+          "Objection",
+          "What it usually means",
+          "First response",
+        ],
+        rows: [
+          [
+            "\"I need to think about it.\"",
+            "Something is unresolved: price, trust or urgency",
+            "\"Totally fair. Is there something specific you want to think through, like the investment or something we discussed?\"",
+          ],
+          [
+            "\"That's too expensive.\"",
+            "They don't see the value yet",
+            "Bring back their pain from discovery and ask what the problem costs them over the next 12 months.",
+          ],
+          [
+            "\"We already have someone.\"",
+            "Maybe a real gap, maybe curiosity",
+            "\"What made you look into this now?\" The answer tells you if there's an opportunity.",
+          ],
+          [
+            "\"I need to ask my partner.\"",
+            "Could be a real decision maker or a courtesy",
+            "Ask if the partner is involved day to day. If yes, offer a quick three-way call.",
+          ],
+          [
+            "\"Not right now.\"",
+            "Cash flow or waiting on something",
+            "\"What would need to be true for this to feel like the right time?\"",
+          ],
+          [
+            "\"I've had bad experiences.\"",
+            "Trust was broken before",
+            "Ask what went wrong, let them talk fully, then show how your process is different.",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Step 6: Follow up until you get a yes or a no",
+      },
+      {
+        type: "p",
+        text: "A common saying in sales is that the sale is in the follow up, and it's just as true for accounting. Prospects have every right to think about it, especially if they're price shopping. The firms that win are the ones that follow up consistently without being pushy.",
+      },
+      {
+        type: "p",
+        text: "The difference between persistence and annoyance is value. Every follow-up should add something: an article about the problem they described, a useful tip, or a question that references your last conversation. Because you're following up, you stay top of mind, and your competitors usually don't.",
+      },
+      {
+        type: "h3",
+        text: "If you haven't reached them yet",
+      },
+      {
+        type: "table",
+        head: [
+          "When",
+          "What to do",
+        ],
+        rows: [
+          [
+            "Day 1",
+            "Call and leave a voicemail, then a text and an intro email",
+          ],
+          [
+            "Day 2",
+            "Second call attempt, no voicemail",
+          ],
+          [
+            "Day 3",
+            "Short text offering two specific times",
+          ],
+          [
+            "Day 5",
+            "Value email with one useful tip for their business type",
+          ],
+          [
+            "Day 8",
+            "Call and leave a voicemail from a different angle",
+          ],
+          [
+            "Day 10",
+            "Low pressure final text",
+          ],
+          [
+            "Day 14",
+            "Break-up email. It gets a surprisingly high reply rate because people respond to closure",
+          ],
+        ],
+      },
+      {
+        type: "h3",
+        text: "After the discovery call",
+      },
+      {
+        type: "list",
+        items: [
+          "Send a recap email within 2 hours, referencing their specific pain points.",
+          "Send the proposal within 24 hours, tied to their situation and not a generic template.",
+          "Follow up at 48 hours, 4 days, 7 days, 12 days and 18 days. After that, move them to a nurture list or mark the lead lost and note why.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep every one of these touches in your CRM. If it isn't logged, it didn't happen, and leads fall through the cracks. We cover the bigger picture of how leads leak between stages in our article on the [accounting firm client acquisition funnel](/blog/accounting-firm-client-acquisition-funnel).",
+      },
+      {
+        type: "h2",
+        text: "Step 7: Track your numbers every week",
+      },
+      {
+        type: "p",
+        text: "You can't improve what you don't measure, and most firms I talk to don't know their close rate. Track these weekly, not monthly. The targets below are the ones we use when we set up firms, so treat them as starting points rather than industry guarantees.",
+      },
+      {
+        type: "table",
+        head: [
+          "Metric",
+          "What it measures",
+          "Target we use",
+        ],
+        rows: [
+          [
+            "Speed to lead",
+            "Time from lead to first contact",
+            "Under 5 minutes in business hours",
+          ],
+          [
+            "Contact rate",
+            "Leads you actually reach by phone",
+            "50% or more within 48 hours",
+          ],
+          [
+            "Discovery call rate",
+            "Contacts who book a call",
+            "40% to 60%",
+          ],
+          [
+            "Show rate",
+            "Booked calls that happen",
+            "75% or more",
+          ],
+          [
+            "Close rate",
+            "Discovery calls that become clients",
+            "20% to 35%",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Your weakest number tells you what to fix. Low contact rate usually means you're too slow. A low show rate means you need confirmation and reminder texts, one the evening before and one two hours before. A low close rate usually means discovery is shallow and you're pitching before the pain has surfaced. Long time to close means the follow-up is too passive.",
+      },
+      {
+        type: "p",
+        text: "It also helps to record your calls, with permission, and listen back to a few each week. You'll hear how much you actually talk, and that alone usually changes the next call.",
+      },
+      {
+        type: "h2",
+        text: "You won't win every client, and that's fine",
+      },
+      {
+        type: "p",
+        text: "Some firms simply have a better reputation than you in a specific area, and some prospects can't afford your fees or don't connect with how you work. That's completely normal. The goal isn't to close everyone. It's to make sure that the people who should have signed with you did.",
+      },
+      {
+        type: "h2",
+        text: "Where to start",
+      },
+      {
+        type: "p",
+        text: "Don't try to fix all seven steps at once. Pick the one that matches your weakest number. For most firms that's speed to lead or follow-up, because both are free to fix and both show up in your results within a few weeks. Then add the discovery framework, then the tracking.",
+      },
+      {
+        type: "p",
+        text: "Better leads help too, but a stronger sales process makes every lead you already pay for worth more. That's usually the cheapest growth available to a firm.",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "How fast should an accounting firm respond to a new lead?",
+            "We recommend within 5 minutes during business hours, and within 10 minutes by text and email for after-hours leads, with a call the next morning. Leads often contact several firms, and the first to respond usually gets the conversation.",
+          ],
+          [
+            "What is a good close rate for an accounting firm?",
+            "We aim for 20% to 35% of discovery calls turning into signed clients. That's a target we use with firms, not a guarantee, and it varies by lead source and service. The important thing is to measure yours so you know where you stand.",
+          ],
+          [
+            "How many times should I follow up with a prospect?",
+            "Enough to get a clear yes or no. We use about seven touches over 14 days for leads you haven't reached, and five touches over about 18 days after sending a proposal. Make every touch add value instead of just checking in.",
+          ],
+          [
+            "What should I ask on a discovery call?",
+            "Cover their situation, pain, aspirations, the consequence of doing nothing, and their experience with past accountants. Let them do about 80% of the talking and reflect their pain back before you present your services.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want help turning more of your leads into clients?",
+        text: "Book a call and I'll walk you through where your firm is losing prospects, and what to fix first.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
 ];
 
 /** Old article slugs that now redirect (301) to their new slug. */
