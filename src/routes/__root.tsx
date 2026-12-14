@@ -169,6 +169,7 @@ function RootComponent() {
         function gtag(){dataLayer.push(arguments);}
         gtag('js', new Date());
         gtag('config', '${measurementId}');
+        gtag('config', 'AW-16931983995');
       `;
       document.head.appendChild(inlineScript);
     });

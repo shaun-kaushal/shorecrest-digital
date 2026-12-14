@@ -17,6 +17,7 @@ import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as StrategyRouteImport } from './routes/strategy'
 import { Route as StrategyCallRouteImport } from './routes/strategy-call'
 import { Route as ThankYouRouteImport } from './routes/thank-you'
+import { Route as BookingRouteImport } from './routes/booking'
 import { Route as AuthorShaunKaushalRouteImport } from './routes/author.shaun-kaushal'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -74,6 +75,11 @@ const StrategyCallRoute = StrategyCallRouteImport.update({
 const ThankYouRoute = ThankYouRouteImport.update({
   id: '/thank-you',
   path: '/thank-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookingRoute = BookingRouteImport.update({
+  id: '/booking',
+  path: '/booking',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthorShaunKaushalRoute = AuthorShaunKaushalRouteImport.update({
@@ -178,6 +184,7 @@ export interface FileRoutesByFullPath {
   '/strategy': typeof StrategyRoute
   '/strategy-call': typeof StrategyCallRoute
   '/thank-you': typeof ThankYouRoute
+  '/booking': typeof BookingRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -206,6 +213,7 @@ export interface FileRoutesByTo {
   '/strategy': typeof StrategyRoute
   '/strategy-call': typeof StrategyCallRoute
   '/thank-you': typeof ThankYouRoute
+  '/booking': typeof BookingRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -235,6 +243,7 @@ export interface FileRoutesById {
   '/strategy': typeof StrategyRoute
   '/strategy-call': typeof StrategyCallRoute
   '/thank-you': typeof ThankYouRoute
+  '/booking': typeof BookingRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -265,6 +274,7 @@ export interface FileRouteTypes {
     | '/strategy'
     | '/strategy-call'
     | '/thank-you'
+    | '/booking'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -293,6 +303,7 @@ export interface FileRouteTypes {
     | '/strategy'
     | '/strategy-call'
     | '/thank-you'
+    | '/booking'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -321,6 +332,7 @@ export interface FileRouteTypes {
     | '/strategy'
     | '/strategy-call'
     | '/thank-you'
+    | '/booking'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -350,6 +362,7 @@ export interface RootRouteChildren {
   StrategyRoute: typeof StrategyRoute
   StrategyCallRoute: typeof StrategyCallRoute
   ThankYouRoute: typeof ThankYouRoute
+  BookingRoute: typeof BookingRoute
   AuthorShaunKaushalRoute: typeof AuthorShaunKaushalRoute
   BlogSlugRoute: typeof BlogSlugRoute
   ResultsHoangDieuCpaRoute: typeof ResultsHoangDieuCpaRoute
@@ -426,6 +439,13 @@ declare module '@tanstack/react-router' {
       path: '/thank-you'
       fullPath: '/thank-you'
       preLoaderRoute: typeof ThankYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/booking': {
+      id: '/booking'
+      path: '/booking'
+      fullPath: '/booking'
+      preLoaderRoute: typeof BookingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/author/shaun-kaushal': {
@@ -566,6 +586,7 @@ const rootRouteChildren: RootRouteChildren = {
   StrategyRoute: StrategyRoute,
   StrategyCallRoute: StrategyCallRoute,
   ThankYouRoute: ThankYouRoute,
+  BookingRoute: BookingRoute,
   AuthorShaunKaushalRoute: AuthorShaunKaushalRoute,
   BlogSlugRoute: BlogSlugRoute,
   ResultsHoangDieuCpaRoute: ResultsHoangDieuCpaRoute,
