@@ -880,7 +880,8 @@ export function Faq({
   faqs,
 }: {
   title: ReactNode;
-  faqs: [string, string][];
+  /** Question and answer. An answer can be plain text or its own markup (paragraphs, lists). */
+  faqs: [string, ReactNode][];
 }) {
   return (
     <section className="bg-cream py-[104px] text-cream-foreground">
@@ -895,11 +896,11 @@ export function Faq({
                   className={`h-5 w-5 shrink-0 ${GOLD_INK} transition-transform group-open:rotate-180`}
                 />
               </summary>
-              <p
-                className={`mt-3 pr-10 text-[15.5px] leading-relaxed ${INK_SOFT}`}
+              <div
+                className={`mt-3 pr-10 text-[15.5px] leading-relaxed ${INK_SOFT} [&_li+li]:mt-1.5 [&_p+p]:mt-3 [&_p+ul]:mt-2 [&_strong]:text-cream-foreground [&_ul]:list-disc [&_ul]:pl-5 [&_ul+p]:mt-3`}
               >
-                {a}
-              </p>
+                {typeof a === "string" ? <p>{a}</p> : a}
+              </div>
             </details>
           ))}
         </div>

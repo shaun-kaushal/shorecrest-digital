@@ -18,7 +18,16 @@ function loadScript(src: string, module = false) {
 }
 
 /** Wistia's standard player embed, with the blurred swatch shown while it loads. */
-export function WistiaVideo({ id, bare = false }: { id: string; bare?: boolean }) {
+export function WistiaVideo({
+  id,
+  bare = false,
+  aspect = 16 / 9,
+}: {
+  id: string;
+  bare?: boolean;
+  /** Width divided by height of the video. Defaults to 16:9. */
+  aspect?: number;
+}) {
   const ref = useRef<HTMLDivElement>(null);
 
   // Wistia's player is heavy, so only load it when the video is near the screen.
@@ -47,8 +56,8 @@ export function WistiaVideo({ id, bare = false }: { id: string; bare?: boolean }
 
   return (
     <div ref={ref} className={bare ? "" : "overflow-hidden rounded-lg border border-border bg-card"}>
-      <style>{`wistia-player[media-id='${id}']:not(:defined){background:center / contain no-repeat url('https://fast.wistia.com/embed/medias/${id}/swatch');display:block;filter:blur(5px);padding-top:56.25%;}`}</style>
-      <wistia-player media-id={id} aspect="1.7777777777777777" />
+      <style>{`wistia-player[media-id='${id}']:not(:defined){background:center / contain no-repeat url('https://fast.wistia.com/embed/medias/${id}/swatch');display:block;filter:blur(5px);padding-top:${(100 / aspect).toFixed(2)}%;}`}</style>
+      <wistia-player media-id={id} aspect={String(aspect)} />
     </div>
   );
 }
