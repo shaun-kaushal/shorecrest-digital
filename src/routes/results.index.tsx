@@ -52,8 +52,9 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "How screened instant forms, stronger offers and fast follow-up fixed Facebook lead quality for an Ontario accounting firm, for a 4.1x return in 90 days.",
-    image: "/t-ledger-case-study.webp",
-    imageAlt: "T-Ledger Accounting case study",
+    image:
+      "https://embed-ssl.wistia.com/deliveries/25ae898d930eda08a630e8a1c7836e96.jpg?image_crop_resized=1280x720",
+    imageAlt: "T-Ledger Accounting video testimonial",
   },
   {
     to: "/results/hoang-dieu-cpa",
