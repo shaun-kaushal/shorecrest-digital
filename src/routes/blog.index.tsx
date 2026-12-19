@@ -38,7 +38,7 @@ function BlogIndex() {
 
   return (
     <main>
-      <section className="hero-bg pt-[160px] pb-16 text-center">
+      <section className="hero-bg-dots pt-[160px] pb-16 text-center">
         <div className="mx-auto max-w-4xl px-6">
           <p className="eyebrow">Resources</p>
           <h1 className="mt-4 text-4xl leading-tight">

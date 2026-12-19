@@ -45,7 +45,7 @@ const values = [
 function About() {
   return (
     <main>
-      <section className="hero-bg pt-[160px] pb-[88px]">
+      <section className="hero-bg-dots pt-[160px] pb-[88px]">
         <div className="mx-auto max-w-3xl px-6 text-center">
           <p className="eyebrow">About Shorecrest Digital</p>
           <h1 className="mt-5 text-4xl leading-tight">

@@ -97,7 +97,7 @@ const faqs: [string, ReactNode][] = [
 function ThankYouPage() {
   return (
     <main>
-      <section className="hero-bg pt-[152px] pb-24 text-center max-sm:pt-[128px] max-sm:pb-[72px]">
+      <section className="hero-bg-dots pt-[152px] pb-24 text-center max-sm:pt-[128px] max-sm:pb-[72px]">
         <div className="mx-auto max-w-[928px] px-6">
           <span className="inline-block rounded-full border border-gold px-[18px] py-2 text-[13px] font-semibold text-gold">
             Booking Confirmed

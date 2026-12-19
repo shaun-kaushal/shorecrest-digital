@@ -28,6 +28,15 @@ export function SiteFooter() {
           <Link to="/privacy-policy" className="text-gold hover:underline">
             Privacy Policy
           </Link>
+          <span className="hidden sm:inline" aria-hidden="true">
+            •
+          </span>
+          <Link
+            to="/terms-and-conditions"
+            className="text-gold hover:underline"
+          >
+            Terms &amp; Conditions
+          </Link>
         </div>
       </div>
     </footer>

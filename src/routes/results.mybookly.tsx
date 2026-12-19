@@ -44,7 +44,7 @@ function MyBooklyCaseStudy() {
   return (
     <main>
       {/* Hero */}
-      <section className="hero-bg pt-[152px] pb-14 text-center">
+      <section className="hero-bg-dots pt-[152px] pb-14 text-center">
         <div className="mx-auto max-w-5xl px-6">
           <p className="eyebrow">Case Study: MyBookly Accounting</p>
           <h1 className="mt-5 text-4xl leading-tight sm:text-5xl">

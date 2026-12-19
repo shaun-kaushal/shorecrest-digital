@@ -371,7 +371,7 @@ function Home() {
               measurable growth.
             </p>
           </div>
-          <div className="mx-auto mt-[52px] grid max-w-[1120px] gap-[22px] md:grid-cols-3">
+          <div className="mx-auto mt-[52px] grid max-w-[900px] gap-[22px] md:grid-cols-2">
             {[
               {
                 to: "/results/mybookly",
@@ -387,13 +387,6 @@ function Home() {
                 video: "61qm9i2stv",
                 stat: "4.1x",
                 label: "Return in 90 days",
-              },
-              {
-                to: "/results/streamline-accounting",
-                firm: "Streamline Accounting",
-                video: "uy87vozatn",
-                stat: "16",
-                label: "Consult requests in 45 days",
               },
             ].map((c) => (
               <article

@@ -61,7 +61,7 @@ function PrivacyPolicyPage() {
   return (
     <main>
       {/* Header */}
-      <section className="hero-bg pt-[136px] pb-16 text-center sm:pt-[152px] sm:pb-20">
+      <section className="hero-bg-dots pt-[136px] pb-16 text-center sm:pt-[152px] sm:pb-20">
         <div className="mx-auto max-w-3xl px-6">
           <p className="eyebrow">Legal</p>
           <h1 className="mt-4 text-4xl leading-tight sm:text-5xl">
@@ -87,17 +87,6 @@ function PrivacyPolicyPage() {
                 className="font-semibold text-gold hover:underline"
               >
                 shorecrest.co
-              </a>
-            </li>
-            <li className="rounded-full border border-border bg-card/60 px-4 py-2">
-              <span className="mr-1 text-muted-foreground">
-                Opt-In &amp; Landing Pages:
-              </span>
-              <a
-                href="https://shorecrestagency.com"
-                className="font-semibold text-gold hover:underline"
-              >
-                shorecrestagency.com
               </a>
             </li>
           </ul>
@@ -160,10 +149,10 @@ function PrivacyPolicyPage() {
               <p>
                 <strong>Phone:</strong>{" "}
                 <a
-                  href="tel:+16472480887"
+                  href="tel:+17543390531"
                   className="text-gold hover:underline"
                 >
-                  (647) 248-0887
+                  +1 (754) 339-0531
                 </a>
               </p>
 
@@ -231,10 +220,10 @@ function PrivacyPolicyPage() {
                 appointment or requesting a service, you may receive SMS
                 messages from{" "}
                 <a
-                  href="tel:+16472480887"
+                  href="tel:+17543390531"
                   className="text-gold hover:underline"
                 >
-                  (647) 248-0887
+                  +1 (754) 339-0531
                 </a>
                 . These messages are strictly operational in nature and are
                 limited to:
@@ -427,10 +416,10 @@ function PrivacyPolicyPage() {
                 </a>{" "}
                 or{" "}
                 <a
-                  href="tel:+16472480887"
+                  href="tel:+17543390531"
                   className="text-gold hover:underline"
                 >
-                  (647) 248-0887
+                  +1 (754) 339-0531
                 </a>
                 .
               </p>
