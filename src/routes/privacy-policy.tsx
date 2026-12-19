@@ -89,17 +89,6 @@ function PrivacyPolicyPage() {
                 shorecrest.co
               </a>
             </li>
-            <li className="rounded-full border border-border bg-card/60 px-4 py-2">
-              <span className="mr-1 text-muted-foreground">
-                Opt-In &amp; Landing Pages:
-              </span>
-              <a
-                href="https://shorecrestagency.com"
-                className="font-semibold text-gold hover:underline"
-              >
-                shorecrestagency.com
-              </a>
-            </li>
           </ul>
         </div>
       </section>
