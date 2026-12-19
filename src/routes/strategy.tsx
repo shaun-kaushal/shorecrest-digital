@@ -105,9 +105,8 @@ function StrategyCallPage() {
               <div>
                 <p className="font-semibold">Hi, I'm Shaun Kaushal</p>
                 <p className="mt-2 text-base leading-relaxed text-muted-foreground">
-                  If you schedule a call with me it won't be a typical sales
-                  pitch, but a consultative call to understand your firm's goals
-                  and how Shorecrest Digital can support them.
+                  Connect with me and I'll see how we can attract you more tax
+                  &amp; accounting clients.
                 </p>
               </div>
             </div>
