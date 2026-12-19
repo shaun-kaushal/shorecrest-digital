@@ -7,10 +7,9 @@ import lee from "@/assets/lee-hoang-dieu-cpa.webp";
 /*
  * Hoang Dieu CPA case study (Google Ads).
  *
- * Results cover the campaign's first 30 days, October 27 to November 25,
- * 2026. Impressions, clicks, ad spend and leads come from the Hoang Dieu CPA
- * Google Ads account. The 3.2x return and 4 new clients are Shorecrest's own
- * attribution figures.
+ * Results cover the campaign's first 45 days, October 27 to December 10,
+ * 2026. Clicks, ad spend and consultation requests (lead forms + click-to-call)
+ * all come from the Hoang Dieu CPA Google Ads account.
  */
 
 /** Set to an image path to replace the dashboard until the video testimonial is ready. */
@@ -21,15 +20,15 @@ export const Route = createFileRoute("/results/hoang-dieu-cpa")({
     pageHead({
       title: "Hoang Dieu CPA Case Study | Shorecrest Digital",
       description:
-        "How Hoang Dieu CPA, a BC cross-border tax firm, saw a 3.2x return in its first 30 days of Google Ads by targeting non-resident and international tax searches.",
+        "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in its first 45 days of Google Ads by targeting non-resident and international tax searches.",
       path: "/results/hoang-dieu-cpa",
       ogTitle:
-        "Hoang Dieu CPA Case Study: 3.2x Return in 30 Days From Google Ads | Shorecrest Digital",
+        "Hoang Dieu CPA Case Study: 12 Consultation Requests in 45 Days From Google Ads | Shorecrest Digital",
       type: "article",
       jsonLd: [
         caseStudyJsonLd({
           headline: "Hoang Dieu CPA Case Study",
-          description: "How Hoang Dieu CPA, a BC cross-border tax firm, saw a 3.2x return in its first 30 days of Google Ads by targeting non-resident and international tax searches.",
+          description: "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in its first 45 days of Google Ads by targeting non-resident and international tax searches.",
           path: "/results/hoang-dieu-cpa",
           clientName: "Hoang Dieu CPA",
         }),
@@ -57,12 +56,12 @@ function HoangDieuCaseStudy() {
         <div className="mx-auto max-w-5xl px-6">
           <p className="eyebrow">Case Study: Hoang Dieu CPA</p>
           <h1 className="mt-5 text-4xl leading-tight sm:text-5xl">
-            CPA Firm Sees A <span className="text-gold">3.2x Return</span> In
-            30 Days From Google Ads
+            CPA Firm Gets <span className="text-gold">12 Consult Requests</span> In
+            45 Days From Google Ads
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            The firm signed 4 new cross-border tax clients from Google Ads in
-            30 days.
+            A focused Google Ads campaign built around one specialty:
+            cross-border tax.
           </p>
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold text-left shadow-2xl shadow-black/50">
             {/* Video testimonial goes here once it's recorded. */}
@@ -78,17 +77,19 @@ function HoangDieuCaseStudy() {
                 photo={{ src: lee, alt: "Lee Hoang of Hoang Dieu CPA" }}
                 firm="Hoang Dieu CPA"
                 channel="Google Search Ads"
-                period="Oct 27 to Nov 25, 2026 · 30 days"
+                period="Oct 27 to Dec 10, 2026 · 45 days"
                 kpis={[
-                  { value: "3.2x", label: "Return on ad spend" },
-                  { value: "4", label: "New clients signed" },
-                  { value: "9", label: "Leads (forms + calls)" },
+                  { value: "12", label: "Consultation requests" },
+                  { value: "195", label: "Ad clicks" },
+                  { value: "$92", label: "Cost per request" },
                 ]}
                 funnel={[
-                  { label: "Leads (forms + calls)", value: 9, width: 100 },
-                  { label: "New clients signed", value: 4, width: 55 },
+                  { label: "Form submissions", value: 8, width: 100 },
+                  { label: "Phone calls", value: 4, width: 50 },
                 ]}
-                sourceNote="Leads from Google Ads. Clients from Hoang Dieu CPA’s records."
+                funnelTitle="Where the requests came from"
+                showRates={false}
+                sourceNote="All figures from Google Ads. Phone calls are click-to-call taps."
               />
             )}
           </div>
@@ -112,8 +113,8 @@ function HoangDieuCaseStudy() {
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/70">
             Cross-border tax was the firm’s strongest service, and the one it
             wanted more of. We built a Google Ads campaign around that one
-            specialty. In the first 30 days, it brought in 4 new clients and a
-            3.2x return on ad spend.
+            specialty. In the first 45 days, it brought in 12 consultation
+            requests.
           </p>
 
           {/* Table of contents */}
@@ -196,8 +197,8 @@ function HoangDieuCaseStudy() {
               </strong>{" "}
               Clicks went to a landing page built around cross-border tax, with
               a lead form and a click-to-call option. We also worked with the
-              firm on how to handle those calls, so that leads turned into
-              signed clients.
+              firm on how to handle those calls, to help turn leads into signed
+              clients.
             </p>
           </div>
 
@@ -206,25 +207,25 @@ function HoangDieuCaseStudy() {
             The Results
           </h3>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-cream-foreground/70">
-            The numbers below cover the campaign’s first 30 days, from October
-            27 to November 25, 2026.
+            The numbers below cover the campaign’s first 45 days, from October
+            27 to December 10, 2026.
           </p>
           <div className="mt-4 max-w-3xl space-y-4 text-base leading-relaxed text-cream-foreground/70">
             <p>
-              On $720 in ad spend, the campaign earned 128 clicks at an 8.3%
-              click-through rate, well above average for search ads. Those
-              clicks turned into 9 leads: 7 form submissions and 2 phone calls.
+              On $1,107 in ad spend, the campaign earned 195 clicks at a 7.7%
+              click-through rate. Those clicks turned into 12 consultation
+              requests: 8 form submissions and 4 phone calls, at about $92 per
+              request.
             </p>
             <p>
-              4 of those leads became new clients, a 3.2x return on ad spend in
-              the first month. The searches that brought in the most leads were
-              the most specific ones, like “Canadian income tax for non
-              residents” and “international tax preparation.”
+              The keywords that brought in the most requests were specific
+              ones, like “international tax preparation” and “Canadian income
+              tax for non residents.”
             </p>
             <p>
-              Just as important, the firm is now known on Google for the work it
-              wants to do. Every lead that comes in is a cross-border client, not
-              a general bookkeeping enquiry to turn away.
+              Just as important, the firm now shows up on Google for the work it
+              wants to do. The budget goes to cross-border searches, not general
+              bookkeeping enquiries it would have to turn away.
             </p>
           </div>
 
@@ -240,8 +241,7 @@ function HoangDieuCaseStudy() {
               Hoang Dieu CPA didn’t need a bigger budget or a broader campaign.
               It needed to show up for the handful of searches that only its
               ideal clients make. With a small budget aimed at those searches,
-              the campaign paid for itself several times over in its first
-              month.
+              the campaign produced a steady flow of consultation requests.
             </p>
             <p>
               Most firms with a specialty are competing for general searches

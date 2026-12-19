@@ -7,7 +7,7 @@ export const Route = createFileRoute("/about")({
     pageHead({
       title: "About Us | Shorecrest Digital",
       description:
-        "Meet Shaun Kaushal and the Shorecrest Digital approach: marketing systems built exclusively for accounting, bookkeeping and tax firms.",
+        "Meet Shaun Kaushal and the Shorecrest Digital approach: marketing systems built for accounting, bookkeeping and tax firms.",
       path: "/about",
       ogTitle: "About Shorecrest Digital",
       ogDescription:
@@ -17,7 +17,7 @@ export const Route = createFileRoute("/about")({
           type: "AboutPage",
           name: "About Shorecrest Digital",
           description:
-            "Meet Shaun Kaushal and the Shorecrest Digital approach: marketing systems built exclusively for accounting, bookkeeping and tax firms.",
+            "Meet Shaun Kaushal and the Shorecrest Digital approach: marketing systems built for accounting, bookkeeping and tax firms.",
           path: "/about",
           about: { "@id": "https://shorecrest.co/#organization" },
         }),
@@ -30,7 +30,7 @@ export const Route = createFileRoute("/about")({
 const values = [
   {
     title: "One industry, deeply",
-    body: "We only work with financial firms, so nothing has to be translated from another market.",
+    body: "We specialize in accounting, bookkeeping and tax firms, so nothing has to be translated from another market.",
   },
   {
     title: "Systems over campaigns",

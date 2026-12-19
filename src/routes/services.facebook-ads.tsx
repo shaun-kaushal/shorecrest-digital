@@ -91,8 +91,8 @@ const steps: Step[] = [
 const whyUs = [
   {
     icon: Target,
-    title: "Accounting Firms Only",
-    body: "We only work with accounting, bookkeeping and tax firms, so we know which offers and messages make owners act.",
+    title: "Accounting Firm Specialists",
+    body: "We specialize in accounting, bookkeeping and tax firms, so we know which offers and messages make owners act.",
   },
   {
     icon: Video,
@@ -246,7 +246,7 @@ function FacebookAdsPage() {
           width: 760,
           height: 953,
           quote:
-            "I can’t recommend Shorecrest Digital enough. Their digital strategy helped us attract more local clients within the first 14 days than we’ve seen in 6 months by ourselves.",
+            "We’d worked with other SEO optimizers before and didn’t see results for a long time. With Shorecrest, we started seeing real results within just three to four months, and I’d highly recommend them to other small business owners.",
           name: "Ada Z.",
           role: "Director, Streamline Accounting",
         }}
