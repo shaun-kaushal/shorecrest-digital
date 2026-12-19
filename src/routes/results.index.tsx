@@ -47,7 +47,7 @@ const caseStudies = [
     label: "T-Ledger Accounting",
     date: "Case Study",
     excerpt:
-      "How screened instant forms, stronger offers and fast follow-up fixed Facebook lead quality for an Ontario accounting firm, for a 4.1x return in 90 days.",
+      "How screened instant forms, stronger offers and fast follow-up fixed Facebook lead quality for an Ontario accounting firm that signed 26 new clients in 90 days, with a 4.1x return on ad spend.",
   },
   {
     to: "/results/hoang-dieu-cpa",

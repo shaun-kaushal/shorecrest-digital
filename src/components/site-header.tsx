@@ -78,7 +78,7 @@ const caseStudies: NavItem[] = [
     icon: Receipt,
     name: "T-Ledger Accounting",
     description:
-      "See how this firm saw a 4.1x return in 90 days from Facebook ads, signing 11 new clients.",
+      "See how this firm signed 26 new clients in 90 days, with a 4.1x return on Facebook ads.",
   },
   {
     to: "/results/hoang-dieu-cpa",

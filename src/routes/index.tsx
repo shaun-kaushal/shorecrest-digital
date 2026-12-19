@@ -92,7 +92,7 @@ const reasons = [
   {
     title: "A proven track record",
     icon: "trend",
-    body: "Firms typically land their first client within 21 days, and the fastest so far was 8 days.",
+    body: "Firms typically land their first client within 30 days, and the fastest so far was 8 days.",
   },
 ] as const;
 
