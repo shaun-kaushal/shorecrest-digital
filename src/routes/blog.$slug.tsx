@@ -433,7 +433,7 @@ function BlogArticle() {
   return (
     <main>
       {/* Hero */}
-      <section className="hero-bg relative overflow-hidden">
+      <section className="hero-bg-dots relative overflow-hidden">
         <div className="relative mx-auto max-w-4xl px-6 pt-[168px] pb-24 text-center">
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-center justify-center gap-x-2 text-xs font-semibold uppercase tracking-[0.16em] text-muted-foreground">

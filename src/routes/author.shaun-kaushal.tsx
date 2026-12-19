@@ -53,7 +53,7 @@ export const Route = createFileRoute("/author/shaun-kaushal")({
 function AuthorPage() {
   return (
     <main>
-      <section className="hero-bg pt-[150px] pb-16 sm:pt-[170px] sm:pb-20">
+      <section className="hero-bg-dots pt-[150px] pb-16 sm:pt-[170px] sm:pb-20">
         <div className="mx-auto grid max-w-5xl items-center gap-10 px-6 md:grid-cols-[260px_1fr] md:gap-14">
           <div className="mx-auto w-52 overflow-hidden rounded-2xl border-2 border-gold/60 shadow-2xl shadow-black/40 md:w-full">
             <img

@@ -80,7 +80,7 @@ function StrategyCallPage() {
 
   return (
     <main>
-      <section className="hero-bg pb-16 pt-[184px] lg:pb-24 lg:pt-[200px]">
+      <section className="hero-bg-dots pb-16 pt-[184px] lg:pb-24 lg:pt-[200px]">
         <div className="mx-auto grid max-w-7xl gap-10 px-6 lg:grid-cols-[minmax(0,0.85fr)_minmax(520px,1.15fr)] lg:gap-16">
           {/* Left column */}
           <div>

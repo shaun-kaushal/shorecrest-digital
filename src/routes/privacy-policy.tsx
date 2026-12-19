@@ -61,7 +61,7 @@ function PrivacyPolicyPage() {
   return (
     <main>
       {/* Header */}
-      <section className="hero-bg pt-[136px] pb-16 text-center sm:pt-[152px] sm:pb-20">
+      <section className="hero-bg-dots pt-[136px] pb-16 text-center sm:pt-[152px] sm:pb-20">
         <div className="mx-auto max-w-3xl px-6">
           <p className="eyebrow">Legal</p>
           <h1 className="mt-4 text-4xl leading-tight sm:text-5xl">

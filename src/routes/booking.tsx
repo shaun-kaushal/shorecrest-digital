@@ -137,7 +137,7 @@ function BookingPage() {
 
   return (
     <main>
-      <section className="hero-bg pt-[152px] pb-24 text-center max-sm:pt-[128px] max-sm:pb-16">
+      <section className="hero-bg-dots pt-[152px] pb-24 text-center max-sm:pt-[128px] max-sm:pb-16">
         <div className="mx-auto max-w-[1080px] px-6">
           <span className="inline-block rounded-full bg-[linear-gradient(135deg,#F0CB6E_0%,#E1B34D_45%,#C9A24A_100%)] px-5 py-2 text-[13px] font-bold text-navy-deep shadow-[0_0_24px_rgba(225,179,77,0.3)]">
             Thank You For Reaching Out To Me
