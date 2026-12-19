@@ -10,15 +10,15 @@ export const Route = createFileRoute("/results/streamline-accounting")({
     pageHead({
       title: "Streamline Marketing Case Study | Shorecrest Digital",
       description:
-        "How Streamline Accounting, a Calgary CPA firm for therapists, saw a 3.9x return in 90 days with focused Google Ads and a rebuilt intake process.",
+        "How Streamline Accounting, a Calgary CPA firm for therapists, got 16 consultation requests in 45 days with focused Google Ads and a rebuilt intake process.",
       path: "/results/streamline-accounting",
       ogTitle:
-        "Streamline Accounting Case Study: 3.9x Return in 90 Days From Google Ads | Shorecrest Digital",
+        "Streamline Accounting Case Study: 16 Consultation Requests in 45 Days From Google Ads | Shorecrest Digital",
       type: "article",
       jsonLd: [
         caseStudyJsonLd({
           headline: "Streamline Marketing Case Study",
-          description: "How Streamline Accounting, a Calgary CPA firm for therapists, saw a 3.9x return in 90 days with focused Google Ads and a rebuilt intake process.",
+          description: "How Streamline Accounting, a Calgary CPA firm for therapists, got 16 consultation requests in 45 days with focused Google Ads and a rebuilt intake process.",
           path: "/results/streamline-accounting",
           clientName: "Streamline Accounting",
         }),
@@ -38,6 +38,7 @@ const toc = [
   { id: "conclusion", label: "The Conclusion" },
 ];
 
+// 16 = Google Ads conversions (lead forms + calls from ads), Jul 6 to Aug 19, 2026.
 function StreamlineAccountingCaseStudy() {
   return (
     <main>
@@ -46,17 +47,17 @@ function StreamlineAccountingCaseStudy() {
         <div className="mx-auto max-w-5xl px-6">
           <p className="eyebrow">Case Study: Streamline Accounting</p>
           <h1 className="mt-5 text-4xl leading-tight sm:text-5xl">
-            CPA Firm Sees A <span className="text-gold">3.9x Return</span> In
-            90 Days From Google Ads
+            CPA Firm Gets <span className="text-gold">16 Consult Requests</span> In
+            45 Days From Google Ads
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            The firm signed 7 new clients from Google Ads in 90 days.
+            A focused Google Ads program and a rebuilt intake process, built
+            around one profession.
           </p>
           <StatPills
             stats={[
-              { value: "3.9x", label: "return in 90 days" },
-              { value: "11", label: "booked consultations" },
-              { value: "7", label: "new clients signed" },
+              { value: "16", label: "consultation requests" },
+              { value: "45", label: "days" },
             ]}
           />
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
@@ -81,9 +82,9 @@ function StreamlineAccountingCaseStudy() {
           </p>
           <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/70">
             They came to us with a healthy reputation and an inconsistent
-            calendar. Inside the first quarter of running a focused paid search
+            calendar. Within the first 45 days of running a focused paid search
             program and rebuilding how leads were handled after they came in,
-            the firm saw a 3.9x return and signed 7 new clients.
+            the firm received 16 consultation requests from Google Ads.
           </p>
 
           {/* TOC + Quote */}
@@ -238,9 +239,7 @@ function StreamlineAccountingCaseStudy() {
           </p>
           <div className="mt-4 max-w-3xl space-y-4 text-base leading-relaxed text-cream-foreground/70">
             <p>
-              Qualified consultations went from six a month to seventeen.
-              More important than the volume was the
-              composition. The people booking were private practice owners who
+              What mattered most was who was booking. The people booking were private practice owners who
               already knew they needed a CPA, not general enquiries that took
               three calls to disqualify.
             </p>

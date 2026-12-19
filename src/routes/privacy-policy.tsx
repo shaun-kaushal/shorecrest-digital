@@ -137,7 +137,7 @@ function PrivacyPolicyPage() {
               </p>
               <p>
                 Shorecrest Digital operates under the names Shorecrest Digital,
-                Shaun Kaushal, and 1177227 Canada Inc. Throughout this document,
+                Shaun Kaushal, and 11717227 Canada Inc. Throughout this document,
                 the terms "we," "us," and "our" refer to Shorecrest Digital.
               </p>
 
@@ -145,7 +145,7 @@ function PrivacyPolicyPage() {
               <p>Shorecrest Digital operates under:</p>
               <ul>
                 <li>Shorecrest Digital</li>
-                <li>1177227 Canada Inc.</li>
+                <li>11717227 Canada Inc.</li>
                 <li>Shaun Kaushal</li>
               </ul>
               <p>

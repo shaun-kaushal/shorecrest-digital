@@ -65,16 +65,6 @@ const caseStudies = [
     image: "/hoang-dieu-case-study.webp",
     imageAlt: "Hoang Dieu CPA case study",
   },
-  {
-    to: "/results/nuborrow",
-    title: "Nuborrow Case Study",
-    label: "Nuborrow",
-    date: "Case Study",
-    excerpt:
-      "How a Canadian mortgage brokerage turned a $40,000 per month Google Ads budget into 449 leads in a single month at about $70 per lead.",
-    image: "/nuborrow-case-study.webp",
-    imageAlt: "Nuborrow case study",
-  },
 ];
 
 function ResultsIndex() {

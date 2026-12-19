@@ -100,8 +100,8 @@ const steps: Step[] = [
 const whyUs = [
   {
     icon: Target,
-    title: "Accounting Firms Only",
-    body: "We only work with accounting, bookkeeping and tax firms, so we know what your clients search for.",
+    title: "Accounting Firm Specialists",
+    body: "We specialize in accounting, bookkeeping and tax firms, so we know what your clients search for.",
   },
   {
     icon: BadgeCheck,
@@ -204,8 +204,8 @@ function GoogleSeoPage() {
           position: "object-[50%_12%]",
           caption: "Streamline Accounting",
           subcaption: "Ada Z., Director",
-          stat: "3.9x",
-          statLabel: "Return in 90 days",
+          stat: "16",
+          statLabel: "Consult requests in 45 days from Google Ads",
         }}
       />
       <FirmStrip />

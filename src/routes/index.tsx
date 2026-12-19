@@ -75,9 +75,9 @@ const serviceLines = [
 
 const reasons = [
   {
-    title: "Accounting firms only",
+    title: "Accounting firm specialists",
     icon: "building",
-    body: "We only work with Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada, so nothing has to be translated from another industry.",
+    body: "We specialize in Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada, so nothing has to be translated from another industry.",
   },
   {
     title: "Built around firm owners",
@@ -392,8 +392,8 @@ function Home() {
                 to: "/results/streamline-accounting",
                 firm: "Streamline Accounting",
                 video: "uy87vozatn",
-                stat: "3.9x",
-                label: "Return in 90 days",
+                stat: "16",
+                label: "Consult requests in 45 days",
               },
             ].map((c) => (
               <article

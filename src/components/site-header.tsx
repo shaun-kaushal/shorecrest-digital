@@ -4,7 +4,6 @@ import {
   ChartLine,
   ChevronDown,
   Globe,
-  Landmark,
   Menu,
   Receipt,
   Search,
@@ -71,7 +70,7 @@ const caseStudies: NavItem[] = [
     icon: TrendingUp,
     name: "Streamline Accounting",
     description:
-      "See how this firm saw a 3.9x return in 90 days from Google Ads, signing 7 new clients.",
+      "See how this firm got 16 consultation requests in its first 45 days of Google Ads.",
   },
   {
     to: "/results/t-ledger-accounting",
@@ -88,14 +87,6 @@ const caseStudies: NavItem[] = [
     name: "Hoang Dieu CPA",
     description:
       "See how this firm saw a 3.2x return in 30 days from Google Ads, signing 4 new clients.",
-  },
-  {
-    to: "/results/nuborrow",
-    channel: "Google Ads",
-    icon: Landmark,
-    name: "Nuborrow Mortgage",
-    description:
-      "See how this mortgage brokerage generated 449 leads in one month from a $40K/month Google Ads budget.",
   },
 ];
 

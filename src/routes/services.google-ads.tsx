@@ -99,8 +99,8 @@ const results = [
 const whyUs = [
   {
     icon: Target,
-    title: "Accounting Firms Only",
-    body: "We only work with accounting, bookkeeping and tax firms, so we know which searches turn into paying clients.",
+    title: "Accounting Firm Specialists",
+    body: "We specialize in accounting, bookkeeping and tax firms, so we know which searches turn into paying clients.",
   },
   {
     icon: Search,

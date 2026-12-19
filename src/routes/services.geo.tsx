@@ -100,8 +100,8 @@ const steps: Step[] = [
 const whyUs = [
   {
     icon: Target,
-    title: "Accounting Firms Only",
-    body: "We only work with accounting, bookkeeping and tax firms, so we know the questions your clients ask AI.",
+    title: "Accounting Firm Specialists",
+    body: "We specialize in accounting, bookkeeping and tax firms, so we know the questions your clients ask AI.",
   },
   {
     icon: BadgeCheck,
