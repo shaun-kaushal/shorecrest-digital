@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
-import { useEffect } from "react";
-import { Check } from "lucide-react";
+import { useEffect, useState } from "react";
+import { Check, LoaderCircle } from "lucide-react";
 import shaun from "@/assets/shaun-linkedin-pic.png";
 
 export const Route = createFileRoute("/strategy")({
@@ -34,6 +34,15 @@ const topics = [
 ];
 
 function StrategyCallPage() {
+  // The GHL form takes a few seconds to appear, so a white loading card sits
+  // behind it until then. The form is opaque and covers the card once it
+  // renders; the 20s cap covers a load event that fired before hydration.
+  const [formLoaded, setFormLoaded] = useState(false);
+  useEffect(() => {
+    const cap = window.setTimeout(() => setFormLoaded(true), 20000);
+    return () => window.clearTimeout(cap);
+  }, []);
+
   useEffect(() => {
     const src = "https://link.msgsndr.com/js/form_embed.js";
     if (!document.querySelector(`script[src="${src}"]`)) {
@@ -127,10 +136,25 @@ function StrategyCallPage() {
           </div>
 
           {/* Right column: lead form */}
-          <div className="min-w-0 overflow-hidden">
+          <div className="relative min-w-0 overflow-hidden">
+            {!formLoaded && (
+              <div
+                role="status"
+                className="absolute top-0 right-5 left-[15px] flex h-[690px] flex-col items-center justify-center gap-4 rounded bg-white text-[#142442]"
+              >
+                <LoaderCircle
+                  aria-hidden="true"
+                  className="h-10 w-10 animate-spin text-[#c99a2e] motion-reduce:animate-none"
+                />
+                <p className="text-base font-semibold">
+                  Loading the contact form...
+                </p>
+              </div>
+            )}
             <iframe
+              onLoad={() => window.setTimeout(() => setFormLoaded(true), 1500)}
               src="https://api.leadconnectorhq.com/widget/form/IzL86lDaqnrCCpB7ZGhO"
-              className="block w-full"
+              className="relative block w-full"
               scrolling="no"
               style={{
                 height: 780,
