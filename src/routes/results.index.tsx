@@ -32,8 +32,6 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "By focusing on Google and niching down the client's services, we targeted hyper-specific, high-intent keywords, boosting both retention and revenue.",
-    image: "https://i.ytimg.com/vi/P5RH9VKUylc/maxresdefault.jpg",
-    imageAlt: "MyBookly case study video testimonial",
   },
   {
     to: "/results/streamline-accounting",
@@ -42,8 +40,6 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "A closer look at the marketing strategy Shorecrest Digital developed for Streamline Accounting, from positioning to a Google-first growth plan.",
-    image: "https://i.ytimg.com/vi/GRNci0AO4ZQ/maxresdefault.jpg",
-    imageAlt: "Streamline Accounting video testimonial",
   },
   {
     to: "/results/t-ledger-accounting",
@@ -52,9 +48,6 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "How screened instant forms, stronger offers and fast follow-up fixed Facebook lead quality for an Ontario accounting firm, for a 4.1x return in 90 days.",
-    image:
-      "https://embed-ssl.wistia.com/deliveries/25ae898d930eda08a630e8a1c7836e96.jpg?image_crop_resized=1280x720",
-    imageAlt: "T-Ledger Accounting video testimonial",
   },
   {
     to: "/results/hoang-dieu-cpa",
@@ -63,8 +56,6 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "How a focused cross-border tax campaign on Google Ads brought a BC CPA firm 12 consultation requests in its first 45 days.",
-    image: "/hoang-dieu-case-study.webp",
-    imageAlt: "Hoang Dieu CPA case study",
   },
 ];
 
@@ -86,23 +77,19 @@ function ResultsIndex() {
 
       <section className="mx-auto max-w-5xl px-6 pt-16 pb-24">
         <ul className="space-y-6">
-          {caseStudies.map((study, i) => (
+          {caseStudies.map((study) => (
             <li key={study.to}>
               <Link
                 to={study.to}
                 className="group grid overflow-hidden rounded-lg border border-border bg-navy transition-colors hover:border-gold/50 sm:grid-cols-[420px_1fr]"
               >
-                <div className="relative h-48 overflow-hidden sm:h-full">
-                  <img
-                    src={study.image}
-                    alt={study.imageAlt}
-                    width={1280}
-                    height={720}
-                    loading={i === 0 ? "eager" : "lazy"}
-                    fetchPriority={i === 0 ? "high" : "auto"}
-                    decoding="async"
-                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
-                  />
+                <div
+                  aria-hidden="true"
+                  className="hero-bg flex h-48 items-center justify-center border-b border-border px-8 text-center sm:h-full sm:min-h-[230px] sm:border-r sm:border-b-0"
+                >
+                  <span className="font-display text-3xl leading-tight text-gold sm:text-4xl">
+                    {study.label}
+                  </span>
                 </div>
                 <div className="p-6 sm:p-8">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
