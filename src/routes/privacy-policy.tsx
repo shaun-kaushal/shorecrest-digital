@@ -160,10 +160,10 @@ function PrivacyPolicyPage() {
               <p>
                 <strong>Phone:</strong>{" "}
                 <a
-                  href="tel:+16472480887"
+                  href="tel:+17543390531"
                   className="text-gold hover:underline"
                 >
-                  (647) 248-0887
+                  +1 (754) 339-0531
                 </a>
               </p>
 
@@ -231,10 +231,10 @@ function PrivacyPolicyPage() {
                 appointment or requesting a service, you may receive SMS
                 messages from{" "}
                 <a
-                  href="tel:+16472480887"
+                  href="tel:+17543390531"
                   className="text-gold hover:underline"
                 >
-                  (647) 248-0887
+                  +1 (754) 339-0531
                 </a>
                 . These messages are strictly operational in nature and are
                 limited to:
@@ -427,10 +427,10 @@ function PrivacyPolicyPage() {
                 </a>{" "}
                 or{" "}
                 <a
-                  href="tel:+16472480887"
+                  href="tel:+17543390531"
                   className="text-gold hover:underline"
                 >
-                  (647) 248-0887
+                  +1 (754) 339-0531
                 </a>
                 .
               </p>

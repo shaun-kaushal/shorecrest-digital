@@ -12,25 +12,26 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AboutRouteImport } from './routes/about'
 import { Route as AcceleratorOfferRouteImport } from './routes/accelerator-offer'
+import { Route as BookingRouteImport } from './routes/booking'
 import { Route as FirmGrowthOfferRouteImport } from './routes/firm-growth-offer'
 import { Route as PrivacyPolicyRouteImport } from './routes/privacy-policy'
 import { Route as StrategyRouteImport } from './routes/strategy'
 import { Route as StrategyCallRouteImport } from './routes/strategy-call'
+import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as ThankYouRouteImport } from './routes/thank-you'
-import { Route as BookingRouteImport } from './routes/booking'
 import { Route as AuthorShaunKaushalRouteImport } from './routes/author.shaun-kaushal'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
 import { Route as ResultsIndexRouteImport } from './routes/results.index'
 import { Route as ResultsHoangDieuCpaRouteImport } from './routes/results.hoang-dieu-cpa'
-import { Route as ResultsNuborrowRouteImport } from './routes/results.nuborrow'
 import { Route as ResultsMybooklyRouteImport } from './routes/results.mybookly'
+import { Route as ResultsNuborrowRouteImport } from './routes/results.nuborrow'
 import { Route as ResultsStreamlineAccountingRouteImport } from './routes/results.streamline-accounting'
 import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t-ledger-accounting'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as ServicesFacebookAdsRouteImport } from './routes/services.facebook-ads'
-import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
 import { Route as ServicesGeoRouteImport } from './routes/services.geo'
+import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
 import { Route as ServicesGoogleSeoRouteImport } from './routes/services.google-seo'
 import { Route as ServicesGrowthRouteImport } from './routes/services.growth'
 import { Route as ServicesScalingRouteImport } from './routes/services.scaling'
@@ -50,6 +51,11 @@ const AboutRoute = AboutRouteImport.update({
 const AcceleratorOfferRoute = AcceleratorOfferRouteImport.update({
   id: '/accelerator-offer',
   path: '/accelerator-offer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BookingRoute = BookingRouteImport.update({
+  id: '/booking',
+  path: '/booking',
   getParentRoute: () => rootRouteImport,
 } as any)
 const FirmGrowthOfferRoute = FirmGrowthOfferRouteImport.update({
@@ -72,14 +78,14 @@ const StrategyCallRoute = StrategyCallRouteImport.update({
   path: '/strategy-call',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
+  id: '/terms-and-conditions',
+  path: '/terms-and-conditions',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ThankYouRoute = ThankYouRouteImport.update({
   id: '/thank-you',
   path: '/thank-you',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const BookingRoute = BookingRouteImport.update({
-  id: '/booking',
-  path: '/booking',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthorShaunKaushalRoute = AuthorShaunKaushalRouteImport.update({
@@ -107,14 +113,14 @@ const ResultsHoangDieuCpaRoute = ResultsHoangDieuCpaRouteImport.update({
   path: '/results/hoang-dieu-cpa',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ResultsNuborrowRoute = ResultsNuborrowRouteImport.update({
-  id: '/results/nuborrow',
-  path: '/results/nuborrow',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ResultsMybooklyRoute = ResultsMybooklyRouteImport.update({
   id: '/results/mybookly',
   path: '/results/mybookly',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ResultsNuborrowRoute = ResultsNuborrowRouteImport.update({
+  id: '/results/nuborrow',
+  path: '/results/nuborrow',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ResultsStreamlineAccountingRoute =
@@ -139,14 +145,14 @@ const ServicesFacebookAdsRoute = ServicesFacebookAdsRouteImport.update({
   path: '/services/facebook-ads',
   getParentRoute: () => rootRouteImport,
 } as any)
-const ServicesGoogleAdsRoute = ServicesGoogleAdsRouteImport.update({
-  id: '/services/google-ads',
-  path: '/services/google-ads',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ServicesGeoRoute = ServicesGeoRouteImport.update({
   id: '/services/geo',
   path: '/services/geo',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ServicesGoogleAdsRoute = ServicesGoogleAdsRouteImport.update({
+  id: '/services/google-ads',
+  path: '/services/google-ads',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ServicesGoogleSeoRoute = ServicesGoogleSeoRouteImport.update({
@@ -179,22 +185,23 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/accelerator-offer': typeof AcceleratorOfferRoute
+  '/booking': typeof BookingRoute
   '/firm-growth-offer': typeof FirmGrowthOfferRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/strategy': typeof StrategyRoute
   '/strategy-call': typeof StrategyCallRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
-  '/booking': typeof BookingRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
-  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
+  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
-  '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/geo': typeof ServicesGeoRoute
+  '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/google-seo': typeof ServicesGoogleSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
@@ -208,22 +215,23 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/accelerator-offer': typeof AcceleratorOfferRoute
+  '/booking': typeof BookingRoute
   '/firm-growth-offer': typeof FirmGrowthOfferRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/strategy': typeof StrategyRoute
   '/strategy-call': typeof StrategyCallRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
-  '/booking': typeof BookingRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
-  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
+  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
-  '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/geo': typeof ServicesGeoRoute
+  '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/google-seo': typeof ServicesGoogleSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
@@ -238,22 +246,23 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/about': typeof AboutRoute
   '/accelerator-offer': typeof AcceleratorOfferRoute
+  '/booking': typeof BookingRoute
   '/firm-growth-offer': typeof FirmGrowthOfferRoute
   '/privacy-policy': typeof PrivacyPolicyRoute
   '/strategy': typeof StrategyRoute
   '/strategy-call': typeof StrategyCallRoute
+  '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
-  '/booking': typeof BookingRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
-  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/mybookly': typeof ResultsMybooklyRoute
+  '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
-  '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/geo': typeof ServicesGeoRoute
+  '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/google-seo': typeof ServicesGoogleSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
@@ -269,22 +278,23 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/accelerator-offer'
+    | '/booking'
     | '/firm-growth-offer'
     | '/privacy-policy'
     | '/strategy'
     | '/strategy-call'
+    | '/terms-and-conditions'
     | '/thank-you'
-    | '/booking'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
-    | '/results/nuborrow'
     | '/results/mybookly'
+    | '/results/nuborrow'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
-    | '/services/google-ads'
     | '/services/geo'
+    | '/services/google-ads'
     | '/services/google-seo'
     | '/services/growth'
     | '/services/scaling'
@@ -298,22 +308,23 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/accelerator-offer'
+    | '/booking'
     | '/firm-growth-offer'
     | '/privacy-policy'
     | '/strategy'
     | '/strategy-call'
+    | '/terms-and-conditions'
     | '/thank-you'
-    | '/booking'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
-    | '/results/nuborrow'
     | '/results/mybookly'
+    | '/results/nuborrow'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
-    | '/services/google-ads'
     | '/services/geo'
+    | '/services/google-ads'
     | '/services/google-seo'
     | '/services/growth'
     | '/services/scaling'
@@ -327,22 +338,23 @@ export interface FileRouteTypes {
     | '/'
     | '/about'
     | '/accelerator-offer'
+    | '/booking'
     | '/firm-growth-offer'
     | '/privacy-policy'
     | '/strategy'
     | '/strategy-call'
+    | '/terms-and-conditions'
     | '/thank-you'
-    | '/booking'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
-    | '/results/nuborrow'
     | '/results/mybookly'
+    | '/results/nuborrow'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/services/facebook-ads'
-    | '/services/google-ads'
     | '/services/geo'
+    | '/services/google-ads'
     | '/services/google-seo'
     | '/services/growth'
     | '/services/scaling'
@@ -357,22 +369,23 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AboutRoute: typeof AboutRoute
   AcceleratorOfferRoute: typeof AcceleratorOfferRoute
+  BookingRoute: typeof BookingRoute
   FirmGrowthOfferRoute: typeof FirmGrowthOfferRoute
   PrivacyPolicyRoute: typeof PrivacyPolicyRoute
   StrategyRoute: typeof StrategyRoute
   StrategyCallRoute: typeof StrategyCallRoute
+  TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   ThankYouRoute: typeof ThankYouRoute
-  BookingRoute: typeof BookingRoute
   AuthorShaunKaushalRoute: typeof AuthorShaunKaushalRoute
   BlogSlugRoute: typeof BlogSlugRoute
   ResultsHoangDieuCpaRoute: typeof ResultsHoangDieuCpaRoute
-  ResultsNuborrowRoute: typeof ResultsNuborrowRoute
   ResultsMybooklyRoute: typeof ResultsMybooklyRoute
+  ResultsNuborrowRoute: typeof ResultsNuborrowRoute
   ResultsStreamlineAccountingRoute: typeof ResultsStreamlineAccountingRoute
   ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
   ServicesFacebookAdsRoute: typeof ServicesFacebookAdsRoute
-  ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
   ServicesGeoRoute: typeof ServicesGeoRoute
+  ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
   ServicesGoogleSeoRoute: typeof ServicesGoogleSeoRoute
   ServicesGrowthRoute: typeof ServicesGrowthRoute
   ServicesScalingRoute: typeof ServicesScalingRoute
@@ -406,6 +419,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof AcceleratorOfferRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/booking': {
+      id: '/booking'
+      path: '/booking'
+      fullPath: '/booking'
+      preLoaderRoute: typeof BookingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/firm-growth-offer': {
       id: '/firm-growth-offer'
       path: '/firm-growth-offer'
@@ -434,18 +454,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof StrategyCallRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/terms-and-conditions': {
+      id: '/terms-and-conditions'
+      path: '/terms-and-conditions'
+      fullPath: '/terms-and-conditions'
+      preLoaderRoute: typeof TermsAndConditionsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/thank-you': {
       id: '/thank-you'
       path: '/thank-you'
       fullPath: '/thank-you'
       preLoaderRoute: typeof ThankYouRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/booking': {
-      id: '/booking'
-      path: '/booking'
-      fullPath: '/booking'
-      preLoaderRoute: typeof BookingRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/author/shaun-kaushal': {
@@ -483,18 +503,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ResultsHoangDieuCpaRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/results/nuborrow': {
-      id: '/results/nuborrow'
-      path: '/results/nuborrow'
-      fullPath: '/results/nuborrow'
-      preLoaderRoute: typeof ResultsNuborrowRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/results/mybookly': {
       id: '/results/mybookly'
       path: '/results/mybookly'
       fullPath: '/results/mybookly'
       preLoaderRoute: typeof ResultsMybooklyRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/results/nuborrow': {
+      id: '/results/nuborrow'
+      path: '/results/nuborrow'
+      fullPath: '/results/nuborrow'
+      preLoaderRoute: typeof ResultsNuborrowRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/results/streamline-accounting': {
@@ -525,18 +545,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesFacebookAdsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/services/google-ads': {
-      id: '/services/google-ads'
-      path: '/services/google-ads'
-      fullPath: '/services/google-ads'
-      preLoaderRoute: typeof ServicesGoogleAdsRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/services/geo': {
       id: '/services/geo'
       path: '/services/geo'
       fullPath: '/services/geo'
       preLoaderRoute: typeof ServicesGeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/services/google-ads': {
+      id: '/services/google-ads'
+      path: '/services/google-ads'
+      fullPath: '/services/google-ads'
+      preLoaderRoute: typeof ServicesGoogleAdsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/services/google-seo': {
@@ -581,22 +601,23 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AboutRoute: AboutRoute,
   AcceleratorOfferRoute: AcceleratorOfferRoute,
+  BookingRoute: BookingRoute,
   FirmGrowthOfferRoute: FirmGrowthOfferRoute,
   PrivacyPolicyRoute: PrivacyPolicyRoute,
   StrategyRoute: StrategyRoute,
   StrategyCallRoute: StrategyCallRoute,
+  TermsAndConditionsRoute: TermsAndConditionsRoute,
   ThankYouRoute: ThankYouRoute,
-  BookingRoute: BookingRoute,
   AuthorShaunKaushalRoute: AuthorShaunKaushalRoute,
   BlogSlugRoute: BlogSlugRoute,
   ResultsHoangDieuCpaRoute: ResultsHoangDieuCpaRoute,
-  ResultsNuborrowRoute: ResultsNuborrowRoute,
   ResultsMybooklyRoute: ResultsMybooklyRoute,
+  ResultsNuborrowRoute: ResultsNuborrowRoute,
   ResultsStreamlineAccountingRoute: ResultsStreamlineAccountingRoute,
   ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,
   ServicesFacebookAdsRoute: ServicesFacebookAdsRoute,
-  ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
   ServicesGeoRoute: ServicesGeoRoute,
+  ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
   ServicesGoogleSeoRoute: ServicesGoogleSeoRoute,
   ServicesGrowthRoute: ServicesGrowthRoute,
   ServicesScalingRoute: ServicesScalingRoute,
