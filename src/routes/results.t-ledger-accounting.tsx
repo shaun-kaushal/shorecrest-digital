@@ -10,8 +10,8 @@ import wajahat from "@/assets/wajahat-t-ledger.webp";
  *
  * Results cover August 29 to November 26, 2026. Lead, booking and client
  * figures come from T-Ledger's GoHighLevel account; ad spend comes from the
- * T-Ledgers CAD Meta ad account. The 4.1x return and 11 Facebook-sourced
- * clients are Shorecrest's own attribution figures.
+ * T-Ledgers CAD Meta ad account. The 26 new clients are
+ * the firm's total across all sources. The 4.1x return is Shorecrest's own figure.
  */
 
 export const Route = createFileRoute("/results/t-ledger-accounting")({
@@ -19,7 +19,7 @@ export const Route = createFileRoute("/results/t-ledger-accounting")({
     pageHead({
       title: "T-Ledger Accounting Case Study | Shorecrest Digital",
       description:
-        "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality and saw a 4.1x return in 90 days from Facebook ads, signing 11 new clients.",
+        "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality, saw a 4.1x return on Facebook ads and signed 26 new clients in 90 days.",
       path: "/results/t-ledger-accounting",
       ogTitle:
         "T-Ledger Accounting Case Study: 4.1x Return in 90 Days From Facebook Ads | Shorecrest Digital",
@@ -27,7 +27,7 @@ export const Route = createFileRoute("/results/t-ledger-accounting")({
       jsonLd: [
         caseStudyJsonLd({
           headline: "T-Ledger Accounting Case Study",
-          description: "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality and saw a 4.1x return in 90 days from Facebook ads, signing 11 new clients.",
+          description: "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality, saw a 4.1x return on Facebook ads and signed 26 new clients in 90 days.",
           path: "/results/t-ledger-accounting",
           clientName: "T-Ledger Accounting",
         }),
@@ -59,13 +59,13 @@ function TLedgerCaseStudy() {
             90 Days From Facebook Ads
           </h1>
           <p className="mx-auto mt-6 max-w-3xl text-base leading-relaxed text-muted-foreground">
-            The firm signed 11 new clients from Facebook ads in 90 days.
+            The firm signed 26 new clients in 90 days.
           </p>
           <StatPills
             stats={[
               { value: "4.1x", label: "return on ad spend" },
               { value: "45", label: "booked consultations" },
-              { value: "11", label: "new clients signed" },
+              { value: "26", label: "new clients signed" },
             ]}
           />
           <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
@@ -241,8 +241,8 @@ function TLedgerCaseStudy() {
               booking rate for leads that started with a tap on an ad.
             </p>
             <p>
-              11 of those leads became new clients in the same period, a 4.1x
-              return on what the firm spent on Meta.
+              The firm signed 26 new clients in the same period, with a 4.1x
+              return on what it spent on Meta.
             </p>
             <p>
               Just as important is what the team stopped doing. The screening
