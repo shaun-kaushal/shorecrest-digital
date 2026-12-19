@@ -1,8 +1,7 @@
-import { WistiaVideo } from "@/components/wistia-video";
-import { StatPills } from "@/components/stat-pills";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
+import { CaseStudyDashboard } from "@/components/case-study-dashboard";
 import ada from "@/assets/ada-zhang.png";
 
 export const Route = createFileRoute("/results/streamline-accounting")({
@@ -54,14 +53,26 @@ function StreamlineAccountingCaseStudy() {
             A focused Google Ads program and a rebuilt intake process, built
             around one profession.
           </p>
-          <StatPills
-            stats={[
-              { value: "16", label: "consultation requests" },
-              { value: "45", label: "days" },
-            ]}
-          />
-          <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold shadow-2xl shadow-black/50">
-            <WistiaVideo id="uy87vozatn" bare />
+          <div className="mx-auto mt-12 max-w-4xl overflow-hidden rounded-lg border-2 border-gold text-left shadow-2xl shadow-black/50">
+            <CaseStudyDashboard
+              initials="SA"
+              photo={{ src: ada, alt: "Ada Zhang of Streamline Accounting" }}
+              firm="Streamline Accounting"
+              channel="Google Search Ads"
+              period="Jul 6 to Aug 19, 2026 · 45 days"
+              kpis={[
+                { value: "16", label: "Consultation requests" },
+                { value: "398", label: "Ad clicks" },
+                { value: "$142", label: "Cost per request" },
+              ]}
+              funnel={[
+                { label: "Form submissions", value: 14, width: 100 },
+                { label: "Phone calls", value: 2, width: 14 },
+              ]}
+              funnelTitle="Where the requests came from"
+              showRates={false}
+              sourceNote="All figures from Google Ads."
+            />
           </div>
         </div>
       </section>
