@@ -234,8 +234,8 @@ function StreamlineAccountingCaseStudy() {
             The Results
           </h3>
           <p className="mt-5 max-w-3xl text-base leading-relaxed text-cream-foreground/70">
-            Paid search produces feedback quickly, and the first shift showed up
-            within weeks rather than months.
+            Paid search produces feedback quickly, and the full results built
+            over the first three to four months.
           </p>
           <div className="mt-4 max-w-3xl space-y-4 text-base leading-relaxed text-cream-foreground/70">
             <p>

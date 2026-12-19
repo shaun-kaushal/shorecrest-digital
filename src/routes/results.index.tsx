@@ -61,7 +61,7 @@ const caseStudies = [
     label: "Hoang Dieu CPA",
     date: "Case Study",
     excerpt:
-      "How a focused cross-border tax campaign on Google Ads brought a BC CPA firm a 3.2x return and 4 new clients in its first 30 days.",
+      "How a focused cross-border tax campaign on Google Ads brought a BC CPA firm 12 consultation requests in its first 45 days.",
     image: "/hoang-dieu-case-study.webp",
     imageAlt: "Hoang Dieu CPA case study",
   },

@@ -502,9 +502,10 @@ function Home() {
             />
             <blockquote className="self-center p-8 md:p-[52px]">
               <p className="font-display text-2xl leading-snug">
-                “I can’t recommend Shorecrest Digital enough. Their digital
-                strategy helped us attract more local clients within the first
-                14 days than we’ve seen in 6 months by ourselves.”
+                “We’d worked with other SEO optimizers before and didn’t see
+                results for a long time. With Shorecrest, we started seeing real
+                results within just three to four months, and I’d highly
+                recommend them to other small business owners.”
               </p>
               <cite className="mt-[22px] block font-extrabold not-italic">
                 Ada Z.

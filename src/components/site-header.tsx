@@ -86,7 +86,7 @@ const caseStudies: NavItem[] = [
     icon: Globe,
     name: "Hoang Dieu CPA",
     description:
-      "See how this firm saw a 3.2x return in 30 days from Google Ads, signing 4 new clients.",
+      "See how this firm got 12 consultation requests in its first 45 days of Google Ads.",
   },
 ];
 
