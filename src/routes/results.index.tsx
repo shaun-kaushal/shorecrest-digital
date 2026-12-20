@@ -31,7 +31,7 @@ const caseStudies = [
     label: "MyBookly Accounting",
     date: "Case Study",
     excerpt:
-      "By focusing on Google and niching down the client's services, we targeted hyper-specific, high-intent keywords, boosting both retention and revenue.",
+      "See how this firm saw a 4.2x return in 90 days from Google Ads and SEO, signing 18 new clients.",
   },
   {
     to: "/results/streamline-accounting",
@@ -39,7 +39,7 @@ const caseStudies = [
     label: "Streamline Accounting",
     date: "Case Study",
     excerpt:
-      "A closer look at the marketing strategy Shorecrest Digital developed for Streamline Accounting, from positioning to a Google-first growth plan.",
+      "See how this firm got 16 consultation requests in its first 45 days of Google Ads.",
   },
   {
     to: "/results/t-ledger-accounting",
@@ -47,7 +47,7 @@ const caseStudies = [
     label: "T-Ledger Accounting",
     date: "Case Study",
     excerpt:
-      "How screened instant forms, stronger offers and fast follow-up fixed Facebook lead quality for an Ontario accounting firm that signed 26 new clients in 90 days, with a 4.1x return on ad spend.",
+      "See how this firm signed 26 new clients in 90 days, with a 4.1x return on Facebook ads.",
   },
   {
     to: "/results/hoang-dieu-cpa",
@@ -55,7 +55,7 @@ const caseStudies = [
     label: "Hoang Dieu CPA",
     date: "Case Study",
     excerpt:
-      "How a focused cross-border tax campaign on Google Ads brought a BC CPA firm 12 consultation requests in its first 45 days.",
+      "See how this firm got 12 consultation requests in its first 45 days of Google Ads.",
   },
 ];
 

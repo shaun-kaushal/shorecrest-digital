@@ -1,11 +1,8 @@
 import { useEffect, useState } from "react";
 import { Link, useRouterState } from "@tanstack/react-router";
 import {
-  ChartLine,
   ChevronDown,
-  Globe,
   Menu,
-  Receipt,
   Search,
   Sparkles,
   TrendingUp,
@@ -55,44 +52,8 @@ const marketingServices: NavItem[] = [
   },
 ];
 
-const caseStudies: NavItem[] = [
-  {
-    to: "/results/mybookly",
-    channel: "Google Ads & SEO",
-    icon: ChartLine,
-    name: "MyBookly Accounting",
-    description:
-      "See how this firm saw a 4.2x return in 90 days from Google Ads and SEO, signing 18 new clients.",
-  },
-  {
-    to: "/results/streamline-accounting",
-    channel: "Google Ads",
-    icon: TrendingUp,
-    name: "Streamline Accounting",
-    description:
-      "See how this firm got 16 consultation requests in its first 45 days of Google Ads.",
-  },
-  {
-    to: "/results/t-ledger-accounting",
-    channel: "Facebook Ads",
-    icon: Receipt,
-    name: "T-Ledger Accounting",
-    description:
-      "See how this firm signed 26 new clients in 90 days, with a 4.1x return on Facebook ads.",
-  },
-  {
-    to: "/results/hoang-dieu-cpa",
-    channel: "Google Ads",
-    icon: Globe,
-    name: "Hoang Dieu CPA",
-    description:
-      "See how this firm got 12 consultation requests in its first 45 days of Google Ads.",
-  },
-];
-
 export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
-  const [resultsOpen, setResultsOpen] = useState(false);
   const [mktOpen, setMktOpen] = useState(false);
   const pathname = useRouterState({ select: (st) => st.location.pathname });
   const onServicePage = marketingServices.some((m) =>
@@ -151,16 +112,14 @@ export function SiteHeader() {
               </button>
               <MegaMenu title="Marketing Services" items={marketingServices} />
             </li>
-            <li className="group">
+            <li>
               <Link
                 to="/results"
-                className="flex items-center gap-1 text-foreground/80 transition-colors hover:text-gold"
+                className="text-foreground/80 transition-colors hover:text-gold"
                 activeProps={{ className: "text-gold" }}
               >
                 Results
-                <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
               </Link>
-              <MegaMenu title="Client Results" items={caseStudies} />
             </li>
             <li>
               <Link
@@ -245,49 +204,14 @@ export function SiteHeader() {
               )}
             </li>
             <li className="border-b border-border/40">
-              <div className="flex items-center">
-                <Link
-                  to="/results"
-                  activeProps={{ className: "text-gold" }}
-                  className="flex-1 py-2.5 text-foreground/80 transition-colors hover:text-gold"
-                  onClick={() => setMobileOpen(false)}
-                >
-                  Results
-                </Link>
-                <button
-                  type="button"
-                  aria-label={
-                    resultsOpen ? "Collapse results" : "Expand results"
-                  }
-                  aria-expanded={resultsOpen}
-                  onClick={() => setResultsOpen((o) => !o)}
-                  className="flex h-10 w-10 items-center justify-center text-foreground/80 transition-colors hover:text-gold"
-                >
-                  <ChevronDown
-                    className={`h-4 w-4 transition-transform duration-200 ${resultsOpen ? "rotate-180" : ""}`}
-                  />
-                </button>
-              </div>
-              {resultsOpen && (
-                <ul className="space-y-1 pb-2 pl-4">
-                  {caseStudies.map((c) => (
-                    <li key={c.to} className="border-l border-border/40">
-                      <Link
-                        to={c.to as any}
-                        activeProps={{ className: "text-gold" }}
-                        className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
-                        onClick={() => setMobileOpen(false)}
-                      >
-                        {c.name}
-                        {c.channel && ` (${c.channel})`}
-                        <span className="mt-1 block text-xs font-normal tracking-normal text-foreground/50">
-                          {c.description}
-                        </span>
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              )}
+              <Link
+                to="/results"
+                activeProps={{ className: "text-gold" }}
+                className="block py-2.5 text-foreground/80 transition-colors hover:text-gold"
+                onClick={() => setMobileOpen(false)}
+              >
+                Results
+              </Link>
             </li>
             <li>
               <Link

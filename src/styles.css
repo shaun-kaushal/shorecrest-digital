@@ -136,7 +136,7 @@
 }
 
 @utility hero-bg-dots {
-  /* hero-bg with the service pages' dot pattern. Used on every page hero except the homepage. */
+  /* hero-bg with the service pages' dot pattern. Used on every page hero, homepage included. */
   background-image:
     radial-gradient(rgba(255, 255, 255, 0.07) 1px, transparent 1px),
     linear-gradient(135deg, #12274a 0%, #0b1a33 45%, #050f1f 100%);
