@@ -196,7 +196,7 @@ function GoogleAdsPage() {
     <main>
       <ServiceHero
         eyebrow="Google Ads For Accounting Firms"
-        title="Google Ads That Bring In Pre-Qualified Tax & Accounting Clients"
+        title="Appear when business owners know they need an accountant"
         lede="We build and manage Google Search, Local Service Ads and Google Business Profile campaigns for Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada. You show up when business owners search for help with the IRS, the CRA, corporate tax or bookkeeping, not when price shoppers do."
         badges={["Google Search Ads", "Local Service Ads", "Google Business Profile"]}
         image={{

@@ -217,7 +217,7 @@ function Home() {
   return (
     <main>
       {/* Hero: the header floats over this on the homepage */}
-      <section className="bg-[linear-gradient(135deg,#12274a_0%,#0b1a33_45%,#050f1f_100%)] pt-40 pb-24 text-center md:pt-56 md:pb-[152px]">
+      <section className="hero-bg-dots pt-40 pb-24 text-center md:pt-56 md:pb-[152px]">
         <div className="mx-auto max-w-6xl px-6">
           <span className="inline-block rounded-full bg-[linear-gradient(135deg,#f3d488_0%,#e3b24e_50%,#b98a2c_100%)] px-[18px] py-2 text-xs font-bold tracking-[0.08em] text-navy-deep shadow-[0_8px_24px_-10px_rgba(227,178,78,0.6)]">
             Accountant Marketing Agency
