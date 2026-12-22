@@ -581,6 +581,299 @@ export const blogPosts: BlogPost[] = [
     ],
   },
   {
+    slug: "chatgpt-seo-for-accountants",
+    tag: "SEO/AEO",
+    title: "ChatGPT SEO for Accountants: How to Get Recommended (GEO Guide)",
+    date: "December 18, 2026",
+    excerpt: "How accounting, tax and bookkeeping firms get recommended by ChatGPT and other AI assistants: the technical setup, content, reviews and mentions that matter, and how to track it.",
+    metaTitle: "ChatGPT SEO for Accountants: The GEO Guide",
+    metaDescription: "How accounting firms get recommended by ChatGPT: technical setup, Bing, quotable content, reviews, mentions on other sites and tracking AI traffic.",
+    image: "/blog-chatgpt-seo-for-accountants.webp",
+    imageAlt: "ChatGPT SEO for accountants: how to get recommended",
+    summary: [
+      "GEO (generative engine optimization) means making your firm the one ChatGPT and other AI tools find, trust and recommend. It builds on SEO rather than replacing it.",
+      "The technical basics are quick: let OpenAI's search crawler in, get set up on Bing, and make sure your pages show real text without JavaScript.",
+      "What moves recommendations most is outside your website: consistent listings, reviews and being mentioned on other trusted sites. In studies, brand mentions track AI visibility far more closely than backlinks.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Ask ChatGPT \"Who's a good accountant for small businesses in Austin?\" and it will name a few firms. Ask \"How do I catch up on unfiled taxes?\" and it might suggest talking to a specific firm, with a link. If your firm isn't one of them, a potential client just moved on without ever seeing your website.",
+      },
+      {
+        type: "p",
+        text: "Getting into those answers is what people now call GEO, generative engine optimization, or ChatGPT SEO. This guide covers what it is, how ChatGPT picks which businesses to mention, and the practical steps an accounting firm can take: technical setup, content, reviews, mentions and tracking. If you're new to SEO in general, start with our [complete guide to SEO for accountants](/blog/seo-for-accountants), because GEO builds on it.",
+      },
+      {
+        type: "h2",
+        text: "What GEO actually is",
+      },
+      {
+        type: "p",
+        text: "SEO is about ranking in Google's results. GEO is about being the business an AI assistant mentions, quotes or recommends when someone asks a question. The assistants include ChatGPT, Google's AI Overviews and AI Mode, Perplexity, Gemini and Copilot.",
+      },
+      {
+        type: "p",
+        text: "Here's the important part: it's not a separate world. AI assistants look things up on the web, and they lean on the same signals Google does: clear websites, trusted listings, reviews and what other sites say about you. So GEO is mostly SEO done well, plus a few extra steps. Anyone selling you a secret GEO trick is selling you something.",
+      },
+      {
+        type: "p",
+        text: "People are searching for this. In the US, \"generative engine optimization\" gets about 4,400 searches a month and \"chatgpt seo\" about 390, according to Google Keyword Planner. The firms that get this right early will be the ones AI keeps recommending.",
+      },
+      {
+        type: "h2",
+        text: "How ChatGPT decides which firms to mention",
+      },
+      {
+        type: "p",
+        text: "Nobody outside OpenAI knows the exact formula. But we know a lot about the inputs:",
+      },
+      {
+        type: "list",
+        items: [
+          "Web search. When ChatGPT searches the web, it reads pages and cites them. Its search has drawn heavily on Bing's index, so being well indexed in Bing matters.",
+          "Local data. For local questions, ChatGPT shows maps and business details built from local data providers. In 2026, Yelp started licensing its reviews, photos and business details to OpenAI.",
+          "Your website. In a BrightLocal study of local searches in ChatGPT, business websites made up 58% of the sources ChatGPT listed, business mentions on other sites 27% and directories 15%.",
+          "Mentions across the web. What other sites, forums and videos say about your firm.",
+        ],
+      },
+      {
+        type: "p",
+        text: "And not many businesses make it. In one study of 2,373 home-service businesses listed on Google Maps, ChatGPT named only 11% of them at least once. Being listed isn't enough. You have to stand out.",
+      },
+      {
+        type: "h2",
+        text: "Step 1: The technical setup",
+      },
+      {
+        type: "p",
+        text: "These are quick, and if they're wrong, nothing else matters.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Let OpenAI's search crawler in. OpenAI says that for your content to be included in ChatGPT's search summaries and snippets, you must not block OAI-SearchBot in your robots.txt file.",
+          "Make sure your pages show real text without JavaScript. Most AI crawlers don't run JavaScript, so a site that builds its pages in the browser can look empty to them. Ask your developer, or view your page source and check your text is there.",
+          "Verify your site in Bing Webmaster Tools and submit your sitemap. Many firms have never done this.",
+          "Claim Bing Places and Apple Business Connect, with the same details as your Google Business Profile.",
+          "Add structured data (schema) for your firm: AccountingService or LocalBusiness on your home page, and FAQPage on pages with FAQs.",
+          "Keep your site fast and secure (HTTPS). The basics still count.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A quick note on llms.txt, a file some sites add to summarize themselves for AI tools. It doesn't hurt, but none of the major AI companies have confirmed they use it. Don't count on it.",
+      },
+      {
+        type: "p",
+        text: "If your site needs work, our guide to [designing an accounting website for SEO](/blog/accounting-website-design-seo) covers structure, speed and schema.",
+      },
+      {
+        type: "h2",
+        text: "Step 2: Write pages AI can quote",
+      },
+      {
+        type: "p",
+        text: "AI assistants pull short, clear statements they can trust. Most accounting websites are full of vague lines like \"comprehensive solutions tailored to your needs\". There's nothing in that to quote.",
+      },
+      {
+        type: "p",
+        text: "Write the way you'd answer a client on the phone:",
+      },
+      {
+        type: "list",
+        items: [
+          "Say what you do, for whom and where in the first two sentences of every service page. \"We help self-employed people and small businesses in Austin catch up on unfiled federal and state tax returns.\"",
+          "Answer the question first, then explain. AI tools favor content that gets to the point.",
+          "Use specifics: how your pricing works, how long the process takes, which situations you handle and which you don't.",
+          "Add an FAQ to each service page with the exact questions clients ask you.",
+          "Show who's behind it: the accountant's name, credentials and a short bio on every article.",
+          "Keep it current. Put a date on articles and update them when rules change.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Think about the questions your clients would ask ChatGPT before they'd ever call you. \"Do I need a CPA or a bookkeeper?\" \"What happens if I haven't filed taxes in three years?\" \"How much does an accountant cost for an LLC?\" Write the best, most honest answer to each, on your site, in your words.",
+      },
+      {
+        type: "h2",
+        text: "Step 3: Get your listings and reviews right",
+      },
+      {
+        type: "p",
+        text: "For \"accountant near me\" type questions, AI tools rely heavily on business listings and reviews. This is the same work as local SEO, and it pays off twice.",
+      },
+      {
+        type: "checklist",
+        items: [
+          "A complete Google Business Profile with the right categories, services, hours and photos.",
+          "Identical name, address and phone number on every listing: Google, Bing, Apple Maps, Yelp, BBB and your professional associations.",
+          "A Yelp profile, now that Yelp licenses its data to OpenAI. Claim it and keep it accurate, even if few clients use Yelp.",
+          "A steady flow of reviews on Google and other sites, with replies to every one.",
+          "Reviews that mention the service, like \"they helped me catch up on four years of taxes\". Never script or incentivize them, but you can ask clients to mention what you helped with.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Never filter who you ask for reviews based on whether they're happy. That's review gating, and it breaks Google's rules. Our [local SEO guide for accounting firms](/blog/local-seo-accounting-firms) covers the full process.",
+      },
+      {
+        type: "h2",
+        text: "Step 4: Get mentioned on other sites",
+      },
+      {
+        type: "p",
+        text: "This is the step most firms skip, and the data suggests it matters most.",
+      },
+      {
+        type: "p",
+        text: "Ahrefs studied 75,000 brands and found that brand mentions across the web correlated with AI Overview visibility at 0.664, compared with 0.218 for backlinks. In a separate analysis of 260 million AI prompts, mentions in Reddit threads that rank in Google correlated with AI visibility at about 0.75, and Reddit was the second most cited source in AI answers, behind Wikipedia. Ahrefs also found YouTube mentions had the strongest correlation of any factor it tested, about 0.737.",
+      },
+      {
+        type: "p",
+        text: "Two caveats. Correlation isn't causation, and Ahrefs says so itself. And these are mostly big brands, not local firms. But the direction is clear: AI tools recommend businesses that other people talk about.",
+      },
+      {
+        type: "p",
+        text: "Where accounting firms can earn mentions:",
+      },
+      {
+        type: "list",
+        items: [
+          "Professional associations, chambers of commerce and local business groups.",
+          "Local news, as the tax expert quoted during tax season or when rules change.",
+          "Podcasts and YouTube channels your clients watch, like small business, real estate or trades channels.",
+          "Partner websites: lawyers, financial planners, mortgage brokers.",
+          "Industry publications for the niches you serve.",
+          "Genuine answers in online communities where your clients ask questions.",
+        ],
+      },
+      {
+        type: "p",
+        text: "On that last one, be careful. Answer helpfully, say who you are, and follow each community's rules. Fake accounts and self-promotion get spotted fast, and they can hurt your reputation. Our guide to [earning backlinks as an accountant](/blog/backlinks-for-accountants) covers more ways to get your firm mentioned the right way.",
+      },
+      {
+        type: "h2",
+        text: "Step 5: Claim your ChatGPT business profile",
+      },
+      {
+        type: "p",
+        text: "OpenAI lets businesses claim and manage a profile that ChatGPT can show for their business. It's a direct way to make sure the details ChatGPT shows about your firm are right. We walk through every step in [how to claim your ChatGPT business profile](/blog/chatgpt-business-profile-accounting-firms).",
+      },
+      {
+        type: "h2",
+        text: "Step 6: Track what AI sends you",
+      },
+      {
+        type: "p",
+        text: "You can't manage what you can't see. A few ways to track GEO:",
+      },
+      {
+        type: "table",
+        head: [
+          "What",
+          "How",
+        ],
+        rows: [
+          [
+            "Visits from ChatGPT",
+            "ChatGPT adds utm_source=chatgpt.com to links it sends, so you can see these visits in Google Analytics 4.",
+          ],
+          [
+            "Visits from other AI tools",
+            "In GA4, look for referrals from perplexity.ai, gemini.google.com and copilot.microsoft.com.",
+          ],
+          [
+            "Leads from AI",
+            "Add \"How did you hear about us?\" to your forms and intake calls, with ChatGPT as an option.",
+          ],
+          [
+            "Whether you get mentioned",
+            "Once a month, ask ChatGPT, Gemini and Perplexity the same 10 questions your clients would ask, and note who gets named.",
+          ],
+          [
+            "Signed clients",
+            "Track AI-sourced leads through to signed clients in your CRM.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Keep your question list consistent so you can compare month to month. Ask from a logged-out or fresh session, and include your city. Answers vary from person to person and day to day, so look for trends, not one result.",
+      },
+      {
+        type: "h2",
+        text: "What not to do",
+      },
+      {
+        type: "list",
+        items: [
+          "Don't publish hundreds of AI-written pages. Google's spam policy on scaled content abuse applies, and AI tools learn from what ranks.",
+          "Don't buy fake reviews. The FTC's rule on fake reviews allows penalties in the US.",
+          "Don't create fake forum accounts or astroturf Reddit.",
+          "Don't stuff \"best accountant in [city]\" everywhere. AI tools read for meaning, not repetition.",
+          "Don't block AI crawlers by accident. Some website firewalls and plugins block them by default, so check.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Should you pay for ChatGPT visibility instead?",
+      },
+      {
+        type: "p",
+        text: "ChatGPT now shows ads below some answers. That's a different channel, with its own rules, and OpenAI restricts financial services ads. We cover it in our [guide to ChatGPT ads for accountants](/blog/chatgpt-ads-for-accountants). Our advice: do the free work in this guide first. It makes any ads you run later work better, because the firm behind the ad looks more trustworthy.",
+      },
+      {
+        type: "h2",
+        text: "A 60-day GEO plan",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Week 1: Check robots.txt allows OAI-SearchBot, verify Bing Webmaster Tools and claim Bing Places.",
+          "Week 1: Make your name, address and phone identical on your top 10 listings, including Yelp.",
+          "Week 2: Claim your ChatGPT business profile.",
+          "Weeks 2 to 4: Rewrite your top service pages so the first two sentences say what you do, for whom and where. Add an FAQ.",
+          "Weeks 3 to 6: Start asking every client for a review, the same way every time.",
+          "Weeks 4 to 8: Earn three new mentions: an association listing, a partner page and one media or podcast appearance.",
+          "Every month: Ask AI tools your 10 client questions, check GA4 for AI referrals and track AI leads in your CRM.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What is GEO for accountants?",
+            "GEO, or generative engine optimization, is the work of getting your firm mentioned and recommended by AI assistants like ChatGPT, Gemini and Google's AI Overviews. It builds on SEO, with extra focus on clear content, listings, reviews and mentions on other sites.",
+          ],
+          [
+            "How do I get my accounting firm recommended by ChatGPT?",
+            "Make sure OpenAI's search crawler can access your site, get set up on Bing, write clear service pages, keep your listings consistent, earn reviews and get mentioned on other trusted sites. Claiming your ChatGPT business profile helps too.",
+          ],
+          [
+            "Is ChatGPT SEO different from regular SEO?",
+            "Mostly no. AI assistants rely on many of the same signals. The biggest differences are the importance of Bing, mentions on other sites and content written in clear, quotable statements.",
+          ],
+          [
+            "How can I tell if ChatGPT sends my firm traffic?",
+            "ChatGPT adds utm_source=chatgpt.com to the links it sends, so you can see those visits in Google Analytics 4. Also ask new clients how they found you.",
+          ],
+          [
+            "Does llms.txt help accountants show up in ChatGPT?",
+            "It doesn't hurt, but no major AI company has confirmed it uses the file. Focus on crawler access, Bing, content, listings and mentions first.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want your firm recommended by ChatGPT?",
+        text: "We'll check how AI tools see your firm today and fix what's holding you back. Book a call and I'll walk you through it.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
     slug: "google-ads-for-accountants",
     tag: "Google Ads",
     title: "Google Ads for Accountants: The Complete Guide (With Real Data)",
