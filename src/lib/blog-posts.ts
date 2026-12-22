@@ -94,6 +94,493 @@ export function readingTime(post: BlogPost) {
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "chatgpt-ads-for-accountants",
+    tag: "Strategy",
+    title: "ChatGPT Ads for Accountants: The Complete Guide",
+    date: "December 21, 2026",
+    excerpt: "Everything accounting, tax and bookkeeping firms need to know about advertising in ChatGPT: who sees the ads, what's allowed, targeting, costs, tracking and whether it's worth testing yet.",
+    metaTitle: "ChatGPT Ads for Accountants: The Complete Guide",
+    metaDescription: "How accounting firms can advertise in ChatGPT: who sees ads, OpenAI's rules for financial services, targeting, costs, tracking and how to run a first test.",
+    image: "/blog-chatgpt-ads-for-accountants.webp",
+    imageAlt: "ChatGPT ads for accountants: the complete guide",
+    summary: [
+      "ChatGPT ads show below answers to people on the Free and Go plans. Any US business can buy them in OpenAI's self-serve Ads Manager, from $25 a day.",
+      "OpenAI restricts financial services ads, bans debt assistance and doesn't list accounting as a category. Tax prep and bookkeeping may run as local services, but expect manual review, and avoid anything that sounds like tax debt relief.",
+      "Targeting uses \"context hints\", not keywords, and there are no published benchmarks yet. Treat it as a small, well-tracked test alongside Google and Facebook, not a replacement.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "A lot of your future clients now ask ChatGPT before they ask Google. \"Do I need an accountant for my LLC?\" \"How do I catch up on years of unfiled taxes?\" \"What does a bookkeeper cost?\" And since 2026, ChatGPT can show an ad right under the answer.",
+      },
+      {
+        type: "p",
+        text: "So should your firm be there? This guide covers how ChatGPT ads work, what OpenAI allows for accounting and tax firms (this part matters more than anything else), how targeting and bidding work, what it costs, how to track it and how to run a sensible first test.",
+      },
+      {
+        type: "p",
+        text: "One note up front. Our [Facebook](/blog/facebook-ads-for-accountants) and [Google Ads](/blog/google-ads-for-accountants) guides are built on our own account data. This one isn't yet, because the platform is new and OpenAI hasn't published performance benchmarks. Everything here comes from OpenAI's own documentation and published reports, and we'll update it as real numbers come in. The rules also change often, so check OpenAI's current policies before you launch.",
+      },
+      {
+        type: "h2",
+        text: "What are ChatGPT ads?",
+      },
+      {
+        type: "p",
+        text: "ChatGPT ads are sponsored placements that appear below ChatGPT's answers. They're labeled as sponsored and kept separate from the answer itself. OpenAI says ads don't influence what ChatGPT says and that conversations aren't shared with advertisers.",
+      },
+      {
+        type: "p",
+        text: "Here's how it got here:",
+      },
+      {
+        type: "table",
+        head: [
+          "Date",
+          "What happened",
+        ],
+        rows: [
+          [
+            "January 16, 2026",
+            "OpenAI announces it will test ads in the US for the Free and Go plans",
+          ],
+          [
+            "February 9, 2026",
+            "The US test starts with selected advertisers",
+          ],
+          [
+            "May 5, 2026",
+            "A self-serve Ads Manager opens in beta to US businesses, with cost-per-click bidding and no minimum commitment",
+          ],
+          [
+            "October 21, 2026",
+            "Self-serve is available in 89 countries, and OpenAI says over 100,000 advertisers have run campaigns",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "Who sees ChatGPT ads",
+      },
+      {
+        type: "p",
+        text: "This is the first thing to understand, because it shapes who you'll reach. According to OpenAI's help center, ads show to people on the Free and Go plans. They don't show to people on Plus, Pro or any Business plan, or to accounts identified as under 18.",
+      },
+      {
+        type: "p",
+        text: "Think about what that means for an accounting firm. Plenty of business owners use the free version. But the most engaged, highest-earning users are often the ones paying for Plus or a Business plan, and they'll never see your ad. So ChatGPT ads may reach more individuals and small business owners than established companies.",
+      },
+      {
+        type: "h2",
+        text: "The rules: can accounting firms even advertise?",
+      },
+      {
+        type: "p",
+        text: "This is where most guides skip ahead, and where accounting firms can waste time. OpenAI's [ad policies](https://openai.com/policies/ad-policies/) put financial services in a restricted category:",
+      },
+      {
+        type: "list",
+        items: [
+          "In the US, OpenAI may approve financial advertisers case by case for categories like credit cards, insurance, mortgages, investment services, financial planning and payment services, and may ask for proof of licensure.",
+          "Credit repair, debt settlement and debt assistance are not allowed.",
+          "Financial services ads outside the US are prohibited unless OpenAI approves them.",
+          "Ads must be truthful and not misleading, including about pricing and outcomes, and the landing page must accurately represent the advertiser and the offer.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Accounting, bookkeeping and tax preparation aren't named anywhere in the policy as of December 2026. Local services are one of the supported consumer categories, and OpenAI's placement rules mention that everyday questions like how to file a tax return can be eligible for ads.",
+      },
+      {
+        type: "p",
+        text: "So here's our honest read:",
+      },
+      {
+        type: "table",
+        head: [
+          "Service",
+          "How it's likely treated",
+        ],
+        rows: [
+          [
+            "Tax preparation and bookkeeping",
+            "Probably reviewable as a local or professional service. Expect a manual review.",
+          ],
+          [
+            "Financial planning or wealth management",
+            "Restricted. Needs approval and possibly proof of licensure.",
+          ],
+          [
+            "Tax debt relief, IRS or CRA settlements, \"resolve your tax debt\"",
+            "High risk. Debt assistance and debt settlement are disallowed.",
+          ],
+          [
+            "Anything for firms outside the US",
+            "Financial ads are prohibited outside the US unless approved, so Canadian firms should expect extra hurdles.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "That third row matters. In our [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing) guide, we recommend leading with catch-up filing rather than debt. The same applies here, but more strictly. Advertise the filing service, not debt relief.",
+      },
+      {
+        type: "p",
+        text: "And remember that your professional rules still apply. IRS Circular 230 and your state board or provincial CPA body all have rules about advertising, so no promised outcomes and no misleading claims.",
+      },
+      {
+        type: "h2",
+        text: "How targeting works",
+      },
+      {
+        type: "p",
+        text: "This is the biggest difference from Google Ads. There are no keywords. Instead, you add \"context hints\" to each ad group: short descriptions of the conversations, topics or phrases your ad is relevant to. OpenAI's help center is clear that these aren't exact-match keywords and don't guarantee your ad will show in specific conversations.",
+      },
+      {
+        type: "p",
+        text: "You can also target by location (countries, regions, cities and postal codes where available), by device (Android, iOS or desktop) and with custom audiences of 25,000 or more matched people, according to third-party guides that summarize OpenAI's help center.",
+      },
+      {
+        type: "h3",
+        text: "Context hints for accounting firms",
+      },
+      {
+        type: "p",
+        text: "Write hints around the problems your clients ask ChatGPT about, not around your firm:",
+      },
+      {
+        type: "list",
+        items: [
+          "Small business owners asking whether they need an accountant",
+          "Questions about catching up on several years of unfiled tax returns",
+          "Choosing between an LLC and an S corp for taxes",
+          "Questions about the cost of monthly bookkeeping for a small business",
+          "Self-employed people asking how to pay quarterly estimated taxes",
+          "Rental property owners asking about tax deductions",
+        ],
+      },
+      {
+        type: "p",
+        text: "Group hints by service, one ad group per service, just like you'd structure a Google campaign. Then pair each group with a location so you only pay for people you can actually serve.",
+      },
+      {
+        type: "h2",
+        text: "Ad formats and specs",
+      },
+      {
+        type: "table",
+        head: [
+          "Format",
+          "Specs",
+        ],
+        rows: [
+          [
+            "Single image",
+            "Square 1:1 (1200 x 1200 px) or wide 16:9 (1200 x 675 px)",
+          ],
+          [
+            "Carousel",
+            "4 to 6 square images",
+          ],
+          [
+            "Headline",
+            "Up to 50 characters. OpenAI suggests 16 to 24.",
+          ],
+          [
+            "Description",
+            "Up to 100 characters. OpenAI suggests 32 to 48.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Source: [OpenAI help center](https://help.openai.com/en/articles/20001207). That's not much space, so every word has to work. The ad appears right after an answer, so it should feel like the obvious next step from that answer, not an interruption.",
+      },
+      {
+        type: "h3",
+        text: "Example ads",
+      },
+      {
+        type: "table",
+        head: [
+          "Context",
+          "Headline",
+          "Description",
+        ],
+        rows: [
+          [
+            "Unfiled returns",
+            "Years Behind on Taxes?",
+            "Flat-fee catch-up filing for small business owners. No lecture.",
+          ],
+          [
+            "LLC vs S corp",
+            "Ask a CPA About Your S Corp",
+            "Free 15-minute call to see if an S corp election saves you money.",
+          ],
+          [
+            "Bookkeeping cost",
+            "Bookkeeping From $400/Month",
+            "Clean books every month, done by a real bookkeeper.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Notice there's no \"guaranteed\", no \"settle your tax debt\" and no claim about the reader's money. Avoid prices you can't stand behind too. OpenAI's policy calls out unfounded claims about pricing. For more on writing compliant ad copy for regulated topics, see our guide to [Meta ads compliance](/blog/meta-ads-compliance-accounting-firms). Most of the same principles apply.",
+      },
+      {
+        type: "h2",
+        text: "Bidding and budgets",
+      },
+      {
+        type: "p",
+        text: "You pick a campaign objective, and that decides how you pay:",
+      },
+      {
+        type: "table",
+        head: [
+          "Objective",
+          "How you pay",
+          "Good for",
+        ],
+        rows: [
+          [
+            "Views",
+            "Per 1,000 impressions (CPM)",
+            "Getting your firm's name seen",
+          ],
+          [
+            "Clicks",
+            "Per click (CPC)",
+            "Most firms starting out",
+          ],
+          [
+            "Conversions",
+            "Optimized toward a conversion you track",
+            "Once you have tracking and steady leads",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "For manual cost-per-click bidding, OpenAI's help center suggests starting with a maximum bid of $3 to $5 per click. Some accounts can also use Target CPC or Target CPA. The minimum daily budget is $25 for US-billed accounts, or CAD 25 for Canadian accounts.",
+      },
+      {
+        type: "h3",
+        text: "What it actually costs",
+      },
+      {
+        type: "p",
+        text: "OpenAI hasn't published average costs or benchmarks by industry. What we have are reports:",
+      },
+      {
+        type: "list",
+        items: [
+          "Search Engine Journal reported in September 2026 that CPCs ranged from $3 to $22 across the advertisers it reviewed.",
+          "Several agencies report CPMs between $25 and $60 per 1,000 impressions, down from around $60 when ads first launched.",
+          "One agency reported that its ChatGPT clicks cost about the same as Google Search clicks for business services, but behaved more like social media traffic.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Compare that with Google, where \"small business accountant\" averages about $86 CAD per click in the US. ChatGPT clicks can be much cheaper. The question is whether they turn into clients as often.",
+      },
+      {
+        type: "h2",
+        text: "ChatGPT ads vs. Google Ads vs. Facebook ads",
+      },
+      {
+        type: "table",
+        head: [
+          "",
+          "Google Ads",
+          "ChatGPT ads",
+          "Facebook ads",
+        ],
+        rows: [
+          [
+            "Intent",
+            "High. They're searching for a provider.",
+            "Medium. They're asking a question.",
+            "Low to medium. They're scrolling.",
+          ],
+          [
+            "Targeting",
+            "Keywords",
+            "Context hints",
+            "Audiences and creative",
+          ],
+          [
+            "Maturity",
+            "Over 20 years of data",
+            "Less than a year",
+            "Mature",
+          ],
+          [
+            "Rules for accountants",
+            "Some financial restrictions",
+            "Financial services restricted, debt assistance banned",
+            "Special Ad Category for financial services",
+          ],
+          [
+            "Best use",
+            "Capturing people ready to hire",
+            "Reaching people researching a problem",
+            "Interrupting people with an urgent problem",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Our view: ChatGPT ads sit somewhere between Google and Facebook. The person is actively thinking about the problem, which is better than Facebook. But they asked a question, not \"find me an accountant\", which is weaker than Google. One published same-advertiser test from WebFX found a much lower conversion rate on ChatGPT than on Google Search. That's one test, not a rule, but it's a good reason to start small.",
+      },
+      {
+        type: "p",
+        text: "If you're not already running Google Ads well, do that first. Our [complete guide to Google Ads for accountants](/blog/google-ads-for-accountants) covers it.",
+      },
+      {
+        type: "h2",
+        text: "Tracking: don't launch without it",
+      },
+      {
+        type: "p",
+        text: "Without tracking, ChatGPT traffic tends to show up as \"direct\" in your analytics, and you'll have no idea if it's working. Set up three things before you spend a dollar:",
+      },
+      {
+        type: "checklist",
+        items: [
+          "The OpenAI Pixel on your website, or the Conversions API, so ChatGPT can see form fills and bookings. Conversion campaigns need one of them sending real events.",
+          "UTM tags on every ad URL, like utm_source=chatgpt and utm_medium=paid, so your CRM records where each lead came from.",
+          "Call tracking, with a separate number for ChatGPT traffic, since many accounting leads will call.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Then match leads to signed clients in your CRM. Leads to clients doesn't paint the full picture otherwise, and on a new platform that's the only number you can trust. Also note that spend data in Ads Manager can lag by 7 to 8 hours, so don't panic over same-day numbers.",
+      },
+      {
+        type: "h2",
+        text: "The landing page",
+      },
+      {
+        type: "p",
+        text: "Someone clicking from ChatGPT has just read a detailed answer. They're in research mode. So the landing page should continue the conversation, not restart it:",
+      },
+      {
+        type: "list",
+        items: [
+          "Match the question. If the ad ran next to an LLC vs S corp question, the page should be about that decision.",
+          "Lead with a clear, low-pressure next step, like a free 15-minute call or a short checklist.",
+          "Explain who it's for and how pricing works.",
+          "Show credentials and reviews. People coming from an AI answer want proof that a real, qualified person is behind the firm.",
+          "Don't link to Instagram or a messaging app. OpenAI's policy doesn't allow those as destinations.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you get a lot of clicks but few leads, your page is probably talking only to people ready to book today. We explain how to reach the rest in [your accounting website only talks to the 5% ready to buy](/blog/accounting-website-conversion).",
+      },
+      {
+        type: "h2",
+        text: "How to run your first test",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Pick one service and one area.",
+            "Choose something people ask ChatGPT about and that's worth a lot to you, like catch-up filing or S corp advice.",
+          ],
+          [
+            "Check it's allowed.",
+            "Read OpenAI's current ad policies and stay away from anything that sounds like debt relief.",
+          ],
+          [
+            "Set up tracking first.",
+            "Pixel or Conversions API, UTM tags and call tracking.",
+          ],
+          [
+            "Build one campaign with 2 or 3 ad groups.",
+            "One set of context hints each, all tied to the same service.",
+          ],
+          [
+            "Start with Clicks and a $3 to $5 max CPC.",
+            "Use a budget you can afford to lose, like $25 to $50 a day.",
+          ],
+          [
+            "Run it for 4 to 6 weeks.",
+            "Then judge it on cost per booked call and cost per signed client, not clicks.",
+          ],
+          [
+            "Compare it with Google and Facebook.",
+            "Same service, same follow-up, same scorecard.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "And the same rule we give for every channel: call new leads within the hour. A lead from ChatGPT is still a person who's probably talking to two or three firms.",
+      },
+      {
+        type: "h2",
+        text: "Ads vs. showing up for free",
+      },
+      {
+        type: "p",
+        text: "Ads aren't the only way to appear in ChatGPT. Its answers often recommend firms based on what it finds across the web: your Google Business Profile, reviews, website and mentions on other sites. OpenAI also lets businesses claim a profile. We walk through it in [how to claim your ChatGPT business profile](/blog/chatgpt-business-profile-accounting-firms), and our [complete guide to SEO for accountants](/blog/seo-for-accountants) covers the rest. Do the free work first. It helps your ads too.",
+      },
+      {
+        type: "h2",
+        text: "Is it worth it for accountants right now?",
+      },
+      {
+        type: "p",
+        text: "Here's the honest answer. ChatGPT ads are worth a small, well-tracked test for firms that already have Google working, sell a service people research before buying, and are based in the US. For everyone else, especially firms selling tax debt relief or based outside the US, the rules make it a hard place to start today.",
+      },
+      {
+        type: "p",
+        text: "It's early. Formats, rules and bidding options changed several times in 2026 alone. The firms that test carefully now will know what works when it matures, and they won't have bet the budget on it to find out.",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Can accounting firms advertise on ChatGPT?",
+            "Possibly. OpenAI restricts financial services ads and doesn't name accounting as a category, but local services are supported. Tax prep and bookkeeping may be approved after review. Debt assistance and debt settlement ads are not allowed.",
+          ],
+          [
+            "How much do ChatGPT ads cost?",
+            "OpenAI hasn't published benchmarks. It suggests a $3 to $5 starting max bid per click, and reported CPCs have ranged from $3 to $22. The minimum daily budget is $25 in the US.",
+          ],
+          [
+            "Who sees ChatGPT ads?",
+            "People on the Free and Go plans. Plus, Pro and Business users don't see ads, and neither do accounts identified as under 18.",
+          ],
+          [
+            "Do ChatGPT ads use keywords?",
+            "No. You add context hints that describe relevant conversations. They aren't exact-match keywords and don't guarantee your ad shows in specific conversations.",
+          ],
+          [
+            "Are ChatGPT ads available in Canada?",
+            "Self-serve ads are available in 89 countries, but OpenAI prohibits financial services ads outside the US unless it approves them, so Canadian accounting firms should expect a harder review.",
+          ],
+          [
+            "Should accountants use ChatGPT ads or Google Ads?",
+            "Start with Google Ads, which reaches people already searching for a provider. Test ChatGPT ads once Google is working and your tracking is solid.",
+          ],
+        ],
+      },
+      {
+        type: "cta",
+        title: "Thinking about testing ChatGPT ads?",
+        text: "We'll help you decide whether it fits your firm, set up the tracking and run a careful first test. Book a call and I'll walk you through it.",
+        label: "Book a Strategy Call",
+        to: "/strategy",
+      },
+    ],
+  },
+  {
     slug: "google-ads-for-accountants",
     tag: "Google Ads",
     title: "Google Ads for Accountants: The Complete Guide (With Real Data)",
