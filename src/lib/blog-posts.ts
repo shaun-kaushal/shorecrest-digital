@@ -1454,7 +1454,7 @@ export const blogPosts: BlogPost[] = [
     tag: "Facebook Ads",
     title: "Facebook Ads for Accountants: The Complete Guide (With Real Data)",
     date: "December 4, 2026",
-    excerpt: "Everything we've learned running Facebook and Instagram ads for accounting, tax and bookkeeping firms, backed by real numbers: close to $100,000 in ad spend, 3,394 leads and 98 signed clients from one firm alone.",
+    excerpt: "Everything we've learned running Facebook and Instagram ads for accounting, tax and bookkeeping firms, backed by real numbers: close to $100,000 in ad spend and 3,394 leads from one firm alone.",
     metaTitle: "Facebook Ads for Accountants: The Complete Guide",
     metaDescription: "How accounting firms get clients from Facebook ads: what to sell, Meta's financial ad rules, setup, creative, follow-up and real cost-per-lead data.",
     image: "/blog-facebook-ads-for-accountants.webp",
@@ -1462,7 +1462,7 @@ export const blogPosts: BlogPost[] = [
     summary: [
       "Facebook ads work for accounting firms when you sell an urgent problem, like unfiled returns or a tax notice. In our data, urgent angles cost $13 to $30 a lead while tax-savings angles cost $48 to $111.",
       "If your ads count as financial services, Meta's Special Ad Category limits your targeting, so the creative has to do the targeting. Keep promises and personal-situation language out of your copy.",
-      "Judge the ads by cost per signed client, not cost per lead. For one firm, about 3 in 100 leads became clients, and half the leads in the CRM never moved past \"New Lead\".",
+      "Judge the ads by cost per signed client, not cost per lead. In one firm's CRM, half the leads never moved past \"New Lead\".",
     ],
     content: [
       {
@@ -1505,20 +1505,8 @@ export const blogPosts: BlogPost[] = [
             "$28.80",
           ],
           [
-            "Signed clients traced to Facebook in their CRM",
-            "98",
-          ],
-          [
-            "Value of those clients' first engagements",
-            "$343,785",
-          ],
-          [
             "Return on ad spend (first engagement only)",
             "About 3.5x",
-          ],
-          [
-            "Cost per signed client",
-            "About $1,000",
           ],
         ],
       },
@@ -1528,7 +1516,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "So a very simple way to read that: about 3 in every 100 leads became a paying client, each client cost about $1,000 to sign, and the average first engagement was worth about $3,500. That's a good trade, and it gets better every year a client stays.",
+        text: "So a very simple way to read that: every dollar they put into Facebook ads came back about three and a half times in first-engagement fees alone. That's a good trade, and it gets better every year a client stays.",
       },
       {
         type: "p",
@@ -2016,10 +2004,6 @@ export const blogPosts: BlogPost[] = [
             "Cost per lead, savings or planning offers",
             "$48 to $111",
           ],
-          [
-            "Cost per signed client (one firm, all-in ad spend)",
-            "About $1,000",
-          ],
         ],
       },
       {
@@ -2097,11 +2081,11 @@ export const blogPosts: BlogPost[] = [
         items: [
           [
             "Do Facebook ads work for accountants?",
-            "Yes, when the ad leads with an urgent problem like unfiled returns or a tax notice, follows Meta's rules for financial services ads and the firm calls leads back quickly. For one firm we work with, Facebook ads brought in 98 signed clients worth about 3.5 times the ad spend on their first engagement alone.",
+            "Yes, when the ad leads with an urgent problem like unfiled returns or a tax notice, follows Meta's rules for financial services ads and the firm calls leads back quickly. For one firm we work with, Facebook ads returned about 3.5 times the ad spend in first-engagement fees alone.",
           ],
           [
             "How much do Facebook ads cost for an accounting firm?",
-            "In our accounts, urgent offers like catch-up filing usually cost $15 to $40 CAD per lead, while tax-savings angles cost $48 to $111. Cost per signed client for one firm was about $1,000. Most firms need at least $1,500 a month in ad spend to get useful data.",
+            "In our accounts, urgent offers like catch-up filing usually cost $15 to $40 CAD per lead, while tax-savings angles cost $48 to $111. Most firms need at least $1,500 a month in ad spend to get useful data.",
           ],
           [
             "Do accounting firms have to use Meta's Special Ad Category?",
@@ -6006,7 +5990,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Source: the firm's Meta Ads account. That's almost a 9x gap between the cheapest and most expensive angle. The urgent ones won by a mile, and across the whole account, Facebook ads brought in 98 signed clients.",
+        text: "Source: the firm's Meta Ads account. That's almost a 9x gap between the cheapest and most expensive angle. The urgent ones won by a mile, and across the whole account, Facebook ads returned about 3.5x the ad spend in first-engagement fees.",
       },
       {
         type: "p",
@@ -6188,7 +6172,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "For context, in that same firm's account, about 3 in every 100 leads became a signed client, at a cost of about $1,000 per client. The average first engagement was worth about $3,500. That's roughly a 3.5x return on the ad spend from the first engagement alone, and catch-up clients often stay on for yearly filing and bookkeeping.",
+        text: "For context, in that same firm's account, Facebook ads returned roughly 3.5x the ad spend from first engagements alone, and catch-up clients often stay on for yearly filing and bookkeeping.",
       },
       {
         type: "p",
