@@ -584,7 +584,7 @@ export const blogPosts: BlogPost[] = [
     slug: "chatgpt-seo-for-accountants",
     tag: "SEO/AEO",
     title: "ChatGPT SEO for Accountants: How to Get Recommended (GEO Guide)",
-    date: "December 18, 2026",
+    date: "December 14, 2026",
     excerpt: "How accounting, tax and bookkeeping firms get recommended by ChatGPT and other AI assistants: the technical setup, content, reviews and mentions that matter, and how to track it.",
     metaTitle: "ChatGPT SEO for Accountants: The GEO Guide",
     metaDescription: "How accounting firms get recommended by ChatGPT: technical setup, Bing, quotable content, reviews, mentions on other sites and tracking AI traffic.",
