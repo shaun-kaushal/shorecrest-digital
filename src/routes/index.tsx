@@ -484,15 +484,17 @@ function Home() {
           <div
             className={`mt-[72px] grid overflow-hidden rounded-[14px] ${PAPER} text-cream-foreground md:grid-cols-2`}
           >
-            <img
-              src="/ada-zhang-streamline.webp"
-              alt="Ada Z., Director at Streamline Accounting"
-              width={760}
-              height={953}
-              loading="lazy"
-              decoding="async"
-              className="h-[340px] w-full object-cover object-[50%_12%] md:h-[440px]"
-            />
+            <div className="relative h-[340px] md:h-auto md:min-h-[440px]">
+              <img
+                src="/ada-zhang-streamline.webp"
+                alt="Ada Z., Director at Streamline Accounting"
+                width={760}
+                height={953}
+                loading="lazy"
+                decoding="async"
+                className="absolute inset-0 h-full w-full object-cover object-[50%_12%]"
+              />
+            </div>
             <blockquote className="self-center p-8 md:p-[52px]">
               <p className="font-display text-2xl leading-snug">
                 “We’d worked with other SEO optimizers before and didn’t see
