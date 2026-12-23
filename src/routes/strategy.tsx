@@ -139,7 +139,7 @@ function StrategyCallPage() {
             {!formLoaded && (
               <div
                 role="status"
-                className="absolute top-0 right-5 left-[15px] flex h-[690px] flex-col items-center justify-center gap-4 rounded bg-white text-[#142442]"
+                className="absolute top-0 right-5 left-[15px] flex h-[690px] flex-col items-center justify-center gap-4 text-foreground"
               >
                 <LoaderCircle
                   aria-hidden="true"
