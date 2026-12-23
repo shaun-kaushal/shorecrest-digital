@@ -241,14 +241,15 @@ function FacebookAdsPage() {
         intro="We don’t just run ads. We build the offer, the creative, the screening and the follow-up so the right clients end up on your calendar."
         items={whyUs}
         testimonial={{
-          src: "/ada-zhang-streamline.webp",
-          alt: "Ada Z., Director at Streamline Accounting",
-          width: 760,
-          height: 953,
+          src: "/wajahat-t-ledger.webp",
+          alt: "Wajahat Ajmal, Owner of T-Ledger Accounting",
+          width: 300,
+          height: 300,
+          position: "object-[50%_20%]",
           quote:
-            "We’d worked with other SEO optimizers before and didn’t see results for a long time. With Shorecrest, we started seeing real results within just three to four months, and I’d highly recommend them to other small business owners.",
-          name: "Ada Z.",
-          role: "Director, Streamline Accounting",
+            "Our sales have gone 4x since I brought Shaun on board. Once he learned how our firm works, he adjusted the campaigns and we started seeing tangible results. November was one of our highest revenue months. Things are moving in the right direction.",
+          name: "Wajahat Ajmal",
+          role: "Owner, T-Ledger Accounting",
         }}
       />
       <TaxServices title="Facebook Ads Work For The Services You Want More Of" />
