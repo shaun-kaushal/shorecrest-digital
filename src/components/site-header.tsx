@@ -142,7 +142,7 @@ export function SiteHeader() {
                       className="block rounded-md px-4 py-2.5 text-foreground/80 transition-colors hover:bg-white/[0.04] hover:text-gold"
                       activeProps={{ className: "text-gold" }}
                     >
-                      Blog
+                      Knowledge Base
                     </Link>
                   </li>
                   <li>
@@ -151,7 +151,7 @@ export function SiteHeader() {
                       className="block rounded-md px-4 py-2.5 whitespace-nowrap text-foreground/80 transition-colors hover:bg-white/[0.04] hover:text-gold"
                       activeProps={{ className: "text-gold" }}
                     >
-                      Get A Custom AI Plan
+                      Custom Market Plan
                     </Link>
                   </li>
                 </ul>
@@ -266,7 +266,7 @@ export function SiteHeader() {
                       className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
                       onClick={() => setMobileOpen(false)}
                     >
-                      Blog
+                      Knowledge Base
                     </Link>
                   </li>
                   <li className="border-l border-border/40">
@@ -276,7 +276,7 @@ export function SiteHeader() {
                       className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
                       onClick={() => setMobileOpen(false)}
                     >
-                      Get A Custom AI Plan
+                      Custom Market Plan
                     </Link>
                   </li>
                 </ul>
