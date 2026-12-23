@@ -60,7 +60,8 @@ export function SiteHeader() {
   const onServicePage = marketingServices.some((m) =>
     pathname.startsWith(m.to),
   );
-  const onResourcePage = pathname.startsWith("/blog");
+  const onResourcePage =
+    pathname.startsWith("/blog") || pathname.startsWith("/blueprint");
 
   // The header floats over each page's navy hero: transparent at the top,
   // solid navy (fully opaque) once the page scrolls (or the mobile menu is open).
@@ -142,6 +143,15 @@ export function SiteHeader() {
                       activeProps={{ className: "text-gold" }}
                     >
                       Blog
+                    </Link>
+                  </li>
+                  <li>
+                    <Link
+                      to="/blueprint"
+                      className="block rounded-md px-4 py-2.5 whitespace-nowrap text-foreground/80 transition-colors hover:bg-white/[0.04] hover:text-gold"
+                      activeProps={{ className: "text-gold" }}
+                    >
+                      Get A Custom AI Plan
                     </Link>
                   </li>
                 </ul>
@@ -257,6 +267,16 @@ export function SiteHeader() {
                       onClick={() => setMobileOpen(false)}
                     >
                       Blog
+                    </Link>
+                  </li>
+                  <li className="border-l border-border/40">
+                    <Link
+                      to="/blueprint"
+                      activeProps={{ className: "text-gold" }}
+                      className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
+                      onClick={() => setMobileOpen(false)}
+                    >
+                      Get A Custom AI Plan
                     </Link>
                   </li>
                 </ul>
