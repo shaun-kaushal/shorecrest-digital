@@ -20,6 +20,7 @@ import { Route as StrategyCallRouteImport } from './routes/strategy-call'
 import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as ThankYouRouteImport } from './routes/thank-you'
 import { Route as BlueprintRouteImport } from './routes/blueprint'
+import { Route as RoadmapRouteImport } from './routes/roadmap'
 import { Route as AuthorShaunKaushalRouteImport } from './routes/author.shaun-kaushal'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -92,6 +93,11 @@ const ThankYouRoute = ThankYouRouteImport.update({
 const BlueprintRoute = BlueprintRouteImport.update({
   id: '/blueprint',
   path: '/blueprint',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const RoadmapRoute = RoadmapRouteImport.update({
+  id: '/roadmap',
+  path: '/roadmap',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthorShaunKaushalRoute = AuthorShaunKaushalRouteImport.update({
@@ -199,6 +205,7 @@ export interface FileRoutesByFullPath {
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
   '/blueprint': typeof BlueprintRoute
+  '/roadmap': typeof RoadmapRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -230,6 +237,7 @@ export interface FileRoutesByTo {
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
   '/blueprint': typeof BlueprintRoute
+  '/roadmap': typeof RoadmapRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -262,6 +270,7 @@ export interface FileRoutesById {
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
   '/blueprint': typeof BlueprintRoute
+  '/roadmap': typeof RoadmapRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -295,6 +304,7 @@ export interface FileRouteTypes {
     | '/terms-and-conditions'
     | '/thank-you'
     | '/blueprint'
+    | '/roadmap'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -326,6 +336,7 @@ export interface FileRouteTypes {
     | '/terms-and-conditions'
     | '/thank-you'
     | '/blueprint'
+    | '/roadmap'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -357,6 +368,7 @@ export interface FileRouteTypes {
     | '/terms-and-conditions'
     | '/thank-you'
     | '/blueprint'
+    | '/roadmap'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -389,6 +401,7 @@ export interface RootRouteChildren {
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   ThankYouRoute: typeof ThankYouRoute
   BlueprintRoute: typeof BlueprintRoute
+  RoadmapRoute: typeof RoadmapRoute
   AuthorShaunKaushalRoute: typeof AuthorShaunKaushalRoute
   BlogSlugRoute: typeof BlogSlugRoute
   ResultsHoangDieuCpaRoute: typeof ResultsHoangDieuCpaRoute
@@ -486,6 +499,13 @@ declare module '@tanstack/react-router' {
       path: '/blueprint'
       fullPath: '/blueprint'
       preLoaderRoute: typeof BlueprintRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/roadmap': {
+      id: '/roadmap'
+      path: '/roadmap'
+      fullPath: '/roadmap'
+      preLoaderRoute: typeof RoadmapRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/author/shaun-kaushal': {
@@ -629,6 +649,7 @@ const rootRouteChildren: RootRouteChildren = {
   TermsAndConditionsRoute: TermsAndConditionsRoute,
   ThankYouRoute: ThankYouRoute,
   BlueprintRoute: BlueprintRoute,
+  RoadmapRoute: RoadmapRoute,
   AuthorShaunKaushalRoute: AuthorShaunKaushalRoute,
   BlogSlugRoute: BlogSlugRoute,
   ResultsHoangDieuCpaRoute: ResultsHoangDieuCpaRoute,
