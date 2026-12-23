@@ -709,15 +709,17 @@ export function WhyShorecrest({
         <div
           className={`mt-[72px] grid overflow-hidden rounded-[14px] ${PAPER} text-cream-foreground md:grid-cols-2`}
         >
-          <img
-            src={testimonial.src}
-            alt={testimonial.alt}
-            width={testimonial.width}
-            height={testimonial.height}
-            loading="lazy"
-            decoding="async"
-            className={`h-[340px] w-full object-cover md:h-[440px] ${testimonial.position ?? "object-[50%_12%]"}`}
-          />
+          <div className="relative h-[340px] md:h-auto md:min-h-[440px]">
+            <img
+              src={testimonial.src}
+              alt={testimonial.alt}
+              width={testimonial.width}
+              height={testimonial.height}
+              loading="lazy"
+              decoding="async"
+              className={`absolute inset-0 h-full w-full object-cover ${testimonial.position ?? "object-[50%_12%]"}`}
+            />
+          </div>
           <blockquote className="self-center p-8 md:p-[52px]">
             <span
               aria-hidden="true"
