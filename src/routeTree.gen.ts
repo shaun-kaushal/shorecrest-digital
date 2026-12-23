@@ -19,6 +19,7 @@ import { Route as StrategyRouteImport } from './routes/strategy'
 import { Route as StrategyCallRouteImport } from './routes/strategy-call'
 import { Route as TermsAndConditionsRouteImport } from './routes/terms-and-conditions'
 import { Route as ThankYouRouteImport } from './routes/thank-you'
+import { Route as BlueprintRouteImport } from './routes/blueprint'
 import { Route as AuthorShaunKaushalRouteImport } from './routes/author.shaun-kaushal'
 import { Route as BlogIndexRouteImport } from './routes/blog.index'
 import { Route as BlogSlugRouteImport } from './routes/blog.$slug'
@@ -86,6 +87,11 @@ const TermsAndConditionsRoute = TermsAndConditionsRouteImport.update({
 const ThankYouRoute = ThankYouRouteImport.update({
   id: '/thank-you',
   path: '/thank-you',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BlueprintRoute = BlueprintRouteImport.update({
+  id: '/blueprint',
+  path: '/blueprint',
   getParentRoute: () => rootRouteImport,
 } as any)
 const AuthorShaunKaushalRoute = AuthorShaunKaushalRouteImport.update({
@@ -192,6 +198,7 @@ export interface FileRoutesByFullPath {
   '/strategy-call': typeof StrategyCallRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
+  '/blueprint': typeof BlueprintRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -222,6 +229,7 @@ export interface FileRoutesByTo {
   '/strategy-call': typeof StrategyCallRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
+  '/blueprint': typeof BlueprintRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -253,6 +261,7 @@ export interface FileRoutesById {
   '/strategy-call': typeof StrategyCallRoute
   '/terms-and-conditions': typeof TermsAndConditionsRoute
   '/thank-you': typeof ThankYouRoute
+  '/blueprint': typeof BlueprintRoute
   '/author/shaun-kaushal': typeof AuthorShaunKaushalRoute
   '/blog/$slug': typeof BlogSlugRoute
   '/results/hoang-dieu-cpa': typeof ResultsHoangDieuCpaRoute
@@ -285,6 +294,7 @@ export interface FileRouteTypes {
     | '/strategy-call'
     | '/terms-and-conditions'
     | '/thank-you'
+    | '/blueprint'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -315,6 +325,7 @@ export interface FileRouteTypes {
     | '/strategy-call'
     | '/terms-and-conditions'
     | '/thank-you'
+    | '/blueprint'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -345,6 +356,7 @@ export interface FileRouteTypes {
     | '/strategy-call'
     | '/terms-and-conditions'
     | '/thank-you'
+    | '/blueprint'
     | '/author/shaun-kaushal'
     | '/blog/$slug'
     | '/results/hoang-dieu-cpa'
@@ -376,6 +388,7 @@ export interface RootRouteChildren {
   StrategyCallRoute: typeof StrategyCallRoute
   TermsAndConditionsRoute: typeof TermsAndConditionsRoute
   ThankYouRoute: typeof ThankYouRoute
+  BlueprintRoute: typeof BlueprintRoute
   AuthorShaunKaushalRoute: typeof AuthorShaunKaushalRoute
   BlogSlugRoute: typeof BlogSlugRoute
   ResultsHoangDieuCpaRoute: typeof ResultsHoangDieuCpaRoute
@@ -466,6 +479,13 @@ declare module '@tanstack/react-router' {
       path: '/thank-you'
       fullPath: '/thank-you'
       preLoaderRoute: typeof ThankYouRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/blueprint': {
+      id: '/blueprint'
+      path: '/blueprint'
+      fullPath: '/blueprint'
+      preLoaderRoute: typeof BlueprintRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/author/shaun-kaushal': {
@@ -608,6 +628,7 @@ const rootRouteChildren: RootRouteChildren = {
   StrategyCallRoute: StrategyCallRoute,
   TermsAndConditionsRoute: TermsAndConditionsRoute,
   ThankYouRoute: ThankYouRoute,
+  BlueprintRoute: BlueprintRoute,
   AuthorShaunKaushalRoute: AuthorShaunKaushalRoute,
   BlogSlugRoute: BlogSlugRoute,
   ResultsHoangDieuCpaRoute: ResultsHoangDieuCpaRoute,
