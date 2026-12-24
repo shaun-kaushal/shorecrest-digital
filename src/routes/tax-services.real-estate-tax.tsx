@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   danny,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For Real Estate Tax Services",
   "title": "Reach Real Estate Investors Who Need Specialist Tax Help",
   "lede": "Real estate investors, landlords and developers have tax needs that general preparers often miss. We put your firm in front of owners who buy, hold and sell property, and screen every lead before it reaches your calendar.",
@@ -158,6 +159,8 @@ const data: PersonaData = {
   "testimonial": danny,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "real-estate-tax");
 
 const DESCRIPTION = "Client acquisition for firms serving real estate investors, developers and agents. We bring in screened consultations through Facebook Ads, Google Ads and SEO.";
 

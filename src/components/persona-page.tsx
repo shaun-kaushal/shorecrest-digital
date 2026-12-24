@@ -50,6 +50,10 @@ export type PersonaData = {
   callCard: string;
   faqTitle: string;
   faqs: [string, string][];
+  /** Optional per-page copy that replaces the shared defaults below. */
+  why?: { intro: string; items: { title: string; body: string }[] };
+  processIntro?: string;
+  callIncludes?: { title: string; body: string }[];
 };
 
 const whyUs = [
@@ -210,19 +214,33 @@ export function PersonaPage({ data }: { data: PersonaData }): ReactNode {
         items={data.channels.items}
       />
       <Process
-        intro="Done for you, from the first offer idea to booked consultations. Here’s how it comes together."
+        intro={
+          data.processIntro ??
+          "Done for you, from the first offer idea to booked consultations. Here’s how it comes together."
+        }
         steps={data.steps}
       />
       <WhyShorecrest
         title={data.whyTitle}
-        intro="We don’t just run ads. We build the offer, the creative, the screening and the follow-up so the right clients end up on your calendar."
-        items={whyUs}
+        intro={
+          data.why?.intro ??
+          "We don’t just run ads. We build the offer, the creative, the screening and the follow-up so the right clients end up on your calendar."
+        }
+        items={
+          data.why
+            ? data.why.items.map((w, i) => ({ icon: whyUs[i % whyUs.length].icon, ...w }))
+            : whyUs
+        }
         testimonial={data.testimonial}
       />
       <BookCall
         title={data.callTitle}
         text={data.callText}
-        includes={callIncludes}
+        includes={
+          data.callIncludes
+            ? data.callIncludes.map((w, i) => ({ icon: callIncludes[i % callIncludes.length].icon, ...w }))
+            : callIncludes
+        }
         cardTitle={data.callCard}
       />
       <Faq title={data.faqTitle} faqs={data.faqs} />

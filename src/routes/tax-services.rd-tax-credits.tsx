@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   wajahat,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For R&D Tax Credit Services",
   "title": "Find The Companies Leaving R&D Tax Credits Unclaimed",
   "lede": "Many companies doing real development work never claim the credits available to them, because they don't know they qualify. We reach founders, engineers and finance leads who may be eligible, explain the opportunity, and book screened consultations for your firm.",
@@ -158,6 +159,8 @@ const data: PersonaData = {
   "testimonial": wajahat,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "rd-tax-credits");
 
 const DESCRIPTION = "Client acquisition for firms offering R&D tax credit services, including SR&ED in Canada and the R&D credit in the US. We bring in screened consultations through Facebook Ads, Google Ads and SEO.";
 

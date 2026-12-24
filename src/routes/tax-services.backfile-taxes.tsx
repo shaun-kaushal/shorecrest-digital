@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   wajahat,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For Backfile Tax Services",
   "title": "Reach Business Owners Who Are Behind On Their Tax Filings",
   "lede": "Many business owners are behind on filings and stuck in avoidance. They want help but don't know where to start, so they wait. We reach them with clear, calm messaging, and screen every lead before it reaches your calendar.",
@@ -158,6 +159,8 @@ const data: PersonaData = {
   "testimonial": wajahat,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "backfile-taxes");
 
 const DESCRIPTION = "Client acquisition for firms that file overdue and backfile tax returns. We bring in screened consultations through Facebook Ads, Google Ads and SEO.";
 

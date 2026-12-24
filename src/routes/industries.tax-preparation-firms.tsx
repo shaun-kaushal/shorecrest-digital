@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   danny,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For Tax Preparation Firms",
   "title": "Turn A Seasonal Rush Into A Year-Round Client Pipeline",
   "lede": "Most tax preparation firms get busy in the spring and quiet the rest of the year. We build the marketing that brings in steady, higher-value clients across all twelve months, including business owners who need more than a once-a-year return.",
@@ -154,6 +155,8 @@ const data: PersonaData = {
   "testimonial": danny,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "tax-preparation-firms");
 
 const DESCRIPTION = "Client acquisition for tax preparation firms. We build a year-round pipeline of business tax clients through Facebook Ads, Google Ads and SEO.";
 
