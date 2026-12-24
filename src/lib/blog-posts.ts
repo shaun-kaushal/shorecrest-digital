@@ -2524,8 +2524,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Every firm offers a free consultation, so it's not an offer anymore. Here's how to build offers around price, speed and risk that match the service you're selling.",
     metaTitle: "Accounting Firm Offers That Get Leads (Beyond Free Consults)",
-    metaDescription:
-      "A free consultation isn't an offer anymore. Here's how accounting firms can build offers around price, speed and risk that match each service and get more leads.",
+    metaDescription: "A free consultation isn't an offer anymore. Build offers around price, speed and risk that fit each service and bring in more qualified leads.",
     image: "/blog-accounting-firm-offers.webp",
     imageAlt:
       "Free consultations aren't enough: how accounting firms should build offers that get leads",
@@ -4084,6 +4083,7 @@ export const blogPosts: BlogPost[] = [
     date: "September 18, 2026",
     excerpt:
       "Extend your listed hours into the evening, fix a few profile settings and handle after-hours calls, and your Google Business Profile can send your accounting firm more phone calls.",
+    metaDescription: "Extend your evening hours, fix a few profile settings and handle after-hours calls to get more phone calls from your Google Business Profile.",
     image: phoneCalls,
     imageAlt: "Generate more accounting phone calls",
     content: [
@@ -4254,6 +4254,7 @@ export const blogPosts: BlogPost[] = [
     date: "September 4, 2026",
     excerpt:
       "Selling bookkeeping is getting harder. With AI technology, more local competition and offshore competition, how do you compete in this market? Today I will show you how.",
+    metaDescription: "Bookkeeping is a crowded market. Learn how to pick a niche, lead with expertise and price your services so you stop competing on cost.",
     image: sellBookkeeping,
     imageAlt: "How to sell bookkeeping services",
     content: [
@@ -4426,6 +4427,7 @@ export const blogPosts: BlogPost[] = [
     date: "August 21, 2026",
     excerpt:
       "Selling tax services is the best way to differentiate yourself in the market, as there are many angles you can take. Tax solutions vary based on industry, demographic, individual, and much more.",
+    metaDescription: "Selling tax services is the best way to stand out. Learn the angles, by industry and client type, that help your firm win better clients.",
     image: sellTax,
     imageAlt: "How to sell tax services",
     content: [
@@ -4641,6 +4643,7 @@ export const blogPosts: BlogPost[] = [
     date: "August 7, 2026",
     excerpt:
       "Before hiring a marketing agency for your accounting firm, here are a few questions you should keep in your back pocket the next time you're having a conversation with one.",
+    metaDescription: "Questions to ask before you hire a marketing agency for your accounting firm, so you can spot real expertise and avoid wasted spend.",
     image: firmAgency,
     imageAlt: "Accountants: before hiring a marketing agency",
     content: [
@@ -5622,13 +5625,13 @@ export const blogPosts: BlogPost[] = [
   {
     slug: "facebook-ads-overdue-tax-filing",
     tag: "Facebook Ads",
-    title: "Facebook Ads for Overdue Tax Filing and Tax Debt Clients",
+    title: "Facebook Ads for Overdue Tax Filing Clients",
     date: "May 1, 2026",
     excerpt: "Back tax filing is one of the best services an accounting firm can sell on Facebook. Here's how to find people who are years behind, what to say to them, and what it cost in a real account.",
     metaTitle: "Facebook Ads for Overdue Tax Filing Clients",
     metaDescription: "How accounting firms use Facebook ads to reach people behind on their taxes: the angles, copy, offer and follow-up that worked, with real lead cost data.",
     image: "/blog-facebook-ads-overdue-tax-filing.webp",
-    imageAlt: "Facebook ads for overdue tax filing and tax debt clients",
+    imageAlt: "Facebook ads for overdue tax filing clients",
     summary: [
       "Overdue filing is one of the cheapest services to advertise on Facebook. In one firm's account, \"behind on taxes\" ads cost $13 a lead, while tax-savings ads cost $48 to $111.",
       "People who are behind feel shame and dread, so the ad has to remove judgment fast and answer \"will you report me?\" and \"what will this cost?\"",

@@ -20,15 +20,15 @@ export const Route = createFileRoute("/results/hoang-dieu-cpa")({
     pageHead({
       title: "Hoang Dieu CPA Case Study | Shorecrest Digital",
       description:
-        "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in its first 45 days of Google Ads by targeting non-resident and international tax searches.",
+        "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in 45 days of Google Ads by targeting non-resident tax searches.",
       path: "/results/hoang-dieu-cpa",
       ogTitle:
-        "Hoang Dieu CPA Case Study: 12 Consultation Requests in 45 Days From Google Ads | Shorecrest Digital",
+        "Hoang Dieu CPA Case Study: 12 Leads in 45 Days | Shorecrest",
       type: "article",
       jsonLd: [
         caseStudyJsonLd({
           headline: "Hoang Dieu CPA Case Study",
-          description: "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in its first 45 days of Google Ads by targeting non-resident and international tax searches.",
+          description: "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in 45 days of Google Ads by targeting non-resident tax searches.",
           path: "/results/hoang-dieu-cpa",
           clientName: "Hoang Dieu CPA",
         }),
