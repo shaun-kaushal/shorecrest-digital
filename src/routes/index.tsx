@@ -6,7 +6,7 @@ import { WistiaVideo } from "@/components/wistia-video";
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead({
-      title: "Shorecrest Digital: Marketing for Accounting Firms",
+      title: "Accountant Marketing Agency | Shorecrest Digital",
       description:
         "We help bookkeeping, tax and CPA firms engineer a predictable path to qualified clients with a repeatable growth system.",
       path: "/",
