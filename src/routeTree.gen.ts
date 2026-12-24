@@ -31,6 +31,7 @@ import { Route as ResultsNuborrowRouteImport } from './routes/results.nuborrow'
 import { Route as ResultsStreamlineAccountingRouteImport } from './routes/results.streamline-accounting'
 import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t-ledger-accounting'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
+import { Route as IndustriesCpaFirmsRouteImport } from './routes/industries.cpa-firms'
 import { Route as ServicesFacebookAdsRouteImport } from './routes/services.facebook-ads'
 import { Route as ServicesGeoRouteImport } from './routes/services.geo'
 import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
@@ -152,6 +153,11 @@ const ServicesIndexRoute = ServicesIndexRouteImport.update({
   path: '/services/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const IndustriesCpaFirmsRoute = IndustriesCpaFirmsRouteImport.update({
+  id: '/industries/cpa-firms',
+  path: '/industries/cpa-firms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesFacebookAdsRoute = ServicesFacebookAdsRouteImport.update({
   id: '/services/facebook-ads',
   path: '/services/facebook-ads',
@@ -213,6 +219,7 @@ export interface FileRoutesByFullPath {
   '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
+  '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
@@ -245,6 +252,7 @@ export interface FileRoutesByTo {
   '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
+  '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
@@ -278,6 +286,7 @@ export interface FileRoutesById {
   '/results/nuborrow': typeof ResultsNuborrowRoute
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
+  '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
@@ -312,6 +321,7 @@ export interface FileRouteTypes {
     | '/results/nuborrow'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
+    | '/industries/cpa-firms'
     | '/services/facebook-ads'
     | '/services/geo'
     | '/services/google-ads'
@@ -344,6 +354,7 @@ export interface FileRouteTypes {
     | '/results/nuborrow'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
+    | '/industries/cpa-firms'
     | '/services/facebook-ads'
     | '/services/geo'
     | '/services/google-ads'
@@ -376,6 +387,7 @@ export interface FileRouteTypes {
     | '/results/nuborrow'
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
+    | '/industries/cpa-firms'
     | '/services/facebook-ads'
     | '/services/geo'
     | '/services/google-ads'
@@ -409,6 +421,7 @@ export interface RootRouteChildren {
   ResultsNuborrowRoute: typeof ResultsNuborrowRoute
   ResultsStreamlineAccountingRoute: typeof ResultsStreamlineAccountingRoute
   ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
+  IndustriesCpaFirmsRoute: typeof IndustriesCpaFirmsRoute
   ServicesFacebookAdsRoute: typeof ServicesFacebookAdsRoute
   ServicesGeoRoute: typeof ServicesGeoRoute
   ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
@@ -578,6 +591,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/industries/cpa-firms': {
+      id: '/industries/cpa-firms'
+      path: '/industries/cpa-firms'
+      fullPath: '/industries/cpa-firms'
+      preLoaderRoute: typeof IndustriesCpaFirmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/facebook-ads': {
       id: '/services/facebook-ads'
       path: '/services/facebook-ads'
@@ -657,6 +677,7 @@ const rootRouteChildren: RootRouteChildren = {
   ResultsNuborrowRoute: ResultsNuborrowRoute,
   ResultsStreamlineAccountingRoute: ResultsStreamlineAccountingRoute,
   ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,
+  IndustriesCpaFirmsRoute: IndustriesCpaFirmsRoute,
   ServicesFacebookAdsRoute: ServicesFacebookAdsRoute,
   ServicesGeoRoute: ServicesGeoRoute,
   ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
