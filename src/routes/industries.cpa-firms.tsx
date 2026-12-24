@@ -12,6 +12,7 @@ import {
   type Solution,
   type Step,
 } from "@/components/service-landing";
+import { answerFor, callTextFor, copyFor } from "@/components/persona-copy";
 
 const problems = [
   {
@@ -36,7 +37,7 @@ const problems = [
   },
 ];
 
-const channels: Solution[] = [
+const channelsBase: Solution[] = [
   {
     label: "Facebook & Instagram Ads",
     title: "Reach Owners Before They Start Shopping",
@@ -60,7 +61,7 @@ const channels: Solution[] = [
   },
 ];
 
-const steps: Step[] = [
+const stepsBase: Step[] = [
   { when: "Step 1", title: "Pick The Clients You Want", body: "Choose the services and business owners worth going after." },
   { when: "Step 2", title: "We Build The Creative", body: "Ads, scripts and landing pages written and produced for you." },
   { when: "Step 3", title: "Launch With Screening", body: "Campaigns go live with lead screening and fast follow-up." },
@@ -68,7 +69,9 @@ const steps: Step[] = [
   { when: "Step 5", title: "Track And Scale", body: "We track cost per consultation and per client, then scale what works." },
 ];
 
-const whyUs = [
+const cpa = copyFor("cpa-firms");
+
+const whyUsBase = [
   {
     icon: Target,
     title: "Accounting Firm Specialists",
@@ -91,7 +94,7 @@ const whyUs = [
   },
 ];
 
-const callIncludes = [
+const callIncludesBase = [
   {
     icon: Users,
     title: "Ideal Client Map",
@@ -109,7 +112,7 @@ const callIncludes = [
   },
 ];
 
-const faqs: [string, string][] = [
+const faqsBase: [string, string][] = [
   [
     "What kind of CPA firms do you work with?",
     "We work with CPA firms and partners across the United States and Canada that want more business tax clients, from solo practitioners to multi-partner firms. If your growth comes mostly from referrals and you want a second, predictable source, that’s the best fit.",
@@ -143,6 +146,12 @@ const faqs: [string, string][] = [
     "Yes. We also work with Enrolled Agents, tax preparation firms, cross-border firms, tax resolution firms and tax planning firms.",
   ],
 ];
+
+const channels: Solution[] = channelsBase.map((c, i) => ({ ...c, path: cpa.paths[i] ?? c.path }));
+const steps: Step[] = cpa.steps.map((s, i) => ({ when: `Step ${i + 1}`, ...s }));
+const whyUs = whyUsBase.map((w, i) => ({ ...w, ...cpa.why[i] }));
+const callIncludes = callIncludesBase.map((w, i) => ({ ...w, ...cpa.call[i] }));
+const faqs: [string, string][] = faqsBase.map(([q, a]) => [q, answerFor("cpa-firms", q, a)]);
 
 const DESCRIPTION =
   "Client acquisition for CPA firms and partners. We bring in business tax clients through Facebook Ads, Google Ads and SEO, with every lead screened before it reaches your calendar.";
@@ -198,12 +207,12 @@ function CpaFirmsPage() {
         items={channels}
       />
       <Process
-        intro="Done for you, from the first offer idea to booked consultations. Here’s how it comes together."
+        intro={cpa.processIntro}
         steps={steps}
       />
       <WhyShorecrest
         title="Why CPA Firms Choose Shorecrest"
-        intro="We don’t just run ads. We build the offer, the creative, the screening and the follow-up so the right clients end up on your calendar."
+        intro={cpa.whyIntro}
         items={whyUs}
         testimonial={{
           src: "/ada-zhang-streamline.webp",
@@ -218,7 +227,7 @@ function CpaFirmsPage() {
       />
       <BookCall
         title="See What A Steady Client Pipeline Could Look Like For Your Firm"
-        text="Book a free strategy call. We’ll map out the clients you want more of, which channel fits your firm best, and what a realistic first 90 days would look like."
+        text={callTextFor("cpa-firms", "")}
         includes={callIncludes}
         cardTitle="CPA Firm Strategy Call"
       />

@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   danny,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For CRA & IRS Audit Work",
   "title": "Reach Business Owners The Moment An Audit Letter Lands",
   "lede": "A letter from the CRA or IRS is a stressful, time-sensitive event, and the person holding it needs a professional fast. We put your firm in front of business owners facing a review, an HST question or an IRS notice, and screen every lead before it reaches your calendar.",
@@ -158,6 +159,8 @@ const data: PersonaData = {
   "testimonial": danny,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "cra-irs-audit");
 
 const DESCRIPTION = "Client acquisition for firms that handle CRA and IRS audits, including HST and GST/HST reviews. We bring in screened consultations through Facebook Ads, Google Ads and SEO.";
 

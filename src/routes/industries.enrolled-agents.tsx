@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   wajahat,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For Enrolled Agents",
   "title": "More Of The Tax Clients You Want, Without Waiting On Word Of Mouth",
   "lede": "Enrolled Agents are authorized to represent taxpayers before the IRS, but most people don’t know what an EA is, so they never search for one. We put your practice in front of business owners and individuals who need your help, and screen every lead before it reaches your calendar.",
@@ -154,6 +155,8 @@ const data: PersonaData = {
   "testimonial": wajahat,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "enrolled-agents");
 
 const DESCRIPTION = "Client acquisition for Enrolled Agents. We bring in tax clients through Facebook Ads, Google Ads and SEO, with every lead screened before it reaches your calendar.";
 

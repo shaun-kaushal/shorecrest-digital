@@ -1,5 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo";
+import { withCopy } from "@/components/persona-copy";
 import {
   PersonaPage,
   ada,
@@ -7,7 +8,7 @@ import {
   type PersonaData,
 } from "@/components/persona-page";
 
-const data: PersonaData = {
+const base: PersonaData = {
   "eyebrow": "Client Acquisition For Cross-Border Tax Firms",
   "title": "Reach The People Who Don’t Know They Have A Cross-Border Tax Problem",
   "lede": "Cross-border tax is high value and complicated, and most prospects don’t realize they have a filing obligation until it’s urgent. We build the marketing that finds them, explains the risk of waiting, and brings qualified consultations to your calendar.",
@@ -154,6 +155,8 @@ const data: PersonaData = {
   "testimonial": ada,
   "steps": defaultSteps
 };
+
+const data = withCopy(base, "cross-border-firms");
 
 const DESCRIPTION = "Client acquisition for cross-border tax firms. We reach expats, non-residents and cross-border owners through Facebook Ads, Google Ads and SEO.";
 
