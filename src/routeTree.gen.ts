@@ -32,6 +32,11 @@ import { Route as ResultsStreamlineAccountingRouteImport } from './routes/result
 import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t-ledger-accounting'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as IndustriesCpaFirmsRouteImport } from './routes/industries.cpa-firms'
+import { Route as TaxServicesCorporateTaxRouteImport } from './routes/tax-services.corporate-tax'
+import { Route as TaxServicesBackfileTaxesRouteImport } from './routes/tax-services.backfile-taxes'
+import { Route as TaxServicesRealEstateTaxRouteImport } from './routes/tax-services.real-estate-tax'
+import { Route as TaxServicesRdTaxCreditsRouteImport } from './routes/tax-services.rd-tax-credits'
+import { Route as TaxServicesCraIrsAuditRouteImport } from './routes/tax-services.cra-irs-audit'
 import { Route as IndustriesTaxPlanningFirmsRouteImport } from './routes/industries.tax-planning-firms'
 import { Route as IndustriesTaxResolutionFirmsRouteImport } from './routes/industries.tax-resolution-firms'
 import { Route as IndustriesCrossBorderFirmsRouteImport } from './routes/industries.cross-border-firms'
@@ -183,6 +188,31 @@ const IndustriesTaxPlanningFirmsRoute = IndustriesTaxPlanningFirmsRouteImport.up
   path: '/industries/tax-planning-firms',
   getParentRoute: () => rootRouteImport,
 } as any)
+const TaxServicesCraIrsAuditRoute = TaxServicesCraIrsAuditRouteImport.update({
+  id: '/tax-services/cra-irs-audit',
+  path: '/tax-services/cra-irs-audit',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaxServicesRdTaxCreditsRoute = TaxServicesRdTaxCreditsRouteImport.update({
+  id: '/tax-services/rd-tax-credits',
+  path: '/tax-services/rd-tax-credits',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaxServicesRealEstateTaxRoute = TaxServicesRealEstateTaxRouteImport.update({
+  id: '/tax-services/real-estate-tax',
+  path: '/tax-services/real-estate-tax',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaxServicesBackfileTaxesRoute = TaxServicesBackfileTaxesRouteImport.update({
+  id: '/tax-services/backfile-taxes',
+  path: '/tax-services/backfile-taxes',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const TaxServicesCorporateTaxRoute = TaxServicesCorporateTaxRouteImport.update({
+  id: '/tax-services/corporate-tax',
+  path: '/tax-services/corporate-tax',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndustriesCpaFirmsRoute = IndustriesCpaFirmsRouteImport.update({
   id: '/industries/cpa-firms',
   path: '/industries/cpa-firms',
@@ -250,6 +280,11 @@ export interface FileRoutesByFullPath {
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
+  '/tax-services/corporate-tax': typeof TaxServicesCorporateTaxRoute
+  '/tax-services/backfile-taxes': typeof TaxServicesBackfileTaxesRoute
+  '/tax-services/real-estate-tax': typeof TaxServicesRealEstateTaxRoute
+  '/tax-services/rd-tax-credits': typeof TaxServicesRdTaxCreditsRoute
+  '/tax-services/cra-irs-audit': typeof TaxServicesCraIrsAuditRoute
   '/industries/tax-planning-firms': typeof IndustriesTaxPlanningFirmsRoute
   '/industries/tax-resolution-firms': typeof IndustriesTaxResolutionFirmsRoute
   '/industries/cross-border-firms': typeof IndustriesCrossBorderFirmsRoute
@@ -288,6 +323,11 @@ export interface FileRoutesByTo {
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
+  '/tax-services/corporate-tax': typeof TaxServicesCorporateTaxRoute
+  '/tax-services/backfile-taxes': typeof TaxServicesBackfileTaxesRoute
+  '/tax-services/real-estate-tax': typeof TaxServicesRealEstateTaxRoute
+  '/tax-services/rd-tax-credits': typeof TaxServicesRdTaxCreditsRoute
+  '/tax-services/cra-irs-audit': typeof TaxServicesCraIrsAuditRoute
   '/industries/tax-planning-firms': typeof IndustriesTaxPlanningFirmsRoute
   '/industries/tax-resolution-firms': typeof IndustriesTaxResolutionFirmsRoute
   '/industries/cross-border-firms': typeof IndustriesCrossBorderFirmsRoute
@@ -327,6 +367,11 @@ export interface FileRoutesById {
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
+  '/tax-services/corporate-tax': typeof TaxServicesCorporateTaxRoute
+  '/tax-services/backfile-taxes': typeof TaxServicesBackfileTaxesRoute
+  '/tax-services/real-estate-tax': typeof TaxServicesRealEstateTaxRoute
+  '/tax-services/rd-tax-credits': typeof TaxServicesRdTaxCreditsRoute
+  '/tax-services/cra-irs-audit': typeof TaxServicesCraIrsAuditRoute
   '/industries/tax-planning-firms': typeof IndustriesTaxPlanningFirmsRoute
   '/industries/tax-resolution-firms': typeof IndustriesTaxResolutionFirmsRoute
   '/industries/cross-border-firms': typeof IndustriesCrossBorderFirmsRoute
@@ -367,6 +412,11 @@ export interface FileRouteTypes {
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/industries/cpa-firms'
+    | '/tax-services/corporate-tax'
+    | '/tax-services/backfile-taxes'
+    | '/tax-services/real-estate-tax'
+    | '/tax-services/rd-tax-credits'
+    | '/tax-services/cra-irs-audit'
     | '/industries/tax-planning-firms'
     | '/industries/tax-resolution-firms'
     | '/industries/cross-border-firms'
@@ -405,6 +455,11 @@ export interface FileRouteTypes {
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/industries/cpa-firms'
+    | '/tax-services/corporate-tax'
+    | '/tax-services/backfile-taxes'
+    | '/tax-services/real-estate-tax'
+    | '/tax-services/rd-tax-credits'
+    | '/tax-services/cra-irs-audit'
     | '/industries/tax-planning-firms'
     | '/industries/tax-resolution-firms'
     | '/industries/cross-border-firms'
@@ -443,6 +498,11 @@ export interface FileRouteTypes {
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/industries/cpa-firms'
+    | '/tax-services/corporate-tax'
+    | '/tax-services/backfile-taxes'
+    | '/tax-services/real-estate-tax'
+    | '/tax-services/rd-tax-credits'
+    | '/tax-services/cra-irs-audit'
     | '/industries/tax-planning-firms'
     | '/industries/tax-resolution-firms'
     | '/industries/cross-border-firms'
@@ -482,6 +542,11 @@ export interface RootRouteChildren {
   ResultsStreamlineAccountingRoute: typeof ResultsStreamlineAccountingRoute
   ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
   IndustriesCpaFirmsRoute: typeof IndustriesCpaFirmsRoute
+  TaxServicesCorporateTaxRoute: typeof TaxServicesCorporateTaxRoute
+  TaxServicesBackfileTaxesRoute: typeof TaxServicesBackfileTaxesRoute
+  TaxServicesRealEstateTaxRoute: typeof TaxServicesRealEstateTaxRoute
+  TaxServicesRdTaxCreditsRoute: typeof TaxServicesRdTaxCreditsRoute
+  TaxServicesCraIrsAuditRoute: typeof TaxServicesCraIrsAuditRoute
   IndustriesTaxPlanningFirmsRoute: typeof IndustriesTaxPlanningFirmsRoute
   IndustriesTaxResolutionFirmsRoute: typeof IndustriesTaxResolutionFirmsRoute
   IndustriesCrossBorderFirmsRoute: typeof IndustriesCrossBorderFirmsRoute
@@ -691,6 +756,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndustriesTaxPlanningFirmsRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/tax-services/cra-irs-audit': {
+      id: '/tax-services/cra-irs-audit'
+      path: '/tax-services/cra-irs-audit'
+      fullPath: '/tax-services/cra-irs-audit'
+      preLoaderRoute: typeof TaxServicesCraIrsAuditRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tax-services/rd-tax-credits': {
+      id: '/tax-services/rd-tax-credits'
+      path: '/tax-services/rd-tax-credits'
+      fullPath: '/tax-services/rd-tax-credits'
+      preLoaderRoute: typeof TaxServicesRdTaxCreditsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tax-services/real-estate-tax': {
+      id: '/tax-services/real-estate-tax'
+      path: '/tax-services/real-estate-tax'
+      fullPath: '/tax-services/real-estate-tax'
+      preLoaderRoute: typeof TaxServicesRealEstateTaxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tax-services/backfile-taxes': {
+      id: '/tax-services/backfile-taxes'
+      path: '/tax-services/backfile-taxes'
+      fullPath: '/tax-services/backfile-taxes'
+      preLoaderRoute: typeof TaxServicesBackfileTaxesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/tax-services/corporate-tax': {
+      id: '/tax-services/corporate-tax'
+      path: '/tax-services/corporate-tax'
+      fullPath: '/tax-services/corporate-tax'
+      preLoaderRoute: typeof TaxServicesCorporateTaxRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/industries/cpa-firms': {
       id: '/industries/cpa-firms'
       path: '/industries/cpa-firms'
@@ -778,6 +878,11 @@ const rootRouteChildren: RootRouteChildren = {
   ResultsStreamlineAccountingRoute: ResultsStreamlineAccountingRoute,
   ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,
   IndustriesCpaFirmsRoute: IndustriesCpaFirmsRoute,
+  TaxServicesCorporateTaxRoute: TaxServicesCorporateTaxRoute,
+  TaxServicesBackfileTaxesRoute: TaxServicesBackfileTaxesRoute,
+  TaxServicesRealEstateTaxRoute: TaxServicesRealEstateTaxRoute,
+  TaxServicesRdTaxCreditsRoute: TaxServicesRdTaxCreditsRoute,
+  TaxServicesCraIrsAuditRoute: TaxServicesCraIrsAuditRoute,
   IndustriesTaxPlanningFirmsRoute: IndustriesTaxPlanningFirmsRoute,
   IndustriesTaxResolutionFirmsRoute: IndustriesTaxResolutionFirmsRoute,
   IndustriesCrossBorderFirmsRoute: IndustriesCrossBorderFirmsRoute,

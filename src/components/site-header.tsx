@@ -56,9 +56,7 @@ const industries = [
   { to: "/industries/cpa-firms", label: "CPA Firms & Partners" },
   { to: "/industries/enrolled-agents", label: "Enrolled Agents (EAs)" },
   { to: "/industries/tax-preparation-firms", label: "Tax Preparation Firms" },
-  { to: "/industries/cross-border-firms", label: "Cross-Border Firms" },
   { to: "/industries/tax-resolution-firms", label: "Tax Resolution Firms" },
-  { to: "/industries/tax-planning-firms", label: "Tax Planning Firms" },
 ] as const;
 
 export function SiteHeader() {

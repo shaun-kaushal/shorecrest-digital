@@ -65,12 +65,12 @@ const framework = [
 const serviceLines: readonly { label: string; icon: string; to?: string }[] = [
   { label: "Tax Resolution", icon: "shield", to: "/industries/tax-resolution-firms" },
   { label: "Tax Planning", icon: "calendar", to: "/industries/tax-planning-firms" },
-  { label: "CRA/IRS Audit", icon: "search" },
-  { label: "Corporate Tax", icon: "doc" },
-  { label: "Backfile Taxes", icon: "folder" },
+  { label: "CRA/IRS Audit", icon: "search", to: "/tax-services/cra-irs-audit" },
+  { label: "Corporate Tax", icon: "doc", to: "/tax-services/corporate-tax" },
+  { label: "Backfile Taxes", icon: "folder", to: "/tax-services/backfile-taxes" },
   { label: "Cross Border Tax", icon: "globe", to: "/industries/cross-border-firms" },
-  { label: "R&D Tax Credits", icon: "flask" },
-  { label: "Real Estate Tax", icon: "home" },
+  { label: "R&D Tax Credits", icon: "flask", to: "/tax-services/rd-tax-credits" },
+  { label: "Real Estate Tax", icon: "home", to: "/tax-services/real-estate-tax" },
 ] as const;
 
 const reasons = [
