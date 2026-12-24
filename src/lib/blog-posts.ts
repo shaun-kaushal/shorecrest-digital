@@ -4463,7 +4463,7 @@ export const blogPosts: BlogPost[] = [
     title: "Generate More Accounting Phone Calls",
     date: "September 18, 2026",
     excerpt:
-      "If you would like to generate more phone calls to your accounting firm, leveraging your Google Business Profile is the easiest way.",
+      "Extend your listed hours into the evening, fix a few profile settings and handle after-hours calls, and your Google Business Profile can send your accounting firm more phone calls.",
     image: phoneCalls,
     imageAlt: "Generate more accounting phone calls",
     content: [
@@ -4573,6 +4573,44 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "For firms that book consultations, however, this is a low risk test, especially during peak season.",
+      },
+      { type: "h2", text: "Other Profile Settings That Drive Calls" },
+      {
+        type: "p",
+        text: "Hours are only one lever. If you want more phone calls from your Google Business Profile, check these settings too, because each one affects whether a searcher picks up the phone.",
+      },
+      {
+        type: "list",
+        items: [
+          "Primary category. Choose the one that matches your main service, such as Tax Preparation Service or Accountant, and add secondary categories only if they are true.",
+          "Phone number. Use a number that is answered by a person or a call handling service, and keep it identical to the number on your website.",
+          "Services list. Add each service you offer, with a one or two sentence description, so Google can match you to more searches.",
+          "Business description. Say who you help and where, in plain language, without stuffing keywords.",
+          "Photos. A real photo of your team or office builds trust before anyone calls.",
+        ],
+      },
+      { type: "h2", text: "Reviews Decide Who Gets the Call" },
+      {
+        type: "p",
+        text: "When two firms are both open, the one with more recent, specific reviews usually gets the call. Ask every happy client for a review while the work is fresh, and ask them to mention the service you provided. A review that says you helped with an overdue tax return is more useful than one that only says great service.",
+      },
+      {
+        type: "p",
+        text: "Reply to every review, including the occasional bad one. Replies are public, and prospects read them to see how you treat people.",
+      },
+      { type: "h2", text: "Track the Calls You Get" },
+      {
+        type: "p",
+        text: "You cannot improve what you do not measure. Your profile's performance report shows how many people called, requested directions or visited your website. Check it before you change your hours and again two to four weeks after, so you know whether the change helped.",
+      },
+      {
+        type: "p",
+        text: "Also check whether the calls turn into consultations. A call that goes to voicemail is a lost lead, so log answered and missed calls for a few weeks. If you are missing a lot of them, fix call handling before you do anything else.",
+      },
+      { type: "h2", text: "Where This Fits in Your Local Marketing" },
+      {
+        type: "p",
+        text: "A strong Google Business Profile helps you show up in the map results, but it works best alongside a website that ranks for your services and ads that capture people ready to book. If you want help with that, see our [Google SEO service](/services/google-seo) and [Google Ads service](/services/google-ads).",
       },
       { type: "h2", text: "Final Thought" },
       {
@@ -4702,6 +4740,52 @@ export const blogPosts: BlogPost[] = [
       {
         type: "p",
         text: "Firms that grow sustainably understand this distinction. They use authority driven services to attract the right clients, then layer in bookkeeping where it strengthens the relationship.",
+      },
+      { type: "h2", text: "Pick a Specific Client, Not a Service" },
+      {
+        type: "p",
+        text: "The fastest way out of the commodity trap is to stop selling bookkeeping to everyone. A firm that says it does bookkeeping for small businesses is competing with every freelancer, offshore team and software add-on in its city. A firm that says it does bookkeeping for ecommerce sellers, or for contractors, or for therapists in private practice is competing with almost nobody.",
+      },
+      {
+        type: "p",
+        text: "A niche does three things for you. Your messaging gets sharper, because you know the exact problems that client has. Your referrals get easier, because people can describe you in one sentence. And your pricing holds up, because the prospect is buying someone who understands their books, not just someone who can enter transactions.",
+      },
+      { type: "h2", text: "What to Say on the First Call" },
+      {
+        type: "p",
+        text: "When a prospect opens with \u201Cwhat do you charge for bookkeeping?\u201D, the worst move is to answer immediately. A number with no context turns the call into a price comparison.",
+      },
+      {
+        type: "list",
+        items: [
+          "Ask what prompted them to look for help now. The answer is usually a deadline, a tax scare, a lender request or a messy year-end.",
+          "Ask what happens if nothing changes. This is where they say the real cost out loud.",
+          "Ask what a good outcome looks like in six months.",
+          "Only then explain what you would do and what it costs.",
+        ],
+      },
+      {
+        type: "p",
+        text: "By the time you quote, the conversation is about the problem you solve. The price becomes one part of a decision, not the whole decision.",
+      },
+      { type: "h2", text: "Pricing Without Racing to the Bottom" },
+      {
+        type: "p",
+        text: "You will not win a fight against software and offshore teams on price, so do not fight it. Package the work so that the price reflects an outcome: clean books every month, a year-end that does not turn into a scramble, and someone who answers when a question comes up.",
+      },
+      {
+        type: "list",
+        items: [
+          "Use a monthly fee with a clear scope instead of hourly billing.",
+          "Put cleanup work in its own one-time fee so the ongoing price stays fair.",
+          "Add tax planning or advisory touchpoints to the plan so the client sees more than data entry.",
+          "Be willing to turn down clients who only want the cheapest option.",
+        ],
+      },
+      { type: "h2", text: "Where the Right Clients Come From" },
+      {
+        type: "p",
+        text: "Positioning only helps if the right people see it. For most bookkeeping firms that means two channels working together: Google Ads aimed at people already searching for help, and a website that speaks directly to your niche. If you want the full channel breakdown, read [how to get bookkeeping clients](/blog/how-to-get-bookkeeping-clients). If you want a team to run the ads for you, see our [Google Ads for accounting firms](/services/google-ads) service.",
       },
       { type: "h2", text: "Final Thought" },
       {

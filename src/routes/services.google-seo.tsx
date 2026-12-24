@@ -14,7 +14,6 @@ import {
   BookCall,
   ExampleDashboard,
   Faq,
-  FirmStrip,
   FloatingPill,
   Problems,
   Process,
@@ -208,7 +207,6 @@ function GoogleSeoPage() {
           statLabel: "Consult requests in 45 days from Google Ads",
         }}
       />
-      <FirmStrip />
       <WhyChannel
         title="Bigger Clients Do Their Own Research"
         intro="Larger businesses may respond to ads, but they’re far more likely to do their own due diligence. They search Google, read your pages and reviews, and compare their options before they ever reach out. SEO puts you in that research, and it works best alongside your advertising."

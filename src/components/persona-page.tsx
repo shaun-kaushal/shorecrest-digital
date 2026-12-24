@@ -3,7 +3,6 @@ import { BadgeCheck, ChartLine, Target, Users } from "lucide-react";
 import {
   BookCall,
   Faq,
-  FirmStrip,
   FloatingPill,
   Problems,
   Process,
@@ -193,7 +192,6 @@ export function PersonaPage({ data }: { data: PersonaData }): ReactNode {
         image={hero.kind === "photo" ? hero.image : undefined}
         visual={hero.kind === "photo" ? undefined : <HeroCard hero={hero} />}
       />
-      <FirmStrip />
       <WhyChannel
         title={data.whyFacebook.title}
         intro={data.whyFacebook.intro}

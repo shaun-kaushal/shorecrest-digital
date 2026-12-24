@@ -32,6 +32,7 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "See how this firm saw a 4.2x return in 90 days from Google Ads and SEO, signing 18 new clients.",
+    facts: ["Channel: Google Ads and SEO", "Also: new website", "Result: 18 new clients, 4.2x return"],
   },
   {
     to: "/results/streamline-accounting",
@@ -40,6 +41,7 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "See how this firm got 16 consultation requests in its first 45 days of Google Ads.",
+    facts: ["Firm: Calgary CPA firm for therapists", "Channel: Google Ads", "Result: 16 consultation requests in 45 days"],
   },
   {
     to: "/results/t-ledger-accounting",
@@ -48,6 +50,7 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "See how this firm signed 26 new clients in 90 days, with a 4.1x return on Facebook ads.",
+    facts: ["Firm: Ontario accounting firm", "Channel: Facebook Ads", "Result: 26 new clients, 4.1x return"],
   },
   {
     to: "/results/hoang-dieu-cpa",
@@ -56,6 +59,7 @@ const caseStudies = [
     date: "Case Study",
     excerpt:
       "See how this firm got 12 consultation requests in its first 45 days of Google Ads.",
+    facts: ["Firm: BC cross-border tax firm", "Channel: Google Ads", "Result: 12 consultation requests in 45 days"],
   },
 ];
 
@@ -75,7 +79,24 @@ function ResultsIndex() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-5xl px-6 pt-16 pb-24">
+      <section className="mx-auto max-w-3xl px-6 pt-16 text-center">
+        <h2 className="text-3xl">How to read these case studies</h2>
+        <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+          Each case study covers one firm: who they are, the problem they had
+          getting new clients, what we built and what happened. Results come
+          from the firm's own booked consultations and signed clients, so the
+          numbers reflect real business and not clicks or impressions.
+        </p>
+        <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+          Every firm and market is different, and these results are not a
+          guarantee. They show what a focused system can do when the offer,
+          the ads and the follow-up all work together. Two of the studies came
+          from Google Ads, one from Facebook Ads and one from a full website,
+          Google Ads and SEO program.
+        </p>
+      </section>
+
+      <section className="mx-auto max-w-5xl px-6 pt-12 pb-16">
         <ul className="space-y-6">
           {caseStudies.map((study) => (
             <li key={study.to}>
@@ -105,11 +126,27 @@ function ResultsIndex() {
                   <p className="mt-3 text-base leading-relaxed text-muted-foreground">
                     {study.excerpt}
                   </p>
+                  <ul className="mt-4 space-y-1 text-sm text-muted-foreground">
+                    {study.facts.map((f) => (
+                      <li key={f}>{f}</li>
+                    ))}
+                  </ul>
                 </div>
               </Link>
             </li>
           ))}
         </ul>
+      </section>
+
+      <section className="mx-auto max-w-3xl px-6 pb-24 text-center">
+        <h2 className="text-3xl">Want results like these?</h2>
+        <p className="mt-4 text-base leading-relaxed text-muted-foreground">
+          Book a free strategy call and we will walk through what a system
+          like this would look like for your firm.
+        </p>
+        <Link to="/strategy" className="btn-gold mt-6">
+          Book a strategy call
+        </Link>
       </section>
     </main>
   );

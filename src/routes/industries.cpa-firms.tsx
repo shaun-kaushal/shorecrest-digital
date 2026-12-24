@@ -4,7 +4,6 @@ import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo"
 import {
   BookCall,
   Faq,
-  FirmStrip,
   Problems,
   Process,
   ServiceHero,
@@ -187,7 +186,6 @@ function CpaFirmsPage() {
           statLabel: "Return in 90 days",
         }}
       />
-      <FirmStrip />
       <Problems
         title="Why Growing A CPA Firm Is Harder Than It Should Be"
         intro="Good CPA firms rarely have a quality problem. They have a pipeline problem. Here’s where it usually breaks down."

@@ -14,7 +14,6 @@ import {
   BookCall,
   ExampleDashboard,
   Faq,
-  FirmStrip,
   FloatingPill,
   Problems,
   Process,
@@ -198,7 +197,6 @@ function GeoPage() {
         badges={["ChatGPT & Gemini", "Perplexity", "Google AI Overviews"]}
         visual={<AiAnswerMockup />}
       />
-      <FirmStrip />
       <WhyChannel
         title="AI Search Is The New Referral"
         intro="Ask a friend for an accountant and you get one or two names. AI search works the same way: one answer, a short list, no page two. If your firm isn’t on that list, it doesn’t get the call. GEO puts you on it, and it builds on the same foundation as your Google SEO."
