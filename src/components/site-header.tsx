@@ -380,7 +380,7 @@ function MegaMenu({ title, items }: { title: string; items: NavItem[] }) {
           {title}
         </p>
         <span className="mt-3 block h-0.5 w-20 bg-gold" aria-hidden="true" />
-        <ul className="mt-8 grid grid-cols-2 gap-x-8 gap-y-8 lg:grid-cols-3">
+        <ul className="mt-8 grid grid-cols-2 gap-x-12 gap-y-8">
           {items.map(({ to, name, description, icon: Icon, channel }) => (
             <li key={to}>
               <Link to={to as any} className="group/item flex items-start gap-4">
