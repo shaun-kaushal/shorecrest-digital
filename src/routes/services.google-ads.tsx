@@ -12,7 +12,6 @@ import { breadcrumbJsonLd, faqJsonLd, pageHead, serviceJsonLd } from "@/lib/seo"
 import {
   BookCall,
   Faq,
-  FirmStrip,
   FloatingPill,
   Problems,
   Process,
@@ -210,7 +209,6 @@ function GoogleAdsPage() {
           statLabel: "Return in 90 days",
         }}
       />
-      <FirmStrip />
       <WhyChannel
         title="Your Next Client Is Searching Right Now"
         intro="Google Ads is the fastest way for an accounting firm to generate leads. It’s faster than Facebook Ads, and much faster than SEO, especially if you’re doing it on your own. The firms that win show up for the right searches with the right offer."

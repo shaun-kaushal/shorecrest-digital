@@ -154,6 +154,76 @@ function About() {
         </div>
       </section>
 
+      <section className="section bg-cream text-cream-foreground">
+        <div className="mx-auto max-w-5xl px-6">
+          <h2 className="text-4xl">Who we work with</h2>
+          <p className="mt-5 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            Shorecrest works only with firms in the financial services space:
+            CPA firms, Enrolled Agents, tax preparation firms, tax resolution
+            firms and bookkeeping practices in the US and Canada. Most are
+            owner-led firms earning between $500K and $20M a year that get
+            their best clients through referrals and want a second, predictable
+            source of new business.
+          </p>
+          <p className="mt-4 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            Because we stay in one industry, we already know the services you
+            sell, the seasons your firm moves through, and the rules that apply
+            to advertising financial services. That saves your team from
+            explaining the basics and keeps campaigns compliant from day one.
+          </p>
+        </div>
+      </section>
+
+      <section className="section">
+        <div className="mx-auto max-w-5xl px-6">
+          <h2 className="text-4xl">What we do</h2>
+          <div className="mt-9 grid gap-6 md:grid-cols-2">
+            {[
+              ["Google Ads", "Reach people searching for a tax or accounting professional right now, and send them to a page built to book a consultation.", "/services/google-ads"],
+              ["Facebook Ads", "Find the people who need help but are not searching yet, such as owners with overdue returns or tax debt, and start the conversation.", "/services/facebook-ads"],
+              ["SEO", "Rank your website for the services and cities you want, so good clients find you without paying per click.", "/services/google-seo"],
+              ["GEO and AI search", "Make your firm easy for ChatGPT and other AI tools to recommend when someone asks who to hire.", "/services/geo"],
+            ].map(([t, b, to]) => (
+              <Link key={t} to={to} className="card-gold block p-7 transition-colors hover:border-gold/60">
+                <h3 className="text-2xl">{t}</h3>
+                <p className="mt-3 text-base leading-relaxed text-muted-foreground">{b}</p>
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="section bg-cream text-cream-foreground">
+        <div className="mx-auto max-w-5xl px-6">
+          <h2 className="text-4xl">How an engagement works</h2>
+          <ol className="mt-8 max-w-3xl space-y-5 text-base leading-relaxed text-cream-foreground/75">
+            <li>
+              <strong className="text-cream-foreground">1. Strategy call.</strong>{" "}
+              We learn which clients you want, what you charge and where your
+              current leads come from.
+            </li>
+            <li>
+              <strong className="text-cream-foreground">2. Plan and build.</strong>{" "}
+              We choose the channels that fit your firm, then build the ads,
+              landing pages and tracking.
+            </li>
+            <li>
+              <strong className="text-cream-foreground">3. Launch and qualify.</strong>{" "}
+              Campaigns go live with screening in place, so the calendar fills
+              with people who fit your firm.
+            </li>
+            <li>
+              <strong className="text-cream-foreground">4. Review and improve.</strong>{" "}
+              We report on consultations booked and clients signed, not just
+              clicks, and adjust from there.
+            </li>
+          </ol>
+          <p className="mt-8 max-w-3xl text-base leading-relaxed text-cream-foreground/75">
+            Want proof first? Read our <Link to="/results" className="text-gold underline">client case studies</Link>.
+          </p>
+        </div>
+      </section>
+
       <section id="strategy" className="section bg-cream text-cream-foreground">
         <div className="mx-auto max-w-2xl px-6 text-center">
           <h2 className="text-4xl">Let's work together</h2>

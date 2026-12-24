@@ -11,7 +11,6 @@ import {
   BookCall,
   ExampleDashboard,
   Faq,
-  FirmStrip,
   FloatingPill,
   Problems,
   Process,
@@ -198,7 +197,6 @@ function FacebookAdsPage() {
           statLabel: "Return on ad spend",
         }}
       />
-      <FirmStrip />
       <WhyChannel
         title="Facebook Reaches Buyers Google Can’t"
         intro="Google Ads and SEO capture people who are already in market, searching for an accountant right now. Facebook reaches a much bigger group: business owners who know they have a problem but haven’t started looking for a solution. That’s a huge opportunity, but it’s easy to get wrong."
