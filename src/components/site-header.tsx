@@ -56,10 +56,12 @@ export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mktOpen, setMktOpen] = useState(false);
   const [resOpen, setResOpen] = useState(false);
+  const [indOpen, setIndOpen] = useState(false);
   const pathname = useRouterState({ select: (st) => st.location.pathname });
   const onServicePage = marketingServices.some((m) =>
     pathname.startsWith(m.to),
   );
+  const onIndustryPage = pathname.startsWith("/industries");
   const onResourcePage =
     pathname.startsWith("/blog") || pathname.startsWith("/blueprint");
 
@@ -123,6 +125,30 @@ export function SiteHeader() {
               >
                 Results
               </Link>
+            </li>
+            <li className="group relative">
+              <button
+                type="button"
+                className={`flex items-center gap-1 transition-colors hover:text-gold ${
+                  onIndustryPage ? "text-gold" : "text-foreground/80"
+                }`}
+              >
+                Industries
+                <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
+              </button>
+              <div className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+                <ul className="min-w-44 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
+                  <li>
+                    <Link
+                      to="/industries/cpa-firms"
+                      className="block rounded-md px-4 py-2.5 whitespace-nowrap text-foreground/80 transition-colors hover:bg-white/[0.04] hover:text-gold"
+                      activeProps={{ className: "text-gold" }}
+                    >
+                      CPA Firms &amp; Partners
+                    </Link>
+                  </li>
+                </ul>
+              </div>
             </li>
             <li className="group relative">
               <button
@@ -239,6 +265,38 @@ export function SiteHeader() {
               >
                 Results
               </Link>
+            </li>
+            <li>
+              <button
+                type="button"
+                aria-label={indOpen ? "Collapse industries" : "Expand industries"}
+                aria-expanded={indOpen}
+                onClick={() => setIndOpen((o) => !o)}
+                className={`flex w-full items-center justify-between py-2.5 transition-colors hover:text-gold ${
+                  onIndustryPage ? "text-gold" : "text-foreground/80"
+                }`}
+              >
+                Industries
+                <span className="flex h-10 w-10 items-center justify-center">
+                  <ChevronDown
+                    className={`h-4 w-4 transition-transform duration-200 ${indOpen ? "rotate-180" : ""}`}
+                  />
+                </span>
+              </button>
+              {indOpen && (
+                <ul className="space-y-1 pb-2 pl-4">
+                  <li className="border-l border-border/40">
+                    <Link
+                      to="/industries/cpa-firms"
+                      activeProps={{ className: "text-gold" }}
+                      className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
+                      onClick={() => setMobileOpen(false)}
+                    >
+                      CPA Firms &amp; Partners
+                    </Link>
+                  </li>
+                </ul>
+              )}
             </li>
             <li>
               <button
