@@ -62,13 +62,13 @@ const framework = [
   },
 ] as const;
 
-const serviceLines = [
-  { label: "Tax Resolution", icon: "shield" },
-  { label: "Tax Planning", icon: "calendar" },
+const serviceLines: readonly { label: string; icon: string; to?: string }[] = [
+  { label: "Tax Resolution", icon: "shield", to: "/industries/tax-resolution-firms" },
+  { label: "Tax Planning", icon: "calendar", to: "/industries/tax-planning-firms" },
   { label: "CRA/IRS Audit", icon: "search" },
   { label: "Corporate Tax", icon: "doc" },
   { label: "Backfile Taxes", icon: "folder" },
-  { label: "Cross Border Tax", icon: "globe" },
+  { label: "Cross Border Tax", icon: "globe", to: "/industries/cross-border-firms" },
   { label: "R&D Tax Credits", icon: "flask" },
   { label: "Real Estate Tax", icon: "home" },
 ] as const;
@@ -437,18 +437,32 @@ function Home() {
             </p>
           </div>
           <div className="mt-12 grid grid-cols-2 gap-2.5 md:grid-cols-4 md:gap-3.5">
-            {serviceLines.map((s) => (
-              <div
-                key={s.label}
-                className="flex items-center gap-2 rounded-md border border-cream-foreground/15 bg-cream px-3 py-3.5 text-left text-sm font-bold shadow-[0_3px_0_0_rgba(19,34,63,0.14)] md:gap-3 md:px-[18px] md:py-4 md:text-[15px]"
-              >
-                <Icon
-                  name={s.icon}
-                  className={`h-5 w-5 shrink-0 ${GOLD_INK}`}
-                />
-                {s.label}
-              </div>
-            ))}
+            {serviceLines.map((s) => {
+              const cls =
+                "flex items-center gap-2 rounded-md border border-cream-foreground/15 bg-cream px-3 py-3.5 text-left text-sm font-bold shadow-[0_3px_0_0_rgba(19,34,63,0.14)] md:gap-3 md:px-[18px] md:py-4 md:text-[15px]";
+              const inner = (
+                <>
+                  <Icon
+                    name={s.icon as any}
+                    className={`h-5 w-5 shrink-0 ${GOLD_INK}`}
+                  />
+                  {s.label}
+                </>
+              );
+              return s.to ? (
+                <Link
+                  key={s.label}
+                  to={s.to as any}
+                  className={`${cls} transition-transform hover:-translate-y-0.5`}
+                >
+                  {inner}
+                </Link>
+              ) : (
+                <div key={s.label} className={cls}>
+                  {inner}
+                </div>
+              );
+            })}
           </div>
           <Link to="/strategy" className="btn-gold mt-10">
             Help me get more clients

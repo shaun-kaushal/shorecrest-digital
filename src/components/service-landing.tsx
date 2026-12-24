@@ -745,12 +745,12 @@ export function WhyShorecrest({
 
 /* ---------- Tax services grid (cream with dots) ---------- */
 
-const taxServices: { icon: IconType; name: string }[] = [
+const taxServices: { icon: IconType; name: string; to?: string }[] = [
   { icon: FileClock, name: "Backfile Taxes" },
-  { icon: Scale, name: "Tax Resolution" },
+  { icon: Scale, name: "Tax Resolution", to: "/industries/tax-resolution-firms" },
   { icon: FileWarning, name: "IRS & CRA Notices" },
-  { icon: Globe, name: "Cross-Border Tax" },
-  { icon: Calculator, name: "Tax Planning" },
+  { icon: Globe, name: "Cross-Border Tax", to: "/industries/cross-border-firms" },
+  { icon: Calculator, name: "Tax Planning", to: "/industries/tax-planning-firms" },
   { icon: Building2, name: "Corporate Tax Returns" },
   { icon: FileText, name: "Personal Tax Returns" },
   { icon: FlaskConical, name: "R&D Tax Credits" },
@@ -774,7 +774,7 @@ export function TaxServices({
           {taxServices.map((s) => (
             <li key={s.name}>
               <Link
-                to="/strategy"
+                to={(s.to ?? "/strategy") as any}
                 className="group flex items-center gap-3 rounded-[4px] border border-navy-deep/80 bg-white px-4 py-4 shadow-[4px_4px_0_0_var(--color-navy-deep)] transition-transform hover:-translate-y-0.5"
               >
                 <s.icon
