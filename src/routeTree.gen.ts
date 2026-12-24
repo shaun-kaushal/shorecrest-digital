@@ -32,6 +32,11 @@ import { Route as ResultsStreamlineAccountingRouteImport } from './routes/result
 import { Route as ResultsTLedgerAccountingRouteImport } from './routes/results.t-ledger-accounting'
 import { Route as ServicesIndexRouteImport } from './routes/services.index'
 import { Route as IndustriesCpaFirmsRouteImport } from './routes/industries.cpa-firms'
+import { Route as IndustriesTaxPlanningFirmsRouteImport } from './routes/industries.tax-planning-firms'
+import { Route as IndustriesTaxResolutionFirmsRouteImport } from './routes/industries.tax-resolution-firms'
+import { Route as IndustriesCrossBorderFirmsRouteImport } from './routes/industries.cross-border-firms'
+import { Route as IndustriesTaxPreparationFirmsRouteImport } from './routes/industries.tax-preparation-firms'
+import { Route as IndustriesEnrolledAgentsRouteImport } from './routes/industries.enrolled-agents'
 import { Route as ServicesFacebookAdsRouteImport } from './routes/services.facebook-ads'
 import { Route as ServicesGeoRouteImport } from './routes/services.geo'
 import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
@@ -153,6 +158,31 @@ const ServicesIndexRoute = ServicesIndexRouteImport.update({
   path: '/services/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const IndustriesEnrolledAgentsRoute = IndustriesEnrolledAgentsRouteImport.update({
+  id: '/industries/enrolled-agents',
+  path: '/industries/enrolled-agents',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesTaxPreparationFirmsRoute = IndustriesTaxPreparationFirmsRouteImport.update({
+  id: '/industries/tax-preparation-firms',
+  path: '/industries/tax-preparation-firms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesCrossBorderFirmsRoute = IndustriesCrossBorderFirmsRouteImport.update({
+  id: '/industries/cross-border-firms',
+  path: '/industries/cross-border-firms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesTaxResolutionFirmsRoute = IndustriesTaxResolutionFirmsRouteImport.update({
+  id: '/industries/tax-resolution-firms',
+  path: '/industries/tax-resolution-firms',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const IndustriesTaxPlanningFirmsRoute = IndustriesTaxPlanningFirmsRouteImport.update({
+  id: '/industries/tax-planning-firms',
+  path: '/industries/tax-planning-firms',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const IndustriesCpaFirmsRoute = IndustriesCpaFirmsRouteImport.update({
   id: '/industries/cpa-firms',
   path: '/industries/cpa-firms',
@@ -220,6 +250,11 @@ export interface FileRoutesByFullPath {
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
+  '/industries/tax-planning-firms': typeof IndustriesTaxPlanningFirmsRoute
+  '/industries/tax-resolution-firms': typeof IndustriesTaxResolutionFirmsRoute
+  '/industries/cross-border-firms': typeof IndustriesCrossBorderFirmsRoute
+  '/industries/tax-preparation-firms': typeof IndustriesTaxPreparationFirmsRoute
+  '/industries/enrolled-agents': typeof IndustriesEnrolledAgentsRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
@@ -253,6 +288,11 @@ export interface FileRoutesByTo {
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
+  '/industries/tax-planning-firms': typeof IndustriesTaxPlanningFirmsRoute
+  '/industries/tax-resolution-firms': typeof IndustriesTaxResolutionFirmsRoute
+  '/industries/cross-border-firms': typeof IndustriesCrossBorderFirmsRoute
+  '/industries/tax-preparation-firms': typeof IndustriesTaxPreparationFirmsRoute
+  '/industries/enrolled-agents': typeof IndustriesEnrolledAgentsRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
@@ -287,6 +327,11 @@ export interface FileRoutesById {
   '/results/streamline-accounting': typeof ResultsStreamlineAccountingRoute
   '/results/t-ledger-accounting': typeof ResultsTLedgerAccountingRoute
   '/industries/cpa-firms': typeof IndustriesCpaFirmsRoute
+  '/industries/tax-planning-firms': typeof IndustriesTaxPlanningFirmsRoute
+  '/industries/tax-resolution-firms': typeof IndustriesTaxResolutionFirmsRoute
+  '/industries/cross-border-firms': typeof IndustriesCrossBorderFirmsRoute
+  '/industries/tax-preparation-firms': typeof IndustriesTaxPreparationFirmsRoute
+  '/industries/enrolled-agents': typeof IndustriesEnrolledAgentsRoute
   '/services/facebook-ads': typeof ServicesFacebookAdsRoute
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
@@ -322,6 +367,11 @@ export interface FileRouteTypes {
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/industries/cpa-firms'
+    | '/industries/tax-planning-firms'
+    | '/industries/tax-resolution-firms'
+    | '/industries/cross-border-firms'
+    | '/industries/tax-preparation-firms'
+    | '/industries/enrolled-agents'
     | '/services/facebook-ads'
     | '/services/geo'
     | '/services/google-ads'
@@ -355,6 +405,11 @@ export interface FileRouteTypes {
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/industries/cpa-firms'
+    | '/industries/tax-planning-firms'
+    | '/industries/tax-resolution-firms'
+    | '/industries/cross-border-firms'
+    | '/industries/tax-preparation-firms'
+    | '/industries/enrolled-agents'
     | '/services/facebook-ads'
     | '/services/geo'
     | '/services/google-ads'
@@ -388,6 +443,11 @@ export interface FileRouteTypes {
     | '/results/streamline-accounting'
     | '/results/t-ledger-accounting'
     | '/industries/cpa-firms'
+    | '/industries/tax-planning-firms'
+    | '/industries/tax-resolution-firms'
+    | '/industries/cross-border-firms'
+    | '/industries/tax-preparation-firms'
+    | '/industries/enrolled-agents'
     | '/services/facebook-ads'
     | '/services/geo'
     | '/services/google-ads'
@@ -422,6 +482,11 @@ export interface RootRouteChildren {
   ResultsStreamlineAccountingRoute: typeof ResultsStreamlineAccountingRoute
   ResultsTLedgerAccountingRoute: typeof ResultsTLedgerAccountingRoute
   IndustriesCpaFirmsRoute: typeof IndustriesCpaFirmsRoute
+  IndustriesTaxPlanningFirmsRoute: typeof IndustriesTaxPlanningFirmsRoute
+  IndustriesTaxResolutionFirmsRoute: typeof IndustriesTaxResolutionFirmsRoute
+  IndustriesCrossBorderFirmsRoute: typeof IndustriesCrossBorderFirmsRoute
+  IndustriesTaxPreparationFirmsRoute: typeof IndustriesTaxPreparationFirmsRoute
+  IndustriesEnrolledAgentsRoute: typeof IndustriesEnrolledAgentsRoute
   ServicesFacebookAdsRoute: typeof ServicesFacebookAdsRoute
   ServicesGeoRoute: typeof ServicesGeoRoute
   ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
@@ -591,6 +656,41 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesIndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/industries/enrolled-agents': {
+      id: '/industries/enrolled-agents'
+      path: '/industries/enrolled-agents'
+      fullPath: '/industries/enrolled-agents'
+      preLoaderRoute: typeof IndustriesEnrolledAgentsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/tax-preparation-firms': {
+      id: '/industries/tax-preparation-firms'
+      path: '/industries/tax-preparation-firms'
+      fullPath: '/industries/tax-preparation-firms'
+      preLoaderRoute: typeof IndustriesTaxPreparationFirmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/cross-border-firms': {
+      id: '/industries/cross-border-firms'
+      path: '/industries/cross-border-firms'
+      fullPath: '/industries/cross-border-firms'
+      preLoaderRoute: typeof IndustriesCrossBorderFirmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/tax-resolution-firms': {
+      id: '/industries/tax-resolution-firms'
+      path: '/industries/tax-resolution-firms'
+      fullPath: '/industries/tax-resolution-firms'
+      preLoaderRoute: typeof IndustriesTaxResolutionFirmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/industries/tax-planning-firms': {
+      id: '/industries/tax-planning-firms'
+      path: '/industries/tax-planning-firms'
+      fullPath: '/industries/tax-planning-firms'
+      preLoaderRoute: typeof IndustriesTaxPlanningFirmsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/industries/cpa-firms': {
       id: '/industries/cpa-firms'
       path: '/industries/cpa-firms'
@@ -678,6 +778,11 @@ const rootRouteChildren: RootRouteChildren = {
   ResultsStreamlineAccountingRoute: ResultsStreamlineAccountingRoute,
   ResultsTLedgerAccountingRoute: ResultsTLedgerAccountingRoute,
   IndustriesCpaFirmsRoute: IndustriesCpaFirmsRoute,
+  IndustriesTaxPlanningFirmsRoute: IndustriesTaxPlanningFirmsRoute,
+  IndustriesTaxResolutionFirmsRoute: IndustriesTaxResolutionFirmsRoute,
+  IndustriesCrossBorderFirmsRoute: IndustriesCrossBorderFirmsRoute,
+  IndustriesTaxPreparationFirmsRoute: IndustriesTaxPreparationFirmsRoute,
+  IndustriesEnrolledAgentsRoute: IndustriesEnrolledAgentsRoute,
   ServicesFacebookAdsRoute: ServicesFacebookAdsRoute,
   ServicesGeoRoute: ServicesGeoRoute,
   ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
