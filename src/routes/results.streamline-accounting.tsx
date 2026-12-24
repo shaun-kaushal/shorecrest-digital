@@ -12,7 +12,7 @@ export const Route = createFileRoute("/results/streamline-accounting")({
         "How Streamline Accounting, a Calgary CPA firm for therapists, got 16 consultation requests in 45 days with focused Google Ads and a rebuilt intake process.",
       path: "/results/streamline-accounting",
       ogTitle:
-        "Streamline Accounting Case Study: 16 Consultation Requests in 45 Days From Google Ads | Shorecrest Digital",
+        "Streamline Accounting Case Study: 16 Leads in 45 Days | Shorecrest",
       type: "article",
       jsonLd: [
         caseStudyJsonLd({

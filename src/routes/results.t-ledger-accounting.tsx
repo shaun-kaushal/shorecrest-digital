@@ -22,7 +22,7 @@ export const Route = createFileRoute("/results/t-ledger-accounting")({
         "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality, saw a 4.1x return on Facebook ads and signed 26 new clients in 90 days.",
       path: "/results/t-ledger-accounting",
       ogTitle:
-        "T-Ledger Accounting Case Study: 4.1x Return in 90 Days From Facebook Ads | Shorecrest Digital",
+        "T-Ledger Case Study: 4.1x Return in 90 Days | Shorecrest",
       type: "article",
       jsonLd: [
         caseStudyJsonLd({

@@ -13,7 +13,7 @@ export const Route = createFileRoute("/results/mybookly")({
         "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO from Shorecrest Digital.",
       path: "/results/mybookly",
       ogTitle:
-        "MyBookly Case Study: 4.2x Return in 90 Days From Google Ads & SEO | Shorecrest Digital",
+        "MyBookly Case Study: 4.2x Return in 90 Days | Shorecrest",
       ogDescription:
         "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO.",
       type: "article",

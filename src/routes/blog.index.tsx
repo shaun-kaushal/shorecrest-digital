@@ -9,10 +9,10 @@ export const Route = createFileRoute("/blog/")({
     pageHead({
       title: "Blogs | Shorecrest Digital",
       description:
-        "Practical marketing guides for accounting, bookkeeping, and tax firm owners: positioning, Google Business Profile, selling tax services, and choosing a marketing agency.",
+        "Practical marketing guides for accounting, bookkeeping and tax firm owners on Google Ads, Facebook Ads, SEO and AI search.",
       path: "/blog",
       ogTitle:
-        "Blog: Marketing Insights for Accounting Firms | Shorecrest Digital",
+        "Accounting Firm Marketing Blog | Shorecrest Digital",
       ogDescription:
         "Practical marketing guides for accounting, bookkeeping, and tax firm owners from Shorecrest Digital.",
       jsonLd: [

@@ -50,7 +50,11 @@ export const Route = createFileRoute("/blog/$slug")({
     const published = new Date(post.date).toISOString().slice(0, 10);
     const faq = post.content.find((b) => b.type === "faq");
     return pageHead({
-      title: `${post.metaTitle ?? post.title} | Shorecrest Digital`,
+      title: (() => {
+        const base = post.metaTitle ?? post.title;
+        const withBrand = `${base} | Shorecrest Digital`;
+        return withBrand.length <= 60 ? withBrand : base;
+      })(),
       description: post.metaDescription ?? post.excerpt,
       path,
       image: post.image,
