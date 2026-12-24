@@ -746,14 +746,14 @@ export function WhyShorecrest({
 /* ---------- Tax services grid (cream with dots) ---------- */
 
 const taxServices: { icon: IconType; name: string; to?: string }[] = [
-  { icon: FileClock, name: "Backfile Taxes" },
+  { icon: FileClock, name: "Backfile Taxes", to: "/tax-services/backfile-taxes" },
   { icon: Scale, name: "Tax Resolution", to: "/industries/tax-resolution-firms" },
-  { icon: FileWarning, name: "IRS & CRA Notices" },
+  { icon: FileWarning, name: "IRS & CRA Notices", to: "/tax-services/cra-irs-audit" },
   { icon: Globe, name: "Cross-Border Tax", to: "/industries/cross-border-firms" },
   { icon: Calculator, name: "Tax Planning", to: "/industries/tax-planning-firms" },
-  { icon: Building2, name: "Corporate Tax Returns" },
+  { icon: Building2, name: "Corporate Tax Returns", to: "/tax-services/corporate-tax" },
   { icon: FileText, name: "Personal Tax Returns" },
-  { icon: FlaskConical, name: "R&D Tax Credits" },
+  { icon: FlaskConical, name: "R&D Tax Credits", to: "/tax-services/rd-tax-credits" },
 ];
 
 export function TaxServices({
