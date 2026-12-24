@@ -52,6 +52,15 @@ const marketingServices: NavItem[] = [
   },
 ];
 
+const industries = [
+  { to: "/industries/cpa-firms", label: "CPA Firms & Partners" },
+  { to: "/industries/enrolled-agents", label: "Enrolled Agents (EAs)" },
+  { to: "/industries/tax-preparation-firms", label: "Tax Preparation Firms" },
+  { to: "/industries/cross-border-firms", label: "Cross-Border Firms" },
+  { to: "/industries/tax-resolution-firms", label: "Tax Resolution Firms" },
+  { to: "/industries/tax-planning-firms", label: "Tax Planning Firms" },
+] as const;
+
 export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [mktOpen, setMktOpen] = useState(false);
@@ -138,15 +147,17 @@ export function SiteHeader() {
               </button>
               <div className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                 <ul className="min-w-44 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
-                  <li>
-                    <Link
-                      to="/industries/cpa-firms"
-                      className="block rounded-md px-4 py-2.5 whitespace-nowrap text-foreground/80 transition-colors hover:bg-white/[0.04] hover:text-gold"
-                      activeProps={{ className: "text-gold" }}
-                    >
-                      CPA Firms &amp; Partners
-                    </Link>
-                  </li>
+                  {industries.map((i) => (
+                    <li key={i.to}>
+                      <Link
+                        to={i.to}
+                        className="block rounded-md px-4 py-2.5 whitespace-nowrap text-foreground/80 transition-colors hover:bg-white/[0.04] hover:text-gold"
+                        activeProps={{ className: "text-gold" }}
+                      >
+                        {i.label}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </div>
             </li>
@@ -285,16 +296,18 @@ export function SiteHeader() {
               </button>
               {indOpen && (
                 <ul className="space-y-1 pb-2 pl-4">
-                  <li className="border-l border-border/40">
-                    <Link
-                      to="/industries/cpa-firms"
-                      activeProps={{ className: "text-gold" }}
-                      className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
-                      onClick={() => setMobileOpen(false)}
-                    >
-                      CPA Firms &amp; Partners
-                    </Link>
-                  </li>
+                  {industries.map((i) => (
+                    <li key={i.to} className="border-l border-border/40">
+                      <Link
+                        to={i.to}
+                        activeProps={{ className: "text-gold" }}
+                        className="block py-2.5 pl-4 text-foreground/70 transition-colors hover:text-gold"
+                        onClick={() => setMobileOpen(false)}
+                      >
+                        {i.label}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               )}
             </li>
