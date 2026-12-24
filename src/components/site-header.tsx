@@ -145,7 +145,7 @@ export function SiteHeader() {
                 Industries
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
               </button>
-              <div className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+              <div onClick={() => (document.activeElement as HTMLElement | null)?.blur()} className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                 <ul className="min-w-44 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
                   {industries.map((i) => (
                     <li key={i.to}>
@@ -171,7 +171,7 @@ export function SiteHeader() {
                 Resources
                 <ChevronDown className="h-3.5 w-3.5 transition-transform group-hover:rotate-180" />
               </button>
-              <div className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
+              <div onClick={() => (document.activeElement as HTMLElement | null)?.blur()} className="invisible absolute top-full left-1/2 -translate-x-1/2 pt-2 opacity-0 transition-all duration-200 group-hover:visible group-hover:opacity-100 group-focus-within:visible group-focus-within:opacity-100">
                 <ul className="min-w-44 rounded-lg border border-border bg-navy p-2 shadow-xl shadow-black/40">
                   <li>
                     <Link
