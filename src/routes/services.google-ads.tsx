@@ -1,7 +1,10 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   BadgeCheck,
+  CalendarCheck,
   ChartLine,
+  FileText,
+  PhoneCall,
   Receipt,
   Search,
   Sparkles,
@@ -198,16 +201,7 @@ function GoogleAdsPage() {
         title="Appear when business owners know they need an accountant"
         lede="We build and manage Google Search, Local Service Ads and Google Business Profile campaigns for Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada. You show up when business owners search for help with the IRS, the CRA, corporate tax or bookkeeping, not when price shoppers do."
         badges={["Google Search Ads", "Local Service Ads", "Google Business Profile"]}
-        image={{
-          src: "/danny-mybookly.webp",
-          alt: "Danny K., Managing Director at MyBookly Accounting",
-          width: 640,
-          height: 853,
-          caption: "MyBookly Accounting",
-          subcaption: "Danny K., Managing Director",
-          stat: "4.2x",
-          statLabel: "Return in 90 days",
-        }}
+        visual={<LeadFeedMockup />}
       />
       <WhyChannel
         title="Your Next Client Is Searching Right Now"
@@ -341,6 +335,60 @@ function SearchMockup() {
       </div>
       <FloatingPill icon={BadgeCheck} className="-bottom-5 -left-3 sm:-left-8">
         The only ad for this search
+      </FloatingPill>
+    </div>
+  );
+}
+
+/** Hero: high-intent searches turning into calls, forms and booked consults. */
+function LeadFeedMockup() {
+  const leads = [
+    { icon: PhoneCall, type: "Call from ad", search: "irs payment plan help", time: "2 min ago" },
+    { icon: FileText, type: "Form lead", search: "corporate tax accountant near me", time: "18 min ago" },
+    { icon: CalendarCheck, type: "Consult booked", search: "back taxes accountant", time: "1 hr ago", booked: true },
+  ];
+  return (
+    <div className="relative mx-auto w-full max-w-[420px]" aria-hidden="true">
+      <div className="overflow-hidden rounded-[12px] border border-cream-foreground/10 bg-white text-cream-foreground shadow-[10px_10px_0_0_var(--color-gold)]">
+        <div className="flex items-center justify-between border-b border-cream-foreground/10 px-5 py-3.5">
+          <span className="flex items-center gap-2 text-xs font-bold text-cream-foreground/60">
+            <Search className="h-4 w-4 text-[#a8823a]" />
+            New leads from Google Ads
+          </span>
+          <span className="flex items-center gap-1.5 text-[11px] font-semibold text-[#2f7d4f]">
+            <span className="h-2 w-2 rounded-full bg-[#2f9e5f]" />
+            Live
+          </span>
+        </div>
+        <ul className="divide-y divide-cream-foreground/10 px-5">
+          {leads.map(({ icon: Icon, type, search, time, booked }) => (
+            <li key={type} className="flex items-start gap-3 py-4">
+              <span
+                className={`grid h-9 w-9 shrink-0 place-items-center rounded-full ${
+                  booked ? "bg-navy-deep text-gold" : "bg-[#fbf8f2] text-[#a8823a]"
+                }`}
+              >
+                <Icon className="h-4 w-4" />
+              </span>
+              <div className="min-w-0 flex-1">
+                <div className="flex items-center justify-between gap-3">
+                  <p className="text-[14px] font-bold">{type}</p>
+                  <p className="shrink-0 text-[11px] text-cream-foreground/50">{time}</p>
+                </div>
+                <p className="mt-0.5 truncate text-[12.5px] text-cream-foreground/65">
+                  Searched “{search}”
+                </p>
+              </div>
+            </li>
+          ))}
+        </ul>
+        <div className="flex items-center justify-between border-t border-cream-foreground/10 bg-[#fbf8f2] px-5 py-3 text-[12px]">
+          <span className="text-cream-foreground/60">Price shoppers filtered out</span>
+          <span className="font-bold text-[#94701f]">Business owners only</span>
+        </div>
+      </div>
+      <FloatingPill icon={TrendingUp} className="-bottom-5 -left-3 sm:-left-8">
+        4.2x return in 90 days
       </FloatingPill>
     </div>
   );

@@ -124,15 +124,6 @@ export function SiteHeader() {
               </button>
               <MegaMenu title="Marketing Services" items={marketingServices} />
             </li>
-            <li>
-              <Link
-                to="/results"
-                className="text-foreground/80 transition-colors hover:text-gold"
-                activeProps={{ className: "text-gold" }}
-              >
-                Results
-              </Link>
-            </li>
             <li className="group relative">
               <button
                 type="button"
@@ -158,6 +149,15 @@ export function SiteHeader() {
                   ))}
                 </ul>
               </div>
+            </li>
+            <li>
+              <Link
+                to="/results"
+                className="text-foreground/80 transition-colors hover:text-gold"
+                activeProps={{ className: "text-gold" }}
+              >
+                Results
+              </Link>
             </li>
             <li className="group relative">
               <button
@@ -265,16 +265,6 @@ export function SiteHeader() {
                 </ul>
               )}
             </li>
-            <li className="border-b border-border/40">
-              <Link
-                to="/results"
-                activeProps={{ className: "text-gold" }}
-                className="block py-2.5 text-foreground/80 transition-colors hover:text-gold"
-                onClick={() => setMobileOpen(false)}
-              >
-                Results
-              </Link>
-            </li>
             <li>
               <button
                 type="button"
@@ -308,6 +298,16 @@ export function SiteHeader() {
                   ))}
                 </ul>
               )}
+            </li>
+            <li className="border-b border-border/40">
+              <Link
+                to="/results"
+                activeProps={{ className: "text-gold" }}
+                className="block py-2.5 text-foreground/80 transition-colors hover:text-gold"
+                onClick={() => setMobileOpen(false)}
+              >
+                Results
+              </Link>
             </li>
             <li>
               <button
