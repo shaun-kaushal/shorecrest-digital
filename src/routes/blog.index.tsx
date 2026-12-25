@@ -7,7 +7,7 @@ import { BLOG_TAGS, blogPosts } from "@/lib/blog-posts";
 export const Route = createFileRoute("/blog/")({
   head: () =>
     pageHead({
-      title: "Blogs | Shorecrest Digital",
+      title: "Accounting Firm Marketing Blog | Shorecrest Digital",
       description:
         "Practical marketing guides for accounting, bookkeeping and tax firm owners on Google Ads, Facebook Ads, SEO and AI search.",
       path: "/blog",

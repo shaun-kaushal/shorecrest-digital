@@ -5,7 +5,7 @@ import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
 export const Route = createFileRoute("/about")({
   head: () =>
     pageHead({
-      title: "About Us | Shorecrest Digital",
+      title: "About Shorecrest Digital: Marketing for Accounting Firms",
       description:
         "Meet Shaun Kaushal and the Shorecrest Digital approach: marketing systems built for accounting, bookkeeping and tax firms.",
       path: "/about",
@@ -181,7 +181,7 @@ function About() {
             {[
               ["Google Ads", "Reach people searching for a tax or accounting professional right now, and send them to a page built to book a consultation.", "/services/google-ads"],
               ["Facebook Ads", "Find the people who need help but are not searching yet, such as owners with overdue returns or tax debt, and start the conversation.", "/services/facebook-ads"],
-              ["SEO", "Rank your website for the services and cities you want, so good clients find you without paying per click.", "/services/google-seo"],
+              ["SEO", "Rank your website for the services and cities you want, so good clients find you without paying per click.", "/services/seo"],
               ["GEO and AI search", "Make your firm easy for ChatGPT and other AI tools to recommend when someone asks who to hire.", "/services/geo"],
             ].map(([t, b, to]) => (
               <Link key={t} to={to} className="card-gold block p-7 transition-colors hover:border-gold/60">

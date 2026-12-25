@@ -4,9 +4,9 @@ import { breadcrumbJsonLd, pageHead, pageJsonLd } from "@/lib/seo";
 export const Route = createFileRoute("/results/")({
   head: () =>
     pageHead({
-      title: "Client Results | Shorecrest Digital",
+      title: "Accounting Firm Case Studies and Results | Shorecrest",
       description:
-        "Real results from accounting firms we've worked with: case studies covering ROI, lead generation, and Google growth strategies from Shorecrest Digital.",
+        "Case studies from accounting firms: a 4.2x return in 90 days, 26 new clients, 16 consultation requests in 45 days. See how Shorecrest gets results.",
       path: "/results",
       ogDescription:
         "Case studies covering ROI, lead generation, and Google growth strategies for accounting firms.",

@@ -1,3 +1,4 @@
+import { CaseRelatedLinks } from "@/components/related-links";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
@@ -7,7 +8,7 @@ import ada from "@/assets/ada-zhang.png";
 export const Route = createFileRoute("/results/streamline-accounting")({
   head: () =>
     pageHead({
-      title: "Streamline Marketing Case Study | Shorecrest Digital",
+      title: "Streamline Case Study: 16 Leads in 45 Days | Shorecrest",
       description:
         "How Streamline Accounting, a Calgary CPA firm for therapists, got 16 consultation requests in 45 days with focused Google Ads and a rebuilt intake process.",
       path: "/results/streamline-accounting",
@@ -299,6 +300,7 @@ function StreamlineAccountingCaseStudy() {
         </div>
 
         {/* CTA */}
+        <CaseRelatedLinks current="/results/streamline-accounting" />
         <div className="mx-auto max-w-5xl px-6 pb-20">
           <div className="rounded-lg hero-bg px-8 py-12 text-center text-foreground">
             <h2 className="font-display text-3xl sm:text-4xl">

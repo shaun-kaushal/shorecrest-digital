@@ -1,3 +1,4 @@
+import { CaseRelatedLinks } from "@/components/related-links";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
@@ -17,7 +18,7 @@ import wajahat from "@/assets/wajahat-t-ledger.webp";
 export const Route = createFileRoute("/results/t-ledger-accounting")({
   head: () =>
     pageHead({
-      title: "T-Ledger Accounting Case Study | Shorecrest Digital",
+      title: "T-Ledger Case Study: 26 New Clients, 4.1x Return | Shorecrest",
       description:
         "How T-Ledger Accounting, an Ontario accounting firm, fixed Facebook lead quality, saw a 4.1x return on Facebook ads and signed 26 new clients in 90 days.",
       path: "/results/t-ledger-accounting",
@@ -276,6 +277,7 @@ function TLedgerCaseStudy() {
         </div>
 
         {/* CTA */}
+        <CaseRelatedLinks current="/results/t-ledger-accounting" />
         <div className="mx-auto max-w-5xl px-6 pb-20">
           <div className="rounded-lg hero-bg px-8 py-12 text-center text-foreground">
             <h2 className="font-display text-3xl sm:text-4xl">

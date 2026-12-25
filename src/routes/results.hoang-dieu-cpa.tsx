@@ -1,3 +1,4 @@
+import { CaseRelatedLinks } from "@/components/related-links";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { breadcrumbJsonLd, caseStudyJsonLd, pageHead } from "@/lib/seo";
 import { Check } from "lucide-react";
@@ -18,7 +19,7 @@ const HERO_IMAGE: string | null = null;
 export const Route = createFileRoute("/results/hoang-dieu-cpa")({
   head: () =>
     pageHead({
-      title: "Hoang Dieu CPA Case Study | Shorecrest Digital",
+      title: "Hoang Dieu CPA Case Study: 12 Leads in 45 Days | Shorecrest",
       description:
         "How Hoang Dieu CPA, a BC cross-border tax firm, got 12 consultation requests in 45 days of Google Ads by targeting non-resident tax searches.",
       path: "/results/hoang-dieu-cpa",
@@ -252,6 +253,7 @@ function HoangDieuCaseStudy() {
         </div>
 
         {/* CTA */}
+        <CaseRelatedLinks current="/results/hoang-dieu-cpa" />
         <div className="mx-auto max-w-5xl px-6 pb-20">
           <div className="rounded-lg hero-bg px-8 py-12 text-center text-foreground">
             <h2 className="font-display text-3xl sm:text-4xl">

@@ -8,7 +8,7 @@ export const Route = createFileRoute("/")({
     pageHead({
       title: "Accountant Marketing Agency | Shorecrest Digital",
       description:
-        "We help bookkeeping, tax and CPA firms engineer a predictable path to qualified clients with a repeatable growth system.",
+        "Shorecrest helps CPA, EA, tax and bookkeeping firms get pre-qualified clients every month with Google Ads, Facebook Ads, SEO and AI search.",
       path: "/",
       ogTitle: "Shorecrest Digital | Client Acquisition for Accounting Firms",
       ogDescription:

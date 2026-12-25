@@ -28,6 +28,7 @@ import {
   type Step,
 } from "@/components/service-landing";
 import { RelatedArticles } from "@/components/related-articles";
+import { ServiceRelatedLinks } from "@/components/related-links";
 import cryptoTax from "@/assets/results/google-ads-crypto-tax.webp";
 import ecommerce from "@/assets/results/google-ads-ecommerce-accounting.webp";
 import nonResident from "@/assets/results/google-ads-non-resident-tax.webp";
@@ -269,6 +270,7 @@ function GoogleAdsPage() {
         }}
       />
       <TaxServices title="Google Ads Work For The Services You Want More Of" />
+      <ServiceRelatedLinks current="/services/google-ads" cases={["/results/streamline-accounting", "/results/hoang-dieu-cpa", "/results/mybookly"]} />
       <RelatedArticles
         title="Google Ads Guides For Accounting Firms"
         intro="Practical reads on running Google Ads that bring in the right clients."

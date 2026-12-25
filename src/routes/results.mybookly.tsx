@@ -1,3 +1,4 @@
+import { CaseRelatedLinks } from "@/components/related-links";
 import { WistiaVideo } from "@/components/wistia-video";
 import { StatPills } from "@/components/stat-pills";
 import { createFileRoute, Link } from "@tanstack/react-router";
@@ -8,7 +9,7 @@ import danny from "@/assets/danny-khanna.png";
 export const Route = createFileRoute("/results/mybookly")({
   head: () =>
     pageHead({
-      title: "MyBookly Marketing Case Study | Shorecrest Digital",
+      title: "MyBookly Case Study: 4.2x Return in 90 Days | Shorecrest",
       description:
         "How MyBookly Accounting saw a 4.2x return in 90 days and signed 18 new clients with a new website, Google Ads and SEO from Shorecrest Digital.",
       path: "/results/mybookly",
@@ -286,6 +287,7 @@ function MyBooklyCaseStudy() {
         </div>
 
         {/* CTA */}
+        <CaseRelatedLinks current="/results/mybookly" />
         <div className="mx-auto max-w-5xl px-6 pb-20">
           <div className="rounded-lg hero-bg px-8 py-12 text-center text-foreground">
             <h2 className="font-display text-3xl sm:text-4xl">
