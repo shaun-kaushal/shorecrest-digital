@@ -71,6 +71,10 @@ const BLOG_TOPIC_LINKS: Record<BlogTag, { services: ServiceTo[]; cases: CaseTo[]
     services: ["/services/seo", "/services/geo"],
     cases: ["/results/mybookly", "/results/hoang-dieu-cpa"],
   },
+  "GEO (AI SEO)": {
+    services: ["/services/geo", "/services/seo"],
+    cases: ["/results/mybookly", "/results/hoang-dieu-cpa"],
+  },
   Website: {
     services: ["/services/seo", "/services/google-ads"],
     cases: ["/results/mybookly", "/results/streamline-accounting"],
