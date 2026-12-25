@@ -21,6 +21,7 @@ export type BlogBlock =
 /** Marketing topics used to tag and filter articles on the blog page. */
 export const BLOG_TAGS = [
   "SEO/AEO",
+  "GEO (AI SEO)",
   "Google Ads",
   "Facebook Ads",
   "Website",
@@ -582,7 +583,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "chatgpt-seo-for-accountants",
-    tag: "SEO/AEO",
+    tag: "GEO (AI SEO)",
     title: "ChatGPT SEO for Accountants: How to Get Recommended (GEO Guide)",
     date: "December 14, 2026",
     excerpt: "How accounting, tax and bookkeeping firms get recommended by ChatGPT and other AI assistants: the technical setup, content, reviews and mentions that matter, and how to track it.",
@@ -2714,7 +2715,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "chatgpt-business-profile-accounting-firms",
-    tag: "SEO/AEO",
+    tag: "GEO (AI SEO)",
     title: "How to Claim Your Accounting Firm's ChatGPT Business Profile",
     date: "November 20, 2026",
     excerpt:
