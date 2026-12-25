@@ -37,7 +37,7 @@ const marketingServices: NavItem[] = [
       "Reach business owners on Facebook and Instagram before they start shopping around.",
   },
   {
-    to: "/services/google-seo",
+    to: "/services/seo",
     icon: TrendingUp,
     name: "Google SEO",
     description:

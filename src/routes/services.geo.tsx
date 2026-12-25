@@ -27,6 +27,7 @@ import {
   type Step,
 } from "@/components/service-landing";
 import { RelatedArticles } from "@/components/related-articles";
+import { ServiceRelatedLinks } from "@/components/related-links";
 
 const reasons = [
   {
@@ -256,6 +257,7 @@ function GeoPage() {
         }}
       />
       <TaxServices title="GEO Works For The Services You Want More Of" />
+      <ServiceRelatedLinks current="/services/geo" cases={["/results/mybookly", "/results/hoang-dieu-cpa", "/results/streamline-accounting"]} />
       <RelatedArticles
         title="AI Search Guides For Accounting Firms"
         intro="Practical reads on showing up when business owners ask AI who to call."

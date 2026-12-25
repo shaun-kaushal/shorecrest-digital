@@ -15,6 +15,7 @@ import {
   type BlogPost,
 } from "@/lib/blog-posts";
 import { absUrl, faqJsonLd, pageHead } from "@/lib/seo";
+import { BlogRelatedLinks } from "@/components/related-links";
 import shaun from "@/assets/shaun-kaushal-avatar.webp";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -606,6 +607,8 @@ function BlogArticle() {
                 </div>
               </div>
             </aside>
+
+            <BlogRelatedLinks post={post} />
 
             {/* Prev / Next */}
             <nav className="mt-10 grid gap-4 border-t border-cream-foreground/15 pt-8 sm:grid-cols-2">

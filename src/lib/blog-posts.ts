@@ -3184,7 +3184,7 @@ export const blogPosts: BlogPost[] = [
       "Everyone's bidding on the same broad keywords. Here's how accounting firms build a Google Ads keyword strategy around specific services, avoid the payroll trap, and track signed clients instead of clicks.",
     metaTitle: "PPC for Accountants: A Keyword Strategy That Works",
     metaDescription:
-      "PPC for accountants works when you bid on specific services, not broad terms like CPA near me. Here's how to pick keywords, set guardrails and track clients.",
+      "PPC for accountants works when you bid on specific services, not broad terms like CPA near me. How to pick keywords, set guardrails and track clients.",
     image: "/blog-ppc-for-accountants.webp",
     imageAlt: "PPC for accountants: why broad keywords eat your budget",
     summary: [
@@ -3560,7 +3560,7 @@ export const blogPosts: BlogPost[] = [
       "Most accounting firms don't have a lead problem. They have a leak. Here's how to measure each stage of your funnel and fix the weakest one.",
     metaTitle: "Accounting Firm Bottleneck Analysis: Find Your Funnel Leak",
     metaDescription:
-      "Most accounting firms don't have a lead problem. They have a leak. Here's how to measure each stage of your client acquisition funnel and fix the weakest one.",
+      "Most accounting firms don't have a lead problem, they have a leak. Measure each stage of your client acquisition funnel and fix the weakest one.",
     image: "/blog-accounting-firm-client-acquisition-funnel.webp",
     imageAlt: "Accounting firm bottleneck analysis: find your funnel leak",
     summary: [
@@ -4230,7 +4230,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "Where This Fits in Your Local Marketing" },
       {
         type: "p",
-        text: "A strong Google Business Profile helps you show up in the map results, but it works best alongside a website that ranks for your services and ads that capture people ready to book. If you want help with that, see our [Google SEO service](/services/google-seo) and [Google Ads service](/services/google-ads).",
+        text: "A strong Google Business Profile helps you show up in the map results, but it works best alongside a website that ranks for your services and ads that capture people ready to book. If you want help with that, see our [Google SEO service](/services/seo) and [Google Ads service](/services/google-ads).",
       },
       { type: "h2", text: "Final Thought" },
       {
@@ -5349,7 +5349,7 @@ export const blogPosts: BlogPost[] = [
       "Local Services Ads put your firm at the top of Google with a Google Screened badge, and you pay per lead instead of per click. Here's how they work for tax and accounting firms, who qualifies, and when they're worth it.",
     metaTitle: "Google Local Services Ads for Accounting Firms",
     metaDescription:
-      "Are Google Local Services Ads worth it for accounting and tax firms? How they work, how firms qualify for Google Screened, what they cost and when to use them.",
+      "Are Google Local Services Ads worth it for accounting and tax firms? How they work, Google Screened, what they cost and when to use them.",
     image: "/blog-google-local-services-ads-accounting-firms.webp",
     imageAlt: "Google Local Services Ads for accounting firms: worth it?",
     summary: [
@@ -6657,7 +6657,7 @@ export const blogPosts: BlogPost[] = [
     date: "March 6, 2026",
     excerpt: "Images, carousels, selfie videos, client stories and webinars all have a job in an accounting firm's Facebook ads. Here's which format to use for which service, and why video matters when people don't understand what you sell yet.",
     metaTitle: "Facebook Ad Creative for Accounting Firms",
-    metaDescription: "Which Facebook ad formats work for accounting firms: images, carousels, selfie videos, client stories and webinars, and when video closes the education gap.",
+    metaDescription: "Which Facebook ad formats work for accounting firms: images, carousels, selfie videos, client stories and webinars, and when video wins.",
     image: "/blog-facebook-ad-creative-accounting-firms.webp",
     imageAlt: "Facebook ad creative for accounting firms: what to use and when",
     summary: [
@@ -8255,7 +8255,7 @@ export const blogPosts: BlogPost[] = [
     date: "December 12, 2025",
     excerpt: "Most accounting firms don't have a lead problem, they have a sales process problem. Here's a step-by-step process for responding faster, running better discovery calls, handling objections and following up until you close.",
     metaTitle: "How Accountants Can Close More Clients: A Sales Process",
-    metaDescription: "A practical sales process for accounting firms: speed to lead, discovery questions, objection handling, follow-up and the numbers to track to sign more clients.",
+    metaDescription: "A practical sales process for accounting firms: speed to lead, discovery questions, objections, follow-up and the numbers to track.",
     image: "/blog-accounting-firm-sales-process.webp",
     imageAlt: "How accountants can improve their sales process and close more clients",
     summary: [

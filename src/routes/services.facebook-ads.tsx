@@ -26,6 +26,7 @@ import {
   type Step,
 } from "@/components/service-landing";
 import { RelatedArticles } from "@/components/related-articles";
+import { ServiceRelatedLinks } from "@/components/related-links";
 
 const reasons = [
   {
@@ -244,6 +245,7 @@ function FacebookAdsPage() {
         }}
       />
       <TaxServices title="Facebook Ads Work For The Services You Want More Of" />
+      <ServiceRelatedLinks current="/services/facebook-ads" cases={["/results/t-ledger-accounting", "/results/mybookly", "/results/streamline-accounting"]} />
       <RelatedArticles
         title="Facebook Ads Guides For Accounting Firms"
         intro="Practical reads on the offers and follow-up that turn Facebook leads into clients."

@@ -46,6 +46,7 @@ import { Route as ServicesFacebookAdsRouteImport } from './routes/services.faceb
 import { Route as ServicesGeoRouteImport } from './routes/services.geo'
 import { Route as ServicesGoogleAdsRouteImport } from './routes/services.google-ads'
 import { Route as ServicesGoogleSeoRouteImport } from './routes/services.google-seo'
+import { Route as ServicesSeoRouteImport } from './routes/services.seo'
 import { Route as ServicesGrowthRouteImport } from './routes/services.growth'
 import { Route as ServicesScalingRouteImport } from './routes/services.scaling'
 import { Route as ServicesSeoGeoAeoRouteImport } from './routes/services.seo-geo-aeo'
@@ -238,6 +239,11 @@ const ServicesGoogleSeoRoute = ServicesGoogleSeoRouteImport.update({
   path: '/services/google-seo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ServicesSeoRoute = ServicesSeoRouteImport.update({
+  id: '/services/seo',
+  path: '/services/seo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ServicesGrowthRoute = ServicesGrowthRouteImport.update({
   id: '/services/growth',
   path: '/services/growth',
@@ -294,6 +300,7 @@ export interface FileRoutesByFullPath {
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/google-seo': typeof ServicesGoogleSeoRoute
+  '/services/seo': typeof ServicesSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
   '/services/seo-geo-aeo': typeof ServicesSeoGeoAeoRoute
@@ -337,6 +344,7 @@ export interface FileRoutesByTo {
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/google-seo': typeof ServicesGoogleSeoRoute
+  '/services/seo': typeof ServicesSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
   '/services/seo-geo-aeo': typeof ServicesSeoGeoAeoRoute
@@ -381,6 +389,7 @@ export interface FileRoutesById {
   '/services/geo': typeof ServicesGeoRoute
   '/services/google-ads': typeof ServicesGoogleAdsRoute
   '/services/google-seo': typeof ServicesGoogleSeoRoute
+  '/services/seo': typeof ServicesSeoRoute
   '/services/growth': typeof ServicesGrowthRoute
   '/services/scaling': typeof ServicesScalingRoute
   '/services/seo-geo-aeo': typeof ServicesSeoGeoAeoRoute
@@ -426,6 +435,7 @@ export interface FileRouteTypes {
     | '/services/geo'
     | '/services/google-ads'
     | '/services/google-seo'
+    | '/services/seo'
     | '/services/growth'
     | '/services/scaling'
     | '/services/seo-geo-aeo'
@@ -469,6 +479,7 @@ export interface FileRouteTypes {
     | '/services/geo'
     | '/services/google-ads'
     | '/services/google-seo'
+    | '/services/seo'
     | '/services/growth'
     | '/services/scaling'
     | '/services/seo-geo-aeo'
@@ -512,6 +523,7 @@ export interface FileRouteTypes {
     | '/services/geo'
     | '/services/google-ads'
     | '/services/google-seo'
+    | '/services/seo'
     | '/services/growth'
     | '/services/scaling'
     | '/services/seo-geo-aeo'
@@ -556,6 +568,7 @@ export interface RootRouteChildren {
   ServicesGeoRoute: typeof ServicesGeoRoute
   ServicesGoogleAdsRoute: typeof ServicesGoogleAdsRoute
   ServicesGoogleSeoRoute: typeof ServicesGoogleSeoRoute
+  ServicesSeoRoute: typeof ServicesSeoRoute
   ServicesGrowthRoute: typeof ServicesGrowthRoute
   ServicesScalingRoute: typeof ServicesScalingRoute
   ServicesSeoGeoAeoRoute: typeof ServicesSeoGeoAeoRoute
@@ -826,6 +839,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ServicesGoogleSeoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/services/seo': {
+      id: '/services/seo'
+      path: '/services/seo'
+      fullPath: '/services/seo'
+      preLoaderRoute: typeof ServicesSeoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/services/growth': {
       id: '/services/growth'
       path: '/services/growth'
@@ -892,6 +912,7 @@ const rootRouteChildren: RootRouteChildren = {
   ServicesGeoRoute: ServicesGeoRoute,
   ServicesGoogleAdsRoute: ServicesGoogleAdsRoute,
   ServicesGoogleSeoRoute: ServicesGoogleSeoRoute,
+  ServicesSeoRoute: ServicesSeoRoute,
   ServicesGrowthRoute: ServicesGrowthRoute,
   ServicesScalingRoute: ServicesScalingRoute,
   ServicesSeoGeoAeoRoute: ServicesSeoGeoAeoRoute,

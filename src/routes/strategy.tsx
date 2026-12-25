@@ -7,7 +7,7 @@ import shaun from "@/assets/shaun-linkedin-pic.png";
 export const Route = createFileRoute("/strategy")({
   head: () =>
     pageHead({
-      title: "Contact Us | Shorecrest Digital",
+      title: "Book a Free Strategy Call | Shorecrest Digital",
       description:
         "Book a free strategy call with Shorecrest Digital. We'll map your accounting firm's situation and show you exactly how to attract more of the right clients.",
       path: "/strategy",
