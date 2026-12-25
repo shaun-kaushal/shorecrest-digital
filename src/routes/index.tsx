@@ -6,9 +6,9 @@ import { WistiaVideo } from "@/components/wistia-video";
 export const Route = createFileRoute("/")({
   head: () =>
     pageHead({
-      title: "Accountant Marketing Agency | Shorecrest Digital",
+      title: "Tax & Accounting Marketing Services | Shorecrest Digital",
       description:
-        "Shorecrest helps CPA, EA, tax and bookkeeping firms get pre-qualified clients every month with Google Ads, Facebook Ads, SEO and AI search.",
+        "Tax and accounting marketing services that bring CPA, EA, tax and bookkeeping firms pre-qualified clients every month, across the US and Canada.",
       path: "/",
       ogTitle: "Shorecrest Digital | Client Acquisition for Accounting Firms",
       ogDescription:
@@ -220,7 +220,7 @@ function Home() {
       <section className="hero-bg-dots pt-40 pb-24 text-center md:pt-56 md:pb-[152px]">
         <div className="mx-auto max-w-6xl px-6">
           <span className="inline-block rounded-full bg-[linear-gradient(135deg,#f3d488_0%,#e3b24e_50%,#b98a2c_100%)] px-[18px] py-2 text-xs font-bold tracking-[0.08em] text-navy-deep shadow-[0_8px_24px_-10px_rgba(227,178,78,0.6)]">
-            Accountant Marketing Agency
+            Tax &amp; Accounting Marketing Services
           </span>
           <h1 className="mx-auto mt-[26px] text-[clamp(36px,5.6vw,64px)] max-sm:text-[clamp(34px,10.6vw,46px)] leading-[1.05] font-bold tracking-[-0.02em] text-balance text-foreground">
             Get <span className="whitespace-nowrap">Pre-Qualified</span>{" "}
