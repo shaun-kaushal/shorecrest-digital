@@ -235,11 +235,11 @@ function Home() {
           </p>
           <div className="mt-9 flex flex-col justify-center gap-3 sm:flex-row">
             <Link to="/strategy" className="btn-gold">
-              Get my custom strategy
+              Free Strategy Call
             </Link>
-            <a href="#framework" className={outlineBtn}>
-              See how it works
-            </a>
+            <Link to="/blueprint" className={outlineBtn}>
+              Get A Custom Plan
+            </Link>
           </div>
         </div>
       </section>
