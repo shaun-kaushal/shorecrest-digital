@@ -1,7 +1,9 @@
 import { createFileRoute } from "@tanstack/react-router";
 import {
   BadgeCheck,
+  CalendarCheck,
   ChartLine,
+  CircleCheck,
   Target,
   Users,
   Video,
@@ -186,16 +188,7 @@ function FacebookAdsPage() {
         title="Reach Business Owners Before They Start Shopping For An Accountant"
         lede="Most business owners don’t search for a new accountant until something goes wrong with the IRS or the CRA. We put your firm in front of them on Facebook and Instagram first, with offers built around the clients you want and every lead screened before it reaches your calendar."
         badges={["Facebook & Instagram Ads", "Lead Screening", "Fast Follow-Up"]}
-        image={{
-          src: "/wajahat-t-ledger.webp",
-          alt: "Wajahat Ajmal, Owner of T-Ledger Accounting",
-          width: 300,
-          height: 300,
-          caption: "T-Ledger Accounting",
-          subcaption: "Wajahat Ajmal, Owner",
-          stat: "4.1x",
-          statLabel: "Return on ad spend",
-        }}
+        visual={<LeadScreeningMockup />}
       />
       <WhyChannel
         title="Facebook Reaches Buyers Google Can’t"
@@ -316,6 +309,56 @@ function AdMockup() {
       </div>
       <FloatingPill icon={BadgeCheck} className="-bottom-5 -left-3 sm:-left-8">
         Lead screened before it reaches you
+      </FloatingPill>
+    </div>
+  );
+}
+
+/** Hero: a Facebook/Instagram lead, screened before it reaches the calendar. */
+function LeadScreeningMockup() {
+  const answers = [
+    ["Business owner", "Yes, incorporated"],
+    ["Tax situation", "2 years unfiled"],
+    ["Annual revenue", "$250K to $500K"],
+  ];
+  return (
+    <div className="relative mx-auto w-full max-w-[420px]" aria-hidden="true">
+      <div className="overflow-hidden rounded-[12px] border border-cream-foreground/10 bg-white text-cream-foreground shadow-[10px_10px_0_0_var(--color-gold)]">
+        <div className="flex items-center gap-3 border-b border-cream-foreground/10 px-5 py-4">
+          <span className="grid h-10 w-10 shrink-0 place-items-center rounded-full bg-navy-deep font-display text-sm font-bold text-gold">
+            MR
+          </span>
+          <div className="min-w-0 flex-1 leading-tight">
+            <p className="text-[14px] font-bold">New lead: Maria R.</p>
+            <p className="mt-0.5 text-[12px] text-cream-foreground/55">
+              From your Instagram ad · just now
+            </p>
+          </div>
+          <span className="rounded-full bg-[#fbf8f2] px-2.5 py-1 text-[11px] font-semibold text-[#94701f]">
+            Screening
+          </span>
+        </div>
+        <ul className="space-y-2.5 px-5 py-4">
+          {answers.map(([q, a]) => (
+            <li key={q} className="flex items-center justify-between gap-3 text-[13.5px]">
+              <span className="text-cream-foreground/60">{q}</span>
+              <span className="flex items-center gap-1.5 font-semibold">
+                {a}
+                <CircleCheck className="h-4 w-4 text-[#2f9e5f]" />
+              </span>
+            </li>
+          ))}
+        </ul>
+        <div className="mx-5 mb-5 flex items-center gap-3 rounded-[8px] bg-navy-deep px-4 py-3 text-foreground">
+          <CalendarCheck className="h-5 w-5 shrink-0 text-gold" />
+          <div className="leading-tight">
+            <p className="text-[13.5px] font-bold">Qualified · consult booked</p>
+            <p className="mt-0.5 text-[12px] text-foreground/65">Tuesday, 10:30 AM</p>
+          </div>
+        </div>
+      </div>
+      <FloatingPill icon={ChartLine} className="-bottom-5 -left-3 sm:-left-8">
+        4.1x return on ad spend
       </FloatingPill>
     </div>
   );

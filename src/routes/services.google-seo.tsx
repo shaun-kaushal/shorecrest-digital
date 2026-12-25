@@ -195,17 +195,7 @@ function GoogleSeoPage() {
         title="Get Found On Google By The Clients You Want Most"
         lede="Business owners search Google before they call an accountant. We help Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada rank for the services they want to grow, so the right clients find them first."
         badges={["Google Search Rankings", "Google Business Profile", "Service & Content Pages"]}
-        image={{
-          src: "/ada-zhang-streamline.webp",
-          alt: "Ada Z., Director at Streamline Accounting",
-          width: 760,
-          height: 953,
-          position: "object-[50%_12%]",
-          caption: "Streamline Accounting",
-          subcaption: "Ada Z., Director",
-          stat: "16",
-          statLabel: "Consult requests in 45 days from Google Ads",
-        }}
+        visual={<MapPackMockup />}
       />
       <WhyChannel
         title="Bigger Clients Do Their Own Research"
@@ -323,6 +313,70 @@ function GoogleResultsMockup() {
       </div>
       <FloatingPill icon={BadgeCheck} className="-bottom-5 -left-3 sm:-left-8">
         Ranked first
+      </FloatingPill>
+    </div>
+  );
+}
+
+/** Hero: Google's local map pack with the firm in the top spot. */
+function MapPackMockup() {
+  const others = [
+    { name: "Another Accounting Co.", rating: "4.3", reviews: 21 },
+    { name: "Main Street Tax Services", rating: "4.1", reviews: 9 },
+  ];
+  return (
+    <div className="relative mx-auto w-full max-w-[420px]" aria-hidden="true">
+      <div className="overflow-hidden rounded-[12px] border border-cream-foreground/10 bg-white text-cream-foreground shadow-[10px_10px_0_0_var(--color-gold)]">
+        <div className="border-b border-cream-foreground/10 px-4 py-3.5">
+          <div className="flex items-center gap-2 rounded-full border border-cream-foreground/15 px-4 py-2 text-[13px] text-cream-foreground/80">
+            <Search className="h-4 w-4 text-cream-foreground/50" />
+            small business accountant near me
+          </div>
+        </div>
+        {/* Simple map strip */}
+        <div className="relative h-[118px] overflow-hidden bg-[#eef1ec]">
+          <svg viewBox="0 0 420 118" className="absolute inset-0 h-full w-full" preserveAspectRatio="none">
+            <path d="M0 78 C90 60 150 96 240 70 S360 40 420 56" stroke="#ffffff" strokeWidth="10" fill="none" />
+            <path d="M120 0 C130 40 110 80 140 118" stroke="#ffffff" strokeWidth="7" fill="none" />
+            <path d="M300 0 C290 50 320 80 310 118" stroke="#ffffff" strokeWidth="6" fill="none" />
+            <rect x="20" y="12" width="70" height="40" rx="6" fill="#dfe7da" />
+            <rect x="330" y="76" width="70" height="32" rx="6" fill="#dfe7da" />
+          </svg>
+          <MapPin className="absolute top-[22px] left-[44%] h-9 w-9 fill-[#a8823a] text-white drop-shadow" />
+          <MapPin className="absolute top-[54px] left-[18%] h-6 w-6 fill-cream-foreground/35 text-white" />
+          <MapPin className="absolute top-[40px] left-[76%] h-6 w-6 fill-cream-foreground/35 text-white" />
+        </div>
+        <div className="space-y-3 px-4 py-4 text-[13px]">
+          <div className="rounded-[8px] border border-[#a8823a]/40 bg-[#fbf8f2] px-4 py-3">
+            <p className="font-bold">Your Firm CPA</p>
+            <p className="mt-1 flex items-center gap-1 text-[12px] font-semibold text-cream-foreground/70">
+              4.9
+              <span className="flex">
+                {[0, 1, 2, 3, 4].map((i) => (
+                  <Star key={i} className="h-3.5 w-3.5 fill-[#e1b34d] text-[#e1b34d]" />
+                ))}
+              </span>
+              (86) · Accountant · Open now
+            </p>
+            <div className="mt-2.5 flex gap-2">
+              <span className="rounded-full bg-navy-deep px-3 py-1 text-[11px] font-semibold text-foreground">Call</span>
+              <span className="rounded-full border border-cream-foreground/20 px-3 py-1 text-[11px] font-semibold">Website</span>
+              <span className="rounded-full border border-cream-foreground/20 px-3 py-1 text-[11px] font-semibold">Directions</span>
+            </div>
+          </div>
+          {others.map((o) => (
+            <div key={o.name} className="px-4 opacity-60">
+              <p className="font-semibold">{o.name}</p>
+              <p className="mt-0.5 flex items-center gap-1 text-[12px] text-cream-foreground/70">
+                {o.rating}
+                <Star className="h-3 w-3 fill-cream-foreground/40 text-cream-foreground/40" />({o.reviews}) · Accountant
+              </p>
+            </div>
+          ))}
+        </div>
+      </div>
+      <FloatingPill icon={MapPin} className="-bottom-5 -left-3 sm:-left-8">
+        Top spot in the map pack
       </FloatingPill>
     </div>
   );
