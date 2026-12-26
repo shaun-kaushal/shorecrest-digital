@@ -26,7 +26,7 @@ export const BLOG_TAGS = [
   "Facebook Ads",
   "Website",
   "Conversions",
-  "Positioning",
+  "Sales",
   "Strategy",
 ] as const;
 export type BlogTag = (typeof BLOG_TAGS)[number];
@@ -2527,7 +2527,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "accounting-firm-offers",
-    tag: "Positioning",
+    tag: "Sales",
     title:
       "Free Consultations Aren't Enough: How Accounting Firms Should Build Offers That Get Leads",
     date: "November 27, 2026",
@@ -3804,7 +3804,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "sell-corporate-tax-services",
-    tag: "Positioning",
+    tag: "Sales",
     title: "Selling Corporate Tax? Fix Your Offer Before Your Marketing",
     date: "October 16, 2026",
     excerpt:
@@ -4259,7 +4259,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "selling-bookkeeping-services",
-    tag: "Positioning",
+    tag: "Sales",
     title: "How To Sell Bookkeeping Services",
     date: "September 4, 2026",
     excerpt:
@@ -4432,7 +4432,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "selling-tax-services",
-    tag: "Positioning",
+    tag: "Sales",
     title: "How To Sell Tax Services",
     date: "August 21, 2026",
     excerpt:
@@ -5036,7 +5036,7 @@ export const blogPosts: BlogPost[] = [
   },
   {
     slug: "how-to-get-bookkeeping-clients",
-    tag: "Strategy",
+    tag: "Sales",
     title: "How to Get Bookkeeping Clients (Without Relying on Referrals)",
     date: "June 26, 2026",
     excerpt:

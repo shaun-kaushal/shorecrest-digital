@@ -151,7 +151,7 @@ const base: PersonaData = {
       "Yes. We also work with CPA firms, Enrolled Agents, tax preparation firms, cross-border firms and tax resolution firms."
     ]
   ],
-  "hero": { kind: "steps", title: "How A Planning Lead Becomes A Client", steps: ["Video shows what owners overpay", "Prospect watches and opts in", "Lead is screened for fit", "Follow-up builds trust", "Planning consultation booked"] },
+  "hero": { kind: "lead", lead: {"initials": "RP", "name": "New lead: Raj P.", "source": "Watched your planning video", "channel": "form", "answers": [["Entity", "S corp"], ["Net profit", "$400K+"], ["Goal", "Lower next year's tax"]], "booked": "Qualified · planning call booked", "when": "Tuesday, 10:30 AM", "pill": "Screened before your calendar"} },
   "testimonial": danny,
   "steps": defaultSteps
 };

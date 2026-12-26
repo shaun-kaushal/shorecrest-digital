@@ -66,7 +66,7 @@ const BLOG_TOPIC_CASES: Record<BlogTag, CaseTo[]> = {
   "GEO (AI SEO)": ["/results/mybookly", "/results/hoang-dieu-cpa"],
   Website: ["/results/mybookly", "/results/streamline-accounting"],
   Conversions: ["/results/t-ledger-accounting", "/results/streamline-accounting"],
-  Positioning: ["/results/hoang-dieu-cpa", "/results/mybookly"],
+  Sales: ["/results/hoang-dieu-cpa", "/results/mybookly"],
   Strategy: ["/results/mybookly", "/results/t-ledger-accounting"],
 };
 

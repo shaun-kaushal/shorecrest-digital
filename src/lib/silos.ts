@@ -92,8 +92,8 @@ export const SILOS: Silo[] = [
     ],
   },
   {
-    id: "offers",
-    name: "Offers & Positioning",
+    id: "sales",
+    name: "Sales",
     hub: "selling-tax-services",
     supporting: [
       "sell-corporate-tax-services",
