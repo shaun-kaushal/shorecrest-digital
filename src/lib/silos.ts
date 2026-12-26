@@ -58,6 +58,7 @@ export const SILOS: Silo[] = [
     supporting: [
       "seo-keyword-research-accountants",
       "local-seo-accounting-firms",
+      "google-business-profile-for-accountants",
       "gbp-phone-calls",
       "review-gating-accounting-firms",
       "backlinks-for-accountants",
