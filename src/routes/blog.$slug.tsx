@@ -18,6 +18,7 @@ import {
 import { absUrl, faqJsonLd, pageHead } from "@/lib/seo";
 import { BlogRelatedLinks } from "@/components/related-links";
 import { siloLinks } from "@/lib/silos";
+import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import shaun from "@/assets/shaun-kaushal-avatar.webp";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -197,15 +198,35 @@ function Block({ block }: { block: BlogBlock }) {
   if (block.type === "image") {
     return (
       <figure className="mx-auto mt-6 mb-4 w-full max-w-sm overflow-hidden rounded-lg border border-cream-foreground/15 bg-white sm:float-right sm:mt-2 sm:ml-8 sm:w-[44%] sm:max-w-none">
-        <img
-          src={block.src}
-          alt={block.alt}
-          width={block.width}
-          height={block.height}
-          loading="lazy"
-          decoding="async"
-          className="h-auto w-full"
-        />
+        <Dialog>
+          <DialogTrigger asChild>
+            <button
+              type="button"
+              aria-label={`Enlarge image: ${block.alt}`}
+              className="block w-full cursor-zoom-in"
+            >
+              <img
+                src={block.src}
+                alt={block.alt}
+                width={block.width}
+                height={block.height}
+                loading="lazy"
+                decoding="async"
+                className="h-auto w-full"
+              />
+            </button>
+          </DialogTrigger>
+          <DialogContent className="max-h-[92vh] w-auto max-w-[95vw] overflow-auto border-0 bg-white p-2 sm:max-w-[min(95vw,1200px)]">
+            <DialogTitle className="sr-only">{block.alt}</DialogTitle>
+            <img
+              src={block.src}
+              alt={block.alt}
+              width={block.width}
+              height={block.height}
+              className="h-auto max-h-[85vh] w-full object-contain"
+            />
+          </DialogContent>
+        </Dialog>
       </figure>
     );
   }
