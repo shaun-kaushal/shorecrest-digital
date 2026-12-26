@@ -1,5 +1,5 @@
 import { createFileRoute, Link, notFound, redirect } from "@tanstack/react-router";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import {
   AUTHOR,
@@ -18,7 +18,6 @@ import {
 import { absUrl, faqJsonLd, pageHead } from "@/lib/seo";
 import { BlogRelatedLinks } from "@/components/related-links";
 import { siloLinks } from "@/lib/silos";
-import { Dialog, DialogContent, DialogTitle, DialogTrigger } from "@/components/ui/dialog";
 import shaun from "@/assets/shaun-kaushal-avatar.webp";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -183,6 +182,80 @@ function RichText({ text }: { text: string }) {
   return <>{parts}</>;
 }
 
+/** Article image that opens full size in an overlay when clicked. */
+function LightboxImage({
+  src,
+  alt,
+  width,
+  height,
+}: {
+  src: string;
+  alt: string;
+  width?: number;
+  height?: number;
+}) {
+  const [open, setOpen] = useState(false);
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    const prev = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = prev;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [open]);
+  return (
+    <>
+      <button
+        type="button"
+        onClick={() => setOpen(true)}
+        aria-label={`Enlarge image: ${alt}`}
+        className="block w-full cursor-zoom-in"
+      >
+        <img
+          src={src}
+          alt={alt}
+          width={width}
+          height={height}
+          loading="lazy"
+          decoding="async"
+          className="h-auto w-full"
+        />
+      </button>
+      {open && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={alt}
+          onClick={() => setOpen(false)}
+          className="fixed inset-0 z-[100] flex cursor-zoom-out items-center justify-center bg-black/80 p-4"
+        >
+          <div className="relative" onClick={(e) => e.stopPropagation()}>
+            <img
+              src={src}
+              alt={alt}
+              width={width}
+              height={height}
+              className="h-auto max-h-[88vh] w-auto max-w-[95vw] rounded-lg bg-white object-contain p-2 shadow-2xl"
+            />
+            <button
+              type="button"
+              onClick={() => setOpen(false)}
+              aria-label="Close image"
+              autoFocus
+              className="absolute -top-4 -right-4 grid h-9 w-9 cursor-pointer place-items-center rounded-full bg-navy-deep text-foreground shadow-lg hover:bg-navy"
+            >
+              <X className="h-5 w-5" />
+            </button>
+          </div>
+        </div>
+      )}
+    </>
+  );
+}
+
 function Block({ block }: { block: BlogBlock }) {
   if (block.type === "h2") {
     // clear-both stops a section from wrapping around an image floated earlier.
@@ -198,35 +271,7 @@ function Block({ block }: { block: BlogBlock }) {
   if (block.type === "image") {
     return (
       <figure className="mx-auto mt-6 mb-4 w-full max-w-sm overflow-hidden rounded-lg border border-cream-foreground/15 bg-white sm:float-right sm:mt-2 sm:ml-8 sm:w-[44%] sm:max-w-none">
-        <Dialog>
-          <DialogTrigger asChild>
-            <button
-              type="button"
-              aria-label={`Enlarge image: ${block.alt}`}
-              className="block w-full cursor-zoom-in"
-            >
-              <img
-                src={block.src}
-                alt={block.alt}
-                width={block.width}
-                height={block.height}
-                loading="lazy"
-                decoding="async"
-                className="h-auto w-full"
-              />
-            </button>
-          </DialogTrigger>
-          <DialogContent className="max-h-[92vh] w-auto max-w-[95vw] overflow-auto border-0 bg-white p-2 sm:max-w-[min(95vw,1200px)]">
-            <DialogTitle className="sr-only">{block.alt}</DialogTitle>
-            <img
-              src={block.src}
-              alt={block.alt}
-              width={block.width}
-              height={block.height}
-              className="h-auto max-h-[85vh] w-full object-contain"
-            />
-          </DialogContent>
-        </Dialog>
+        <LightboxImage src={block.src} alt={block.alt} width={block.width} height={block.height} />
       </figure>
     );
   }
