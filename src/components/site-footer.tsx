@@ -43,68 +43,69 @@ function FooterGroup({ title, links }: { title: string; links: [FooterTo, string
 export function SiteFooter() {
   return (
     <footer className="border-t border-border/60 bg-navy py-14">
-      <div className="mx-auto max-w-5xl px-6 text-center">
-        <img
-          src={logo}
-          alt="Shorecrest Digital"
-          width={199}
-          height={32}
-          loading="lazy"
-          decoding="async"
-          className="mx-auto h-8 w-auto"
-        />
-        <p className="mx-auto mt-6 max-w-3xl text-sm leading-relaxed text-muted-foreground">
-          Shorecrest Digital is a boutique growth agency for Enrolled Agents,
-          tax firms, CPA firms and accounting firms across the United States and
-          Canada, helping firm owners grow their book of business through client
-          acquisition strategies.
-        </p>
-        <nav
-          aria-label="Footer"
-          className="mt-10 grid gap-8 text-left text-sm sm:grid-cols-4"
-        >
-          <FooterGroup
-            title="Services"
-            links={[
-              ["/services/google-ads", "Google Ads"],
-              ["/services/facebook-ads", "Facebook Ads"],
-              ["/services/seo", "Google SEO"],
-              ["/services/geo", "GEO (AI SEO)"],
-            ]}
-          />
-          <FooterGroup
-            title="Industries"
-            links={[
-              ["/industries/cpa-firms", "CPA Firms & Partners"],
-              ["/industries/enrolled-agents", "Enrolled Agents"],
-              ["/industries/tax-preparation-firms", "Tax Preparation Firms"],
-              ["/industries/tax-resolution-firms", "Tax Resolution Firms"],
-              ["/industries/tax-planning-firms", "Tax Planning Firms"],
-              ["/industries/cross-border-firms", "Cross-Border Firms"],
-            ]}
-          />
-          <FooterGroup
-            title="Tax Services"
-            links={[
-              ["/tax-services/cra-irs-audit", "CRA/IRS Audit"],
-              ["/tax-services/corporate-tax", "Corporate Tax"],
-              ["/tax-services/backfile-taxes", "Backfile Taxes"],
-              ["/tax-services/rd-tax-credits", "R&D Tax Credits"],
-              ["/tax-services/real-estate-tax", "Real Estate Tax"],
-            ]}
-          />
-          <FooterGroup
-            title="Company"
-            links={[
-              ["/about", "About"],
-              ["/results", "Client Results"],
-              ["/blog", "Knowledge Base"],
-              ["/blueprint", "Custom Market Plan"],
-              ["/strategy", "Book a Strategy Call"],
-            ]}
-          />
-        </nav>
-        <div className="mt-10 flex flex-wrap items-center justify-center gap-3 text-xs text-muted-foreground">
+      <div className="mx-auto max-w-6xl px-6">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 text-sm lg:grid-cols-[1.6fr_repeat(4,1fr)]">
+          <div className="col-span-2 lg:col-span-1">
+            <img
+              src={logo}
+              alt="Shorecrest Digital"
+              width={199}
+              height={32}
+              loading="lazy"
+              decoding="async"
+              className="h-8 w-auto"
+            />
+            <p className="mt-5 max-w-sm leading-relaxed text-muted-foreground">
+              Shorecrest Digital is a boutique growth agency for Enrolled Agents,
+              tax firms, CPA firms and accounting firms across the United States and
+              Canada, helping firm owners grow their book of business through client
+              acquisition strategies.
+            </p>
+          </div>
+          <nav aria-label="Footer" className="contents">
+            <FooterGroup
+              title="Services"
+              links={[
+                ["/services/google-ads", "Google Ads"],
+                ["/services/facebook-ads", "Facebook Ads"],
+                ["/services/seo", "Google SEO"],
+                ["/services/geo", "GEO (AI SEO)"],
+              ]}
+            />
+            <FooterGroup
+              title="Industries"
+              links={[
+                ["/industries/cpa-firms", "CPA Firms & Partners"],
+                ["/industries/enrolled-agents", "Enrolled Agents"],
+                ["/industries/tax-preparation-firms", "Tax Preparation Firms"],
+                ["/industries/tax-resolution-firms", "Tax Resolution Firms"],
+                ["/industries/tax-planning-firms", "Tax Planning Firms"],
+                ["/industries/cross-border-firms", "Cross-Border Firms"],
+              ]}
+            />
+            <FooterGroup
+              title="Tax Services"
+              links={[
+                ["/tax-services/cra-irs-audit", "CRA/IRS Audit"],
+                ["/tax-services/corporate-tax", "Corporate Tax"],
+                ["/tax-services/backfile-taxes", "Backfile Taxes"],
+                ["/tax-services/rd-tax-credits", "R&D Tax Credits"],
+                ["/tax-services/real-estate-tax", "Real Estate Tax"],
+              ]}
+            />
+            <FooterGroup
+              title="Company"
+              links={[
+                ["/about", "About"],
+                ["/results", "Client Results"],
+                ["/blog", "Knowledge Base"],
+                ["/blueprint", "Custom Market Plan"],
+                ["/strategy", "Book a Strategy Call"],
+              ]}
+            />
+          </nav>
+        </div>
+        <div className="mt-12 flex flex-wrap items-center justify-center gap-3 border-t border-border/60 pt-6 text-xs text-muted-foreground">
           <span>Copyright {new Date().getFullYear()} © Shorecrest Digital</span>
           <span className="hidden sm:inline" aria-hidden="true">
             •
