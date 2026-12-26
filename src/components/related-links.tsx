@@ -1,5 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { blogPosts, type BlogPost, type BlogTag } from "@/lib/blog-posts";
+import { siloLinks } from "@/lib/silos";
 
 /**
  * Shared internal-link blocks: service pages -> case studies and other services,
@@ -21,19 +22,19 @@ export type CaseTo =
 
 export const SERVICES: Record<ServiceTo, { label: string; blurb: string }> = {
   "/services/google-ads": {
-    label: "Google Ads for Accounting Firms",
+    label: "Google Ads Agency for Accountants",
     blurb: "Get found by people already searching for an accountant.",
   },
   "/services/facebook-ads": {
-    label: "Facebook Ads for Accounting Firms",
+    label: "Facebook Ads Agency for Accountants",
     blurb: "Reach the right owners and fill your calendar with consultations.",
   },
   "/services/seo": {
-    label: "Google SEO for Accounting Firms",
+    label: "SEO Agency for Accountants",
     blurb: "Rank for the services you want to grow, without paying per click.",
   },
   "/services/geo": {
-    label: "GEO (AI SEO) for Accounting Firms",
+    label: "AI SEO Agency for Accountants",
     blurb: "Be the firm ChatGPT, Gemini and Perplexity recommend.",
   },
 };
@@ -57,40 +58,16 @@ export const CASES: Record<CaseTo, { label: string; blurb: string }> = {
   },
 };
 
-/** Which services and case studies fit each blog topic. */
-const BLOG_TOPIC_LINKS: Record<BlogTag, { services: ServiceTo[]; cases: CaseTo[] }> = {
-  "Google Ads": {
-    services: ["/services/google-ads", "/services/seo"],
-    cases: ["/results/streamline-accounting", "/results/hoang-dieu-cpa"],
-  },
-  "Facebook Ads": {
-    services: ["/services/facebook-ads", "/services/google-ads"],
-    cases: ["/results/t-ledger-accounting", "/results/mybookly"],
-  },
-  "SEO/AEO": {
-    services: ["/services/seo", "/services/geo"],
-    cases: ["/results/mybookly", "/results/hoang-dieu-cpa"],
-  },
-  "GEO (AI SEO)": {
-    services: ["/services/geo", "/services/seo"],
-    cases: ["/results/mybookly", "/results/hoang-dieu-cpa"],
-  },
-  Website: {
-    services: ["/services/seo", "/services/google-ads"],
-    cases: ["/results/mybookly", "/results/streamline-accounting"],
-  },
-  Conversions: {
-    services: ["/services/facebook-ads", "/services/google-ads"],
-    cases: ["/results/t-ledger-accounting", "/results/streamline-accounting"],
-  },
-  Positioning: {
-    services: ["/services/google-ads", "/services/seo"],
-    cases: ["/results/hoang-dieu-cpa", "/results/mybookly"],
-  },
-  Strategy: {
-    services: ["/services/google-ads", "/services/facebook-ads"],
-    cases: ["/results/mybookly", "/results/t-ledger-accounting"],
-  },
+/** Which case studies fit each blog topic (case studies are allowed in every silo). */
+const BLOG_TOPIC_CASES: Record<BlogTag, CaseTo[]> = {
+  "Google Ads": ["/results/streamline-accounting", "/results/hoang-dieu-cpa"],
+  "Facebook Ads": ["/results/t-ledger-accounting", "/results/mybookly"],
+  "SEO/AEO": ["/results/mybookly", "/results/hoang-dieu-cpa"],
+  "GEO (AI SEO)": ["/results/mybookly", "/results/hoang-dieu-cpa"],
+  Website: ["/results/mybookly", "/results/streamline-accounting"],
+  Conversions: ["/results/t-ledger-accounting", "/results/streamline-accounting"],
+  Positioning: ["/results/hoang-dieu-cpa", "/results/mybookly"],
+  Strategy: ["/results/mybookly", "/results/t-ledger-accounting"],
 };
 
 /** Which services and articles fit each case study. */
@@ -163,40 +140,58 @@ function PostLinks({ posts }: { posts: BlogPost[] }) {
   );
 }
 
-/** Up to `limit` other articles: same topic first, then the newest of the rest. */
-export function relatedPosts(post: BlogPost, limit = 3): BlogPost[] {
-  const others = blogPosts.filter((p) => p.slug !== post.slug);
-  const same = others.filter((p) => p.tag === post.tag);
-  const rest = others.filter((p) => p.tag !== post.tag);
-  return [...same, ...rest].slice(0, limit);
+function postsBySlug(slugs: string[]): BlogPost[] {
+  return slugs
+    .map((slug) => blogPosts.find((p) => p.slug === slug))
+    .filter((p): p is BlogPost => Boolean(p));
 }
 
-/** "Keep exploring" panel at the end of a blog post. */
+const PANEL_HEADING = "font-sans text-sm font-bold tracking-[0.14em] uppercase";
+
+/**
+ * "Keep exploring" panel at the end of a blog post. Links follow the silo rules in
+ * src/lib/silos.ts: a hub links to its pillar and every supporting article; a
+ * supporting article links to its hub and its two neighbours in the circle.
+ */
 export function BlogRelatedLinks({ post }: { post: BlogPost }) {
-  const links = BLOG_TOPIC_LINKS[post.tag];
+  const links = siloLinks(post.slug);
+  const cases = BLOG_TOPIC_CASES[post.tag];
+  const hub = links?.hub ? postsBySlug([links.hub]) : [];
+  // Supporting articles show their circle neighbours as the prev / next links
+  // under this panel, so only the hub lists articles here.
+  const posts = links?.isHub ? postsBySlug(links.posts) : [];
   return (
     <section
-      aria-label="Related services, results and articles"
+      aria-label="Related guides, results and articles"
       className="mt-12 grid gap-8 border-t border-cream-foreground/15 pt-8 md:grid-cols-3"
     >
+      {links?.pillar ? (
+        <div>
+          <h2 className={PANEL_HEADING}>Work with us</h2>
+          <ul className="mt-4 space-y-3">
+            <li>
+              <Link to={links.pillar.to as any} className={LINK_CLASS}>
+                {links.pillar.label}
+              </Link>
+            </li>
+          </ul>
+        </div>
+      ) : hub.length ? (
+        <div>
+          <h2 className={PANEL_HEADING}>The complete guide</h2>
+          <PostLinks posts={hub} />
+        </div>
+      ) : null}
       <div>
-        <h2 className="font-sans text-sm font-bold tracking-[0.14em] uppercase">
-          Related services
-        </h2>
-        <ServiceLinks services={links.services} />
+        <h2 className={PANEL_HEADING}>Client results</h2>
+        <CaseLinks cases={cases} />
       </div>
-      <div>
-        <h2 className="font-sans text-sm font-bold tracking-[0.14em] uppercase">
-          Client results
-        </h2>
-        <CaseLinks cases={links.cases} />
-      </div>
-      <div>
-        <h2 className="font-sans text-sm font-bold tracking-[0.14em] uppercase">
-          More articles
-        </h2>
-        <PostLinks posts={relatedPosts(post)} />
-      </div>
+      {posts.length > 0 && (
+        <div>
+          <h2 className={PANEL_HEADING}>Go deeper</h2>
+          <PostLinks posts={posts} />
+        </div>
+      )}
     </section>
   );
 }
@@ -239,10 +234,13 @@ export function ServiceRelatedLinks({
   current,
   cases,
   title = "Results From Firms We Work With",
+  hideOtherServices = false,
 }: {
   current: ServiceTo;
   cases: CaseTo[];
   title?: string;
+  /** Silo pages: skip the "Also see" links to the other services. */
+  hideOtherServices?: boolean;
 }) {
   const otherServices = (Object.keys(SERVICES) as ServiceTo[]).filter(
     (s) => s !== current,
@@ -266,17 +264,19 @@ export function ServiceRelatedLinks({
             </li>
           ))}
         </ul>
-        <p className="mt-10 text-center text-sm text-muted-foreground">
-          Also see:{" "}
-          {otherServices.map((to, i) => (
-            <span key={to}>
-              {i > 0 && " · "}
-              <Link to={to} className="text-gold hover:underline">
-                {SERVICES[to].label.replace(" for Accounting Firms", "")}
-              </Link>
-            </span>
-          ))}
-        </p>
+        {!hideOtherServices && (
+          <p className="mt-10 text-center text-sm text-muted-foreground">
+            Also see:{" "}
+            {otherServices.map((to, i) => (
+              <span key={to}>
+                {i > 0 && " · "}
+                <Link to={to} className="text-gold hover:underline">
+                  {SERVICES[to].label.replace(" for Accountants", "")}
+                </Link>
+              </span>
+            ))}
+          </p>
+        )}
       </div>
     </section>
   );

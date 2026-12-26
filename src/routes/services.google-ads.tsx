@@ -142,6 +142,14 @@ const callIncludes = [
 
 const faqs: [string, string][] = [
   [
+    "What does a Google Ads agency for accountants do?",
+    "We research the searches your ideal clients make, build the offer and landing pages, write the ads, set up call and form tracking, screen the leads and manage the account every week. You get booked consultations with business owners who need your services, without running the account yourself.",
+  ],
+  [
+    "Why hire a Google Ads agency that specializes in accountants?",
+    "A general agency learns your industry on your budget. We specialize in accounting, bookkeeping and tax firms, so we already know which searches turn into paying clients, which ones bring in price shoppers, and what Google allows in financial services ads.",
+  ],
+  [
     "How much should my firm spend on Google Ads?",
     "It depends on your market, the services you want to grow and how many new clients you can take on. We’d rather start with a budget you can keep up for at least 90 days than spend big for one month. On the strategy call, we’ll show you what clicks actually cost for the keywords that matter to your firm.",
   ],
@@ -174,15 +182,15 @@ const faqs: [string, string][] = [
 export const Route = createFileRoute("/services/google-ads")({
   head: () =>
     pageHead({
-      title: "Google Ads for Accounting Firms | Shorecrest Digital",
+      title: "Google Ads Agency for Accountants | Shorecrest Digital",
       description:
-        "Google Search, Local Service Ads and Google Business Profile campaigns for tax, CPA and accounting firms that bring in pre-qualified clients.",
+        "Shorecrest is a Google Ads agency for accountants. We build and manage Search, Local Service Ads and Business Profile campaigns that bring tax, CPA and accounting firms pre-qualified clients.",
       path: "/services/google-ads",
       jsonLd: [
         serviceJsonLd({
-          name: "Google Ads for Accounting Firms",
+          name: "Google Ads Agency for Accountants",
           serviceType: "Google Ads management",
-          description: "Google Search, Local Service Ads and Google Business Profile campaigns for tax, CPA and accounting firms that bring in pre-qualified clients.",
+          description: "Shorecrest is a Google Ads agency for accountants. We build and manage Search, Local Service Ads and Business Profile campaigns that bring tax, CPA and accounting firms pre-qualified clients.",
           path: "/services/google-ads",
         }),
         breadcrumbJsonLd([
@@ -198,9 +206,9 @@ function GoogleAdsPage() {
   return (
     <main>
       <ServiceHero
-        eyebrow="Google Ads For Accounting Firms"
-        title="Appear when business owners know they need an accountant"
-        lede="We build and manage Google Search, Local Service Ads and Google Business Profile campaigns for Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada. You show up when business owners search for help with the IRS, the CRA, corporate tax or bookkeeping, not when price shoppers do."
+        eyebrow="Google Ads Agency For Accountants"
+        title="The Google Ads agency for accountants who want clients, not clicks"
+        lede="We're a Google Ads agency for accountants. We build and manage Google Search, Local Service Ads and Google Business Profile campaigns for Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada. You show up when business owners search for help with the IRS, the CRA, corporate tax or bookkeeping, not when price shoppers do."
         badges={["Google Search Ads", "Local Service Ads", "Google Business Profile"]}
         visual={<LeadFeedMockup />}
       />
@@ -255,7 +263,7 @@ function GoogleAdsPage() {
         </div>
       </Transparency>
       <WhyShorecrest
-        title="Why Shorecrest For Google Ads?"
+        title="Why Accountants Choose Shorecrest As Their Google Ads Agency"
         intro="We don’t try to outbid everyone. We find the searches worth winning, build an offer worth choosing and track every lead back to the keyword."
         items={whyUs}
         testimonial={{
@@ -270,15 +278,12 @@ function GoogleAdsPage() {
         }}
       />
       <TaxServices title="Google Ads Work For The Services You Want More Of" />
-      <ServiceRelatedLinks current="/services/google-ads" cases={["/results/streamline-accounting", "/results/hoang-dieu-cpa", "/results/mybookly"]} />
+      <ServiceRelatedLinks current="/services/google-ads" cases={["/results/streamline-accounting", "/results/hoang-dieu-cpa", "/results/mybookly"]} hideOtherServices />
       <RelatedArticles
-        title="Google Ads Guides For Accounting Firms"
-        intro="Practical reads on running Google Ads that bring in the right clients."
-        slugs={[
-          "ppc-for-accountants",
-          "google-local-services-ads-accounting-firms",
-          "facebook-ads-vs-google-ads-vs-seo",
-        ]}
+        title="Running Google Ads Yourself?"
+        intro="Our complete guide covers the keywords, offers, budgets and tracking we use for accounting firms."
+        slugs={["google-ads-for-accountants"]}
+        showMoreLink={false}
       />
       <BookCall
         title="See What Google Ads Could Do For Your Firm"

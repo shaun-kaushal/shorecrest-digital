@@ -140,6 +140,14 @@ const callIncludes = [
 
 const faqs: [string, string][] = [
   [
+    "What does an AI SEO agency for accountants do?",
+    "We audit which AI tools mention your firm today, pick the specialty they should know you for, build pages that answer the questions clients ask AI, earn mentions on trusted sites and track what ChatGPT, Gemini, Claude and Google’s AI Overviews say about you every month.",
+  ],
+  [
+    "Why hire an AI SEO agency that specializes in accountants?",
+    "AI tools recommend firms they can clearly match to a question. We specialize in accounting, bookkeeping and tax firms, so we know the questions business owners ask AI and how to make your firm the clear answer.",
+  ],
+  [
     "What is GEO?",
     "GEO (generative engine optimization), often called AI SEO, gets your firm cited and recommended by AI tools like ChatGPT, Gemini, Perplexity and Google’s AI Overviews when someone asks which accountant to call.",
   ],
@@ -168,15 +176,15 @@ const faqs: [string, string][] = [
 export const Route = createFileRoute("/services/geo")({
   head: () =>
     pageHead({
-      title: "GEO (AI SEO) for Accounting Firms | Shorecrest Digital",
+      title: "AI SEO Agency for Accountants | Shorecrest Digital",
       description:
-        "Get your firm recommended by ChatGPT, Gemini, Perplexity and Google’s AI Overviews. GEO (AI SEO) for Enrolled Agents, tax, CPA and accounting firms.",
+        "Shorecrest is an AI SEO agency for accountants. We get Enrolled Agents, tax, CPA and accounting firms recommended by ChatGPT, Gemini, Claude and Google’s AI Overviews.",
       path: "/services/geo",
       jsonLd: [
         serviceJsonLd({
-          name: "GEO (AI SEO) for Accounting Firms",
+          name: "AI SEO Agency for Accountants",
           serviceType: "Generative engine optimization",
-          description: "Get your firm recommended by ChatGPT, Gemini, Perplexity and Google’s AI Overviews. GEO (AI SEO) for Enrolled Agents, tax, CPA and accounting firms.",
+          description: "Shorecrest is an AI SEO agency for accountants. We get Enrolled Agents, tax, CPA and accounting firms recommended by ChatGPT, Gemini, Claude and Google’s AI Overviews.",
           path: "/services/geo",
         }),
         breadcrumbJsonLd([
@@ -192,9 +200,9 @@ function GeoPage() {
   return (
     <main>
       <ServiceHero
-        eyebrow="GEO (AI SEO) For Accounting Firms"
-        title="Get Recommended When Clients Ask AI Who To Call"
-        lede="More business owners now ask ChatGPT, Gemini and Perplexity which accountant to hire, and many never click through to a website. We help Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada become the firm AI tools name first."
+        eyebrow="AI SEO Agency For Accountants"
+        title="The AI SEO Agency For Accountants Who Want AI To Recommend Them"
+        lede="We’re an AI SEO agency for accountants. More business owners now ask ChatGPT, Gemini and Perplexity which accountant to hire, and many never click through to a website. We help Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada become the firm AI tools name first."
         badges={["ChatGPT & Gemini", "Perplexity", "Google AI Overviews"]}
         visual={<AiAnswerMockup />}
       />
@@ -241,7 +249,7 @@ function GeoPage() {
         />
       </Transparency>
       <WhyShorecrest
-        title="Why Shorecrest For AI Search?"
+        title="Why Accountants Choose Shorecrest As Their AI SEO Agency"
         intro="We don’t chase every new tool. We make your firm the obvious answer for the clients you want most, wherever they ask."
         items={whyUs}
         testimonial={{
@@ -257,15 +265,12 @@ function GeoPage() {
         }}
       />
       <TaxServices title="GEO Works For The Services You Want More Of" />
-      <ServiceRelatedLinks current="/services/geo" cases={["/results/mybookly", "/results/hoang-dieu-cpa", "/results/streamline-accounting"]} />
+      <ServiceRelatedLinks current="/services/geo" cases={["/results/mybookly", "/results/hoang-dieu-cpa", "/results/streamline-accounting"]} hideOtherServices />
       <RelatedArticles
-        title="AI Search Guides For Accounting Firms"
-        intro="Practical reads on showing up when business owners ask AI who to call."
-        slugs={[
-          "chatgpt-business-profile-accounting-firms",
-          "facebook-ads-vs-google-ads-vs-seo",
-          "gbp-phone-calls",
-        ]}
+        title="Want To Do It Yourself?"
+        intro="Our ChatGPT SEO guide covers how AI tools pick firms and what to fix first."
+        slugs={["chatgpt-seo-for-accountants"]}
+        showMoreLink={false}
       />
       <BookCall
         title="See What AI Says About Your Firm"
