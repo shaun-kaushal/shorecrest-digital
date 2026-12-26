@@ -57,7 +57,7 @@ function StrategyCallPage() {
     // the full form needs (taller on phones, where text wraps); the script is
     // still free to grow it, e.g. when validation messages appear.
     const IFRAME_ID = "inline-IzL86lDaqnrCCpB7ZGhO";
-    const minTarget = () => (window.innerWidth < 640 ? 860 : 780);
+    const minTarget = () => (window.innerWidth < 640 ? 1000 : 920);
     const enforce = () => {
       const iframe = document.getElementById(
         IFRAME_ID,
@@ -156,7 +156,7 @@ function StrategyCallPage() {
               className="relative block w-full"
               scrolling="no"
               style={{
-                height: 780,
+                height: 920,
                 border: "none",
                 borderRadius: 4,
                 background: "transparent",
@@ -170,7 +170,7 @@ function StrategyCallPage() {
               data-deactivation-type="neverDeactivate"
               data-deactivation-value=""
               data-form-name="3. Website Lead Form"
-              data-height="780"
+              data-height="920"
               data-layout-iframe-id="inline-IzL86lDaqnrCCpB7ZGhO"
               data-form-id="IzL86lDaqnrCCpB7ZGhO"
               data-cookie-consent="true"
