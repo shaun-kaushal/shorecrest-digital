@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead, organizationJsonLd } from "@/lib/seo";
 import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
 import { WistiaVideo } from "@/components/wistia-video";
+import { RelatedArticles } from "@/components/related-articles";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -612,6 +613,13 @@ function Home() {
           </figure>
         </div>
       </section>
+      {/* Client Acquisition silo: the home page links to its hub article only */}
+      <RelatedArticles
+        title="New To Marketing Your Firm?"
+        intro="Start with our playbook on what actually brings in clients, from picking a niche to following up fast."
+        slugs={["marketing-for-accounting-firms"]}
+        showMoreLink={false}
+      />
     </main>
   );
 }

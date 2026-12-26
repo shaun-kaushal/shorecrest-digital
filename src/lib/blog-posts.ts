@@ -72,9 +72,18 @@ export function getToc(post: BlogPost) {
 /** Inline links in article text use markdown syntax: [anchor text](/path). */
 export const INLINE_LINK = /\[([^\]]+)\]\(([^)\s]+)\)/g;
 
-/** Article text with link markup removed, for word counts and schema. */
+/** Bold text in articles uses markdown syntax: **bold**. */
+export const INLINE_BOLD = /\*\*([^*]+)\*\*/g;
+
+/**
+ * External links can be marked nofollow by prefixing the URL:
+ * [Tool](nofollow:https://example.com).
+ */
+export const NOFOLLOW_PREFIX = "nofollow:";
+
+/** Article text with link and bold markup removed, for word counts and schema. */
 export function stripLinks(text: string) {
-  return text.replace(INLINE_LINK, "$1");
+  return text.replace(INLINE_LINK, "$1").replace(INLINE_BOLD, "$1");
 }
 
 /** Rough reading time at ~230 words per minute. */
@@ -120,7 +129,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "One note up front. Our [Facebook](/blog/facebook-ads-for-accountants) and [Google Ads](/blog/google-ads-for-accountants) guides are built on our own account data. This one isn't yet, because the platform is new and OpenAI hasn't published performance benchmarks. Everything here comes from OpenAI's own documentation and published reports, and we'll update it as real numbers come in. The rules also change often, so check OpenAI's current policies before you launch.",
+        text: "One note up front. Our Facebook and [Google Ads](/blog/google-ads-for-accountants) guides are built on our own account data. This one isn't yet, because the platform is new and OpenAI hasn't published performance benchmarks. Everything here comes from OpenAI's own documentation and published reports, and we'll update it as real numbers come in. The rules also change often, so check OpenAI's current policies before you launch.",
       },
       {
         type: "h2",
@@ -223,7 +232,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "That third row matters. In our [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing) guide, we recommend leading with catch-up filing rather than debt. The same applies here, but more strictly. Advertise the filing service, not debt relief.",
+        text: "That third row matters. In our Facebook ads for overdue tax filing guide, we recommend leading with catch-up filing rather than debt. The same applies here, but more strictly. Advertise the filing service, not debt relief.",
       },
       {
         type: "p",
@@ -328,7 +337,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Notice there's no \"guaranteed\", no \"settle your tax debt\" and no claim about the reader's money. Avoid prices you can't stand behind too. OpenAI's policy calls out unfounded claims about pricing. For more on writing compliant ad copy for regulated topics, see our guide to [Meta ads compliance](/blog/meta-ads-compliance-accounting-firms). Most of the same principles apply.",
+        text: "Notice there's no \"guaranteed\", no \"settle your tax debt\" and no claim about the reader's money. Avoid prices you can't stand behind too. OpenAI's policy calls out unfounded claims about pricing. For more on writing compliant ad copy for regulated topics, see our guide to Meta ads compliance. Most of the same principles apply.",
       },
       {
         type: "h2",
@@ -480,7 +489,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you get a lot of clicks but few leads, your page is probably talking only to people ready to book today. We explain how to reach the rest in [your accounting website only talks to the 5% ready to buy](/blog/accounting-website-conversion).",
+        text: "If you get a lot of clicks but few leads, your page is probably talking only to people ready to book today. We explain how to reach the rest in your accounting website only talks to the 5% ready to buy.",
       },
       {
         type: "h2",
@@ -529,7 +538,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Ads aren't the only way to appear in ChatGPT. Its answers often recommend firms based on what it finds across the web: your Google Business Profile, reviews, website and mentions on other sites. OpenAI also lets businesses claim a profile. We walk through it in [how to claim your ChatGPT business profile](/blog/chatgpt-business-profile-accounting-firms), and our [complete guide to SEO for accountants](/blog/seo-for-accountants) covers the rest. Do the free work first. It helps your ads too.",
+        text: "Ads aren't the only way to appear in ChatGPT. Its answers often recommend firms based on what it finds across the web: your Google Business Profile, reviews, website and mentions on other sites. OpenAI also lets businesses claim a profile. We walk through it in how to claim your ChatGPT business profile, and our complete guide to SEO for accountants covers the rest. Do the free work first. It helps your ads too.",
       },
       {
         type: "h2",
@@ -603,7 +612,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Getting into those answers is what people now call GEO, generative engine optimization, or ChatGPT SEO. This guide covers what it is, how ChatGPT picks which businesses to mention, and the practical steps an accounting firm can take: technical setup, content, reviews, mentions and tracking. If you're new to SEO in general, start with our [complete guide to SEO for accountants](/blog/seo-for-accountants), because GEO builds on it.",
+        text: "Getting into those answers is what people now call GEO, generative engine optimization, or ChatGPT SEO. This guide covers what it is, how ChatGPT picks which businesses to mention, and the practical steps an accounting firm can take: technical setup, content, reviews, mentions and tracking. If you're new to SEO in general, start with our complete guide to SEO for accountants, because GEO builds on it.",
       },
       {
         type: "h2",
@@ -667,7 +676,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If your site needs work, our guide to [designing an accounting website for SEO](/blog/accounting-website-design-seo) covers structure, speed and schema.",
+        text: "If your site needs work, our guide to designing an accounting website for SEO covers structure, speed and schema.",
       },
       {
         type: "h2",
@@ -716,7 +725,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Never filter who you ask for reviews based on whether they're happy. That's review gating, and it breaks Google's rules. Our [local SEO guide for accounting firms](/blog/local-seo-accounting-firms) covers the full process.",
+        text: "Never filter who you ask for reviews based on whether they're happy. That's review gating, and it breaks Google's rules. Our local SEO guide for accounting firms covers the full process.",
       },
       {
         type: "h2",
@@ -751,7 +760,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "On that last one, be careful. Answer helpfully, say who you are, and follow each community's rules. Fake accounts and self-promotion get spotted fast, and they can hurt your reputation. Our guide to [earning backlinks as an accountant](/blog/backlinks-for-accountants) covers more ways to get your firm mentioned the right way.",
+        text: "On that last one, be careful. Answer helpfully, say who you are, and follow each community's rules. Fake accounts and self-promotion get spotted fast, and they can hurt your reputation. Our guide to earning backlinks as an accountant covers more ways to get your firm mentioned the right way.",
       },
       {
         type: "h2",
@@ -822,7 +831,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "ChatGPT now shows ads below some answers. That's a different channel, with its own rules, and OpenAI restricts financial services ads. We cover it in our [guide to ChatGPT ads for accountants](/blog/chatgpt-ads-for-accountants). Our advice: do the free work in this guide first. It makes any ads you run later work better, because the firm behind the ad looks more trustworthy.",
+        text: "ChatGPT now shows ads below some answers. That's a different channel, with its own rules, and OpenAI restricts financial services ads. We cover it in our guide to ChatGPT ads for accountants. Our advice: do the free work in this guide first. It makes any ads you run later work better, because the firm behind the ad looks more trustworthy.",
       },
       {
         type: "h2",
@@ -904,7 +913,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Yes, and the reason being is simple. On Google, people are already looking for you. Nobody types \"corporate tax accountant\" for fun. Compare that to Facebook, where you're interrupting people who weren't thinking about taxes. Both can work, and we cover the other side in our [guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants), but Google is usually where we start a firm.",
+        text: "Yes, and the reason being is simple. On Google, people are already looking for you. Nobody types \"corporate tax accountant\" for fun. Compare that to Facebook, where you're interrupting people who weren't thinking about taxes. Both can work, and we cover the other side in our guide to Facebook ads for accountants, but Google is usually where we start a firm.",
       },
       {
         type: "p",
@@ -2153,7 +2162,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The catch is time. Expect 3 to 6 months before you see real movement in the local results, and 6 to 12 months for competitive website rankings. If you need clients next month, run ads while SEO builds. We compare the options in [Facebook ads vs. Google Ads vs. SEO](/blog/facebook-ads-vs-google-ads-vs-seo).",
+        text: "The catch is time. Expect 3 to 6 months before you see real movement in the local results, and 6 to 12 months for competitive website rankings. If you need clients next month, run ads while SEO builds. We compare the options in Facebook ads vs. Google Ads vs. SEO.",
       },
       {
         type: "h2",
@@ -2326,7 +2335,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "That last point matters more than most firms think. Only a small share of visitors are ready to book today. We explain how to talk to the rest in [your accounting website only talks to the 5% ready to buy](/blog/accounting-website-conversion). We cover the full build, from structure to speed, in our guide to designing an accounting website for SEO.",
+        text: "That last point matters more than most firms think. Only a small share of visitors are ready to book today. We explain how to talk to the rest in your accounting website only talks to the 5% ready to buy. We cover the full build, from structure to speed, in our guide to designing an accounting website for SEO.",
       },
       {
         type: "h2",
@@ -2384,7 +2393,7 @@ export const blogPosts: BlogPost[] = [
           "Make sure your service pages state plainly what you do, who for and where. AI tools quote clear sentences.",
           "Add an FAQ to each service page.",
           "Keep your details consistent on directories that AI tools read, like your Google, Bing and Apple Maps listings.",
-          "Claim your firm's profiles where you can. We explain one in [how to claim your ChatGPT business profile](/blog/chatgpt-business-profile-accounting-firms).",
+          "Claim your firm's profiles where you can. We explain one in how to claim your ChatGPT business profile.",
         ],
       },
       {
@@ -4231,7 +4240,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "Where This Fits in Your Local Marketing" },
       {
         type: "p",
-        text: "A strong Google Business Profile helps you show up in the map results, but it works best alongside a website that ranks for your services and ads that capture people ready to book. If you want help with that, see our [Google SEO service](/services/seo) and [Google Ads service](/services/google-ads).",
+        text: "A strong Google Business Profile helps you show up in the map results, but it works best alongside a website that ranks for your services and ads that capture people ready to book. If you want help with that, see our Google SEO service and Google Ads service.",
       },
       { type: "h2", text: "Final Thought" },
       {
@@ -4407,7 +4416,7 @@ export const blogPosts: BlogPost[] = [
       { type: "h2", text: "Where the Right Clients Come From" },
       {
         type: "p",
-        text: "Positioning only helps if the right people see it. For most bookkeeping firms that means two channels working together: Google Ads aimed at people already searching for help, and a website that speaks directly to your niche. If you want the full channel breakdown, read [how to get bookkeeping clients](/blog/how-to-get-bookkeeping-clients). If you want a team to run the ads for you, see our [Google Ads for accounting firms](/services/google-ads) service.",
+        text: "Positioning only helps if the right people see it. For most bookkeeping firms that means two channels working together: Google Ads aimed at people already searching for help, and a website that speaks directly to your niche. If you want the full channel breakdown, read [how to get bookkeeping clients](/blog/how-to-get-bookkeeping-clients). If you want a team to run the ads for you, see our Google Ads for accounting firms service.",
       },
       { type: "h2", text: "Final Thought" },
       {
@@ -4644,6 +4653,7 @@ export const blogPosts: BlogPost[] = [
     date: "August 7, 2026",
     excerpt:
       "Before hiring a marketing agency for your accounting firm, here are a few questions you should keep in your back pocket the next time you're having a conversation with one.",
+    metaTitle: "Questions to Ask Before Hiring a Marketing Agency (for Accountants)",
     metaDescription: "Questions to ask before you hire a marketing agency for your accounting firm, so you can spot real expertise and avoid wasted spend.",
     image: firmAgency,
     imageAlt: "Accountants: before hiring a marketing agency",
@@ -5806,7 +5816,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Keep the words \"debt\", \"garnishment\" and \"guarantee\" out of your ads. You can talk about tax debt on your website and in this kind of article. In the ad itself, talk about filing, letters and catching up. We go through the full list of rules, and how to keep your account in good standing, in our guide to [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms).",
+        text: "Keep the words \"debt\", \"garnishment\" and \"guarantee\" out of your ads. You can talk about tax debt on your website and in this kind of article. In the ad itself, talk about filing, letters and catching up. We go through the full list of rules, and how to keep your account in good standing, in our guide to Meta ads compliance for accounting firms.",
       },
       {
         type: "h2",
@@ -5851,7 +5861,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're getting plenty of leads but too many are a poor fit, that's a lead quality problem, and there are a few ways to fix it. We cover them in [how to improve Facebook lead quality](/blog/improve-facebook-lead-quality).",
+        text: "If you're getting plenty of leads but too many are a poor fit, that's a lead quality problem, and there are a few ways to fix it. We cover them in how to improve Facebook lead quality.",
       },
       {
         type: "h2",
@@ -6034,7 +6044,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You can still be specific. Specific about the process (\"we pull your records and file what's missing\"), the price (\"flat fee per year filed\") and the timeline (\"your plan in 7 days\"). Specific process beats vague promises, and it converts better too. You can see how we apply this to one of the most sensitive offers in [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing).",
+        text: "You can still be specific. Specific about the process (\"we pull your records and file what's missing\"), the price (\"flat fee per year filed\") and the timeline (\"your plan in 7 days\"). Specific process beats vague promises, and it converts better too. You can see how we apply this to one of the most sensitive offers in Facebook ads for overdue tax filing.",
       },
       {
         type: "h2",
@@ -6087,7 +6097,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "The fastest way to keep those rankings healthy is to write like a real person, not an ad. Show your face, use plain language, and match the ad to what people find after they click. It also helps to make it clear who the ad is for, so the wrong people don't click and bounce. That's also one of the easiest ways to [improve your lead quality](/blog/improve-facebook-lead-quality).",
+        text: "The fastest way to keep those rankings healthy is to write like a real person, not an ad. Show your face, use plain language, and match the ad to what people find after they click. It also helps to make it clear who the ad is for, so the wrong people don't click and bounce. That's also one of the easiest ways to improve your lead quality.",
       },
       {
         type: "h2",
@@ -6120,7 +6130,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "And remember that compliance is only the first step. A compliant ad that brings in leads you can't close is still losing money. If that's where you're stuck, read [why Facebook leads don't turn into clients](/blog/facebook-leads-not-converting).",
+        text: "And remember that compliance is only the first step. A compliant ad that brings in leads you can't close is still losing money. If that's where you're stuck, read why Facebook leads don't turn into clients.",
       },
       {
         type: "faq",
@@ -6340,7 +6350,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Landing pages also make it easier to add a short video, which helps a lot for services that need explaining. More on that in our guide to [Facebook ad creative for accounting firms](/blog/facebook-ad-creative-accounting-firms).",
+        text: "Landing pages also make it easier to add a short video, which helps a lot for services that need explaining. More on that in our guide to Facebook ad creative for accounting firms.",
       },
       {
         type: "h2",
@@ -6352,7 +6362,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "This matters even more under the Special Ad Category, where you can't narrow the audience with settings. Be specific about who it's for, and do it without implying anything about the reader's money. If you're not sure where that line is, read our guide to [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms).",
+        text: "This matters even more under the Special Ad Category, where you can't narrow the audience with settings. Be specific about who it's for, and do it without implying anything about the reader's money. If you're not sure where that line is, read our guide to Meta ads compliance for accounting firms.",
       },
       {
         type: "h2",
@@ -6388,7 +6398,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you sell catch-up filing, you can see how these pieces fit together in our breakdown of [Facebook ads for overdue tax filing](/blog/facebook-ads-overdue-tax-filing).",
+        text: "If you sell catch-up filing, you can see how these pieces fit together in our breakdown of Facebook ads for overdue tax filing.",
       },
       {
         type: "faq",
@@ -6594,11 +6604,11 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Keep the promise consistent from the ad to the landing page to the call. And keep it honest. Over-promising in the ad doesn't just risk your ad account (see [Meta ads compliance for accounting firms](/blog/meta-ads-compliance-accounting-firms)), it sets up a call you can't close.",
+        text: "Keep the promise consistent from the ad to the landing page to the call. And keep it honest. Over-promising in the ad doesn't just risk your ad account (see Meta ads compliance for accounting firms), it sets up a call you can't close.",
       },
       {
         type: "p",
-        text: "The same goes for creative. Ads that show a real person from your firm, talking plainly, attract people who already trust you a little before the call. More on that in our guide to [Facebook ad creative for accounting firms](/blog/facebook-ad-creative-accounting-firms).",
+        text: "The same goes for creative. Ads that show a real person from your firm, talking plainly, attract people who already trust you a little before the call. More on that in our guide to Facebook ad creative for accounting firms.",
       },
       {
         type: "h2",
@@ -6848,7 +6858,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Keep it plain and real. Over-polished stock photos and AI graphics tend to get scrolled past, and they don't build trust. And make it clear who the ad is for, so the wrong people skip it. That's one of the cheapest ways to [improve your lead quality](/blog/improve-facebook-lead-quality).",
+        text: "Keep it plain and real. Over-polished stock photos and AI graphics tend to get scrolled past, and they don't build trust. And make it clear who the ad is for, so the wrong people skip it. That's one of the cheapest ways to improve your lead quality.",
       },
       {
         type: "h2",
@@ -6865,7 +6875,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "And remember that good creative brings people to the call, but it doesn't sign them. If people are booking and not becoming clients, read [why Facebook leads don't turn into clients](/blog/facebook-leads-not-converting).",
+        text: "And remember that good creative brings people to the call, but it doesn't sign them. If people are booking and not becoming clients, read why Facebook leads don't turn into clients.",
       },
       {
         type: "faq",
@@ -7056,7 +7066,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Use the exact same name, address and phone number on all of them. Getting listed on associations and local groups also earns you links, which help your website too. We cover more of those in [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+        text: "Use the exact same name, address and phone number on all of them. Getting listed on associations and local groups also earns you links, which help your website too. We cover more of those in how accountants can earn backlinks.",
       },
       {
         type: "h2",
@@ -7078,7 +7088,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "We go deeper into page structure and speed in [how to design an accounting website for SEO](/blog/accounting-website-design-seo).",
+        text: "We go deeper into page structure and speed in how to design an accounting website for SEO.",
       },
       {
         type: "h2",
@@ -7090,7 +7100,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you don't have time to write posts every week, AI can help draft them, as long as you check them before they go live. We show how in [how accountants can use Claude for SEO](/blog/claude-seo-accounting-firms).",
+        text: "If you don't have time to write posts every week, AI can help draft them, as long as you check them before they go live. We show how in how accountants can use Claude for SEO.",
       },
       {
         type: "h2",
@@ -7300,7 +7310,7 @@ export const blogPosts: BlogPost[] = [
           ],
           [
             "Tools and resources.",
-            "A simple calculator, deadline calendar or checklist can attract links from people who want to share it. We cover ideas in [website tools that bring in leads](/blog/accounting-website-tools).",
+            "A simple calculator, deadline calendar or checklist can attract links from people who want to share it. We cover ideas in website tools that bring in leads.",
           ],
           [
             "Original data.",
@@ -7318,7 +7328,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Business listings (also called citations) matter too, especially for local results. Make sure your name, address and phone number are identical everywhere. We cover the full list in [local SEO for accounting firms](/blog/local-seo-accounting-firms).",
+        text: "Business listings (also called citations) matter too, especially for local results. Make sure your name, address and phone number are identical everywhere. We cover the full list in local SEO for accounting firms.",
       },
       {
         type: "h2",
@@ -7359,7 +7369,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If your site needs work first, start with [how to design an accounting website for SEO](/blog/accounting-website-design-seo). And if you're not sure which pages to build, [SEO keyword research for accountants](/blog/seo-keyword-research-accountants) will tell you what people are searching for.",
+        text: "If your site needs work first, start with [how to design an accounting website for SEO](/blog/accounting-website-design-seo). And if you're not sure which pages to build, SEO keyword research for accountants will tell you what people are searching for.",
       },
       {
         type: "h2",
@@ -7377,7 +7387,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "You can speed up the research side, like finding publications and drafting pitches, with AI. We show how in [how accountants can use Claude for SEO](/blog/claude-seo-accounting-firms). Just write the final pitch yourself. Journalists can tell.",
+        text: "You can speed up the research side, like finding publications and drafting pitches, with AI. We show how in how accountants can use Claude for SEO. Just write the final pitch yourself. Journalists can tell.",
       },
       {
         type: "faq",
@@ -7551,9 +7561,9 @@ export const blogPosts: BlogPost[] = [
         items: [
           "Titles and meta descriptions for every page.",
           "Image alt text.",
-          "Google Business Profile posts. See [local SEO for accounting firms](/blog/local-seo-accounting-firms) for what to post.",
+          "Google Business Profile posts. See local SEO for accounting firms for what to post.",
           "FAQ answers for service pages.",
-          "Outreach emails to associations, partners and journalists. Rewrite them in your own words before sending. See [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+          "Outreach emails to associations, partners and journalists. Rewrite them in your own words before sending. See how accountants can earn backlinks.",
         ],
       },
       {
@@ -7716,7 +7726,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Which services get their own page should come from what people search, not just what you offer. Some services get plenty of searches. Others barely any. We show how to check in [SEO keyword research for accountants](/blog/seo-keyword-research-accountants).",
+        text: "Which services get their own page should come from what people search, not just what you offer. Some services get plenty of searches. Others barely any. We show how to check in SEO keyword research for accountants.",
       },
       {
         type: "h2",
@@ -7761,7 +7771,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "That last point is easy to miss. Most visitors aren't ready to book today. Give them something to take with them, like a checklist or a guide. We cover this in [your accounting website only talks to the 5% ready to buy](/blog/accounting-website-conversion).",
+        text: "That last point is easy to miss. Most visitors aren't ready to book today. Give them something to take with them, like a checklist or a guide. We cover this in your accounting website only talks to the 5% ready to buy.",
       },
       {
         type: "h2",
@@ -7782,7 +7792,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "And it should match the Google Business Profile for that location. We explain how the two work together in [local SEO for accounting firms](/blog/local-seo-accounting-firms).",
+        text: "And it should match the Google Business Profile for that location. We explain how the two work together in local SEO for accounting firms.",
       },
       {
         type: "h2",
@@ -8110,7 +8120,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "We saw the same pattern in paid search. On Google Ads, industry campaigns cost over 10x more per lead than service campaigns. We break that down in [Google Ads for accountants](/blog/google-ads-for-accountants).",
+        text: "We saw the same pattern in paid search. On Google Ads, industry campaigns cost over 10x more per lead than service campaigns. We break that down in Google Ads for accountants.",
       },
       {
         type: "h2",
@@ -8185,7 +8195,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Once you know your pages, structure your site around them. See [how to design an accounting website for SEO](/blog/accounting-website-design-seo).",
+        text: "Once you know your pages, structure your site around them. See how to design an accounting website for SEO.",
       },
       {
         type: "h2",
@@ -8209,7 +8219,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Harder keywords usually need more authority behind them, which comes from links and mentions on other sites. That's covered in [how accountants can earn backlinks](/blog/backlinks-for-accountants).",
+        text: "Harder keywords usually need more authority behind them, which comes from links and mentions on other sites. That's covered in how accountants can earn backlinks.",
       },
       {
         type: "h2",
@@ -8275,7 +8285,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "If you're already getting leads and not signing enough of them, start with our article on [why your Facebook leads aren't turning into clients](/blog/facebook-leads-not-converting) to find out which stage is leaking. Then come back here for the fixes.",
+        text: "If you're already getting leads and not signing enough of them, start with our article on why your Facebook leads aren't turning into clients to find out which stage is leaking. Then come back here for the fixes.",
       },
       {
         type: "h2",
@@ -8565,7 +8575,7 @@ export const blogPosts: BlogPost[] = [
       },
       {
         type: "p",
-        text: "Keep every one of these touches in your CRM. If it isn't logged, it didn't happen, and leads fall through the cracks. We cover the bigger picture of how leads leak between stages in our article on the [accounting firm client acquisition funnel](/blog/accounting-firm-client-acquisition-funnel).",
+        text: "Keep every one of these touches in your CRM. If it isn't logged, it didn't happen, and leads fall through the cracks. We cover the bigger picture of how leads leak between stages in our article on the accounting firm client acquisition funnel.",
       },
       {
         type: "h2",
@@ -8903,6 +8913,1508 @@ export const blogPosts: BlogPost[] = [
         text: "Book a call and I'll walk you through where your firm is getting stuck, and what to fix first.",
         label: "Book a Strategy Call",
         to: "/strategy",
+      },
+    ],
+  },
+  {
+    slug: "how-much-should-accounting-firms-spend-on-google-ads",
+    tag: "Google Ads",
+    title: "How Much Should an Accounting Firm Spend on Google Ads?",
+    date: "October 17, 2025",
+    excerpt: "A straight answer on Google Ads budgets for accounting, tax and bookkeeping firms, and the simple math to work out your own number.",
+    metaTitle: "How Much Should an Accounting Firm Spend on Google Ads?",
+    metaDescription: "Most accounting firms should start Google Ads at $750 to $3,000 a month. Here's how to work out your own budget from click costs and client value.",
+    image: "/blog-how-much-should-accounting-firms-spend-on-google-ads.webp",
+    imageAlt: "How much an accounting firm should spend on Google Ads, with starting budgets by market",
+    summary: [
+      "Most accounting firms should start with about $750 to $3,000 a month in ad spend, depending on city size and the services they advertise.",
+      "Work your budget backward from client value: cost per click, how many clicks become calls, and how many calls become clients.",
+      "A smaller budget on one or two services beats a bigger budget spread across five campaigns.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Short answer: most accounting firms should start Google Ads with about $750 to $3,000 a month in ad spend. A small city with one or two services sits at the low end. A major city, or competitive services like small business accounting and tax planning, sits at the high end.",
+      },
+      {
+        type: "p",
+        text: "Now, that range is only useful if you know where your firm fits. So let's work out your number.",
+      },
+      {
+        type: "h2",
+        text: "Starting budgets by situation",
+      },
+      {
+        type: "table",
+        head: [
+          "Situation",
+          "Starting ad spend",
+        ],
+        rows: [
+          [
+            "Small or mid-size city, local keywords, one or two services",
+            "About $750 to $1,000 a month",
+          ],
+          [
+            "State- or province-wide niche service (non-resident tax, crypto, active traders)",
+            "About $1,000 to $2,000 a month",
+          ],
+          [
+            "Major city, or competitive services",
+            "About $1,500 to $3,000 a month",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "These come from the accounts we manage for accounting, tax and bookkeeping firms. If you hire an agency, their management fee is on top of this.",
+      },
+      {
+        type: "h2",
+        text: "Work it out backward from a client",
+      },
+      {
+        type: "p",
+        text: "The right budget isn't a round number. It's the amount that buys you enough clients to be worth it. Here's the math I walk firms through on calls.",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Find your cost per click.",
+            "In the firms we manage, local keywords like \"tax accountant [city]\" cost about $3 to $6 a click. Competitive terms like \"small business accountant\" can cost $80 or more.",
+          ],
+          [
+            "Estimate how many clicks become a call or form.",
+            "For a decent landing page, about 1 in 15 is a fair starting point.",
+          ],
+          [
+            "Estimate how many of those become clients.",
+            "If you call back fast, 1 in 4 is realistic for good leads.",
+          ],
+          [
+            "Multiply it out.",
+            "$6 a click x 15 clicks = $90 per lead. $90 x 4 leads = $360 per client.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "So a $1,500 monthly budget at those numbers buys you about 4 clients a month. If they're corporate tax clients worth $2,000 a year, that's a great trade. If they're $250 personal returns, it isn't, and no budget fixes that.",
+      },
+      {
+        type: "h2",
+        text: "Is $500 a month enough for Google Ads?",
+      },
+      {
+        type: "p",
+        text: "It can be, in a small city, for one tightly built campaign on local keywords. At $500 you get maybe 80 to 150 clicks a month, which is enough for a few leads if every click is relevant.",
+      },
+      {
+        type: "p",
+        text: "In a major city it usually isn't. Competitive keywords can burn $500 in a week, and you won't get enough data to know what's working. In that case, spend the $500 on one niche service rather than general \"accountant\" keywords.",
+      },
+      {
+        type: "h2",
+        text: "Why fewer campaigns beat a bigger budget",
+      },
+      {
+        type: "p",
+        text: "I've seen this time and time again when I audit accounts. A firm spends $1,500 a month across five campaigns: personal tax, corporate tax, bookkeeping, payroll and tax planning. Every campaign runs out of budget by lunchtime, and none of them gets enough clicks to learn anything.",
+      },
+      {
+        type: "p",
+        text: "Two campaigns at $750 each will almost always do better. Pick the services where one client covers months of ad spend, and leave the rest for later.",
+      },
+      {
+        type: "p",
+        text: "Google shows you this in a metric called impression share, which is how often your ads showed when they could have. If a campaign is losing most of its impressions to budget, you either need more budget or fewer campaigns. Most of the time it's fewer campaigns.",
+      },
+      {
+        type: "h2",
+        text: "What changes the number",
+      },
+      {
+        type: "list",
+        items: [
+          "**City size.** Big cities have more firms bidding on the same keywords, which pushes click costs up.",
+          "**Services.** High-value services like corporate tax, back taxes and cross-border work justify higher click costs.",
+          "**Season.** Clicks get more expensive from February to April in the US and Canada, when every firm turns ads on.",
+          "**Follow-up.** If calls go to voicemail, you need more budget to get the same number of clients. Fixing follow-up is cheaper.",
+        ],
+      },
+      {
+        type: "p",
+        text: "You can see how we set up campaigns, keywords and tracking in our [complete guide to Google Ads for accountants](/blog/google-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "How long before you judge it",
+      },
+      {
+        type: "p",
+        text: "Give a new campaign 60 to 90 days at a steady budget. The first month is mostly learning which searches bring in the right people and adding negative keywords. Judge it on cost per signed client, not cost per click.",
+      },
+      {
+        type: "cta",
+        title: "Not sure what budget your market needs?",
+        text: "Book a call and I'll show you what clicks cost for the services you want to grow, and what that budget would buy you.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What's a good monthly Google Ads budget for a CPA firm?",
+            "About $750 to $3,000 a month in ad spend for most firms. Small cities and one or two services sit at the low end; big cities and competitive services at the high end.",
+          ],
+          [
+            "Is $10 a day enough for Google Ads?",
+            "$10 a day is about $300 a month. That's only enough for a very narrow local campaign in a small market, and it will take a long time to learn what works.",
+          ],
+          [
+            "Should I include the agency fee in my budget?",
+            "Yes, when you work out return. Count ad spend plus management together as your total cost, then compare it to the client value it brings in.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "is-google-ads-worth-it-for-accounting-firms",
+    tag: "Google Ads",
+    title: "Is Google Ads Worth It for a Small Accounting Firm?",
+    date: "October 3, 2025",
+    excerpt: "When Google Ads pays off for a small accounting or tax firm, when it doesn't, and a quick checklist to decide before you spend a dollar.",
+    metaTitle: "Is Google Ads Worth It for a Small Accounting Firm?",
+    metaDescription: "Google Ads is worth it for small accounting firms that sell high-value services and answer leads fast. Here's when it pays off and when it doesn't.",
+    image: "/blog-is-google-ads-worth-it-for-accounting-firms.webp",
+    imageAlt: "Is Google Ads worth it for a small accounting firm: a yes and no checklist",
+    summary: [
+      "Yes, if you sell services worth $1,500+ a year per client, can answer calls fast, and can commit about 90 days.",
+      "No, if you mainly do personal returns, want to target an industry like dentists, or need clients in two weeks.",
+      "Most failed campaigns come down to broad keywords, the wrong service and slow follow-up, not Google Ads itself.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Short answer: yes, Google Ads is worth it for a small accounting firm if you sell services where one client is worth $1,500 or more a year, you can answer calls quickly, and you can give it about 90 days. If none of those are true, it probably isn't worth it yet.",
+      },
+      {
+        type: "p",
+        text: "And the reason being is simple. On Google, people are already looking for help. Nobody searches \"corporate tax accountant\" for fun. But that intent only pays off if the client is worth enough and someone picks up the phone.",
+      },
+      {
+        type: "h2",
+        text: "When Google Ads is worth it",
+      },
+      {
+        type: "checklist",
+        items: [
+          "You sell at least one service worth $1,500+ a year per client (corporate tax, bookkeeping, back taxes, tax planning, cross-border).",
+          "Someone can answer calls during business hours, or call back within minutes.",
+          "You can spend at least $750 to $1,000 a month for 90 days without needing it to pay back in month one.",
+          "People in your area actually search for what you sell.",
+          "You can take on 3 or more new clients a month.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you checked four or five of those, Google Ads is very likely worth testing.",
+      },
+      {
+        type: "h2",
+        text: "When it isn't (yet)",
+      },
+      {
+        type: "h3",
+        text: "You mainly do personal returns",
+      },
+      {
+        type: "p",
+        text: "A personal return client costs about the same to get on Google as a corporate client. But in one firm's CRM, Google clients for corporate tax were worth about $2,000 in fees, while personal tax clients were worth $200 to $300. Same cost, roughly 9x the value. If personal returns are all you sell, the math rarely works outside of tax season.",
+      },
+      {
+        type: "h3",
+        text: "You want to target an industry",
+      },
+      {
+        type: "p",
+        text: "\"Accountant for dentists\" sounds smart, but very few people search that way. Across four firms we manage, six industry campaigns spent about $3,330 and brought in 3 conversions, about $1,110 each. Service campaigns in the same accounts cost $50 to $159 per conversion. Industry targeting works better on Facebook, where you can reach dentists without waiting for them to search.",
+      },
+      {
+        type: "h3",
+        text: "Nobody can answer the phone",
+      },
+      {
+        type: "p",
+        text: "About two thirds of the Google conversions in our accounts are phone calls. A missed call is a click you paid for that went to the next firm on the list. If you can't answer, fix that before you spend on ads.",
+      },
+      {
+        type: "h3",
+        text: "You need clients in two weeks",
+      },
+      {
+        type: "p",
+        text: "Ads can bring in leads within days. But the first month is about learning which searches are worth paying for. Firms that judge it at week three usually turn it off right before it starts working.",
+      },
+      {
+        type: "h2",
+        text: "Why it \"didn't work\" before",
+      },
+      {
+        type: "p",
+        text: "When firms tell me they tried Google Ads and it didn't work, I usually find the same three things in the account:",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Broad keywords.",
+            "Everyone's bidding on the same broad terms, and Google spends the budget on searches that were never going to hire you.",
+          ],
+          [
+            "The wrong service.",
+            "Advertising personal returns or general \"accounting services\" instead of one high-value service.",
+          ],
+          [
+            "Slow follow-up.",
+            "Leads called back the next day, after they've already booked with someone else.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "None of those are a Google Ads problem. They're setup and process problems, and they're fixable. We go through how to set it up properly in our [complete guide to Google Ads for accountants](/blog/google-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "A quick way to decide",
+      },
+      {
+        type: "p",
+        text: "Take your average client value for the service you'd advertise. If one new client a month would cover your ad spend, it's worth a 90-day test. So if a corporate client is worth $2,000 a year and you plan to spend $1,500 a month, one client a month already gets you close, and anything above that is profit.",
+      },
+      {
+        type: "p",
+        text: "If you'd need 8 or 10 clients a month just to break even, start with a higher-value service or a different channel.",
+      },
+      {
+        type: "cta",
+        title: "Want an honest answer for your firm?",
+        text: "Book a call. I'll look at your services, market and capacity and tell you straight whether Google Ads makes sense right now.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Is Google Ads worth it for a solo accountant?",
+            "It can be, if you sell a high-value service and can handle the calls. Start with one campaign in your local area and a budget you can keep for 90 days.",
+          ],
+          [
+            "Is Google Ads better than SEO for a small firm?",
+            "Google Ads brings in leads faster. SEO takes months but keeps working without paying per click. Many small firms run ads first while SEO builds.",
+          ],
+          [
+            "How do I know if it's working?",
+            "Match your Google leads to signed clients in your CRM every month and look at cost per client, not cost per click.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-ads-roi-for-accountants",
+    tag: "Google Ads",
+    title: "Google Ads ROI for Accountants: How to Calculate Your Return",
+    date: "September 19, 2025",
+    excerpt: "How to calculate the return on Google Ads for an accounting firm, what a good return looks like, and why most firms measure it wrong.",
+    metaTitle: "Google Ads ROI for Accountants: How to Calculate It",
+    metaDescription: "How accounting firms calculate Google Ads return, what counts as a good multiple, and the tracking you need to measure signed clients, not leads.",
+    image: "/blog-google-ads-roi-for-accountants.webp",
+    imageAlt: "Google Ads ROI for accountants: how to calculate your return multiple",
+    summary: [
+      "Return = client value brought in divided by total cost (ad spend plus management). Measure it as a multiple, like 3x.",
+      "Use client value over a realistic lifetime, not one invoice. Recurring clients change the math completely.",
+      "You can't calculate return without matching Google leads to signed clients in your CRM.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most accounting firms judge Google Ads on cost per click or cost per lead. Those are leading metrics. They tell you something, but not whether the ads made you money.",
+      },
+      {
+        type: "p",
+        text: "So let's work out the number that actually matters: how much client value you get back for every dollar you put in.",
+      },
+      {
+        type: "h2",
+        text: "The formula",
+      },
+      {
+        type: "p",
+        text: "**Return multiple = client value brought in / total cost.**",
+      },
+      {
+        type: "list",
+        items: [
+          "**Total cost** is your ad spend plus any management fee.",
+          "**Client value** is the fees you'll earn from the clients those ads brought in.",
+        ],
+      },
+      {
+        type: "p",
+        text: "So if you spend $6,000 over three months and the clients you sign are worth $18,000, that's a 3x return.",
+      },
+      {
+        type: "h2",
+        text: "The part most firms get wrong: client value",
+      },
+      {
+        type: "p",
+        text: "Here's where it gets interesting. Most firms only count the first invoice. But accounting clients usually stay for years, and that changes everything.",
+      },
+      {
+        type: "table",
+        head: [
+          "Client type",
+          "Year 1 fees",
+          "If they stay 3 years",
+        ],
+        rows: [
+          [
+            "Personal return",
+            "$250",
+            "$750",
+          ],
+          [
+            "Corporate tax",
+            "$2,000",
+            "$6,000",
+          ],
+          [
+            "Corporate tax + monthly bookkeeping",
+            "$6,800",
+            "$20,400",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Now let's say you spend $1,500 a month for three months, $4,500 in total, and sign four corporate tax clients.",
+      },
+      {
+        type: "list",
+        items: [
+          "Year one: 4 x $2,000 = $8,000. That's about a **1.8x** return.",
+          "Over three years: 4 x $6,000 = $24,000. That's about a **5.3x** return.",
+          "Same campaign with four personal return clients: $1,000 in year one. About **0.2x**.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Same spend, very different answer. That's why the service you advertise matters more than your bid strategy. You can see how we pick services and keywords in our [complete guide to Google Ads for accountants](/blog/google-ads-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "What's a good return?",
+      },
+      {
+        type: "p",
+        text: "From my experience working with firms, here's a rough way to think about it:",
+      },
+      {
+        type: "table",
+        head: [
+          "Return (year one)",
+          "What it means",
+        ],
+        rows: [
+          [
+            "Under 1x",
+            "Normal in the first 60 to 90 days. A problem if it stays there.",
+          ],
+          [
+            "1x to 2x",
+            "Paying for itself. Recurring clients will push it higher over time.",
+          ],
+          [
+            "3x and up",
+            "Working well. Usually time to look at more budget or a second service.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "For a real example, one bookkeeping firm we work with saw a 4.2x return in its first 90 days from Google Ads.",
+      },
+      {
+        type: "p",
+        text: "One more thing. Return on revenue isn't return on profit. If your margin on a client is 40%, a 2x return on revenue is less impressive than it sounds. Look at both.",
+      },
+      {
+        type: "h2",
+        text: "What you need to measure it",
+      },
+      {
+        type: "p",
+        text: "You can't calculate return from inside Google Ads alone. Google sees clicks, calls and forms. It doesn't see who signed. So you need:",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Call tracking and form tracking, so every lead has a source.",
+          "A CRM (or even a spreadsheet) where each lead is marked as Google Ads.",
+          "A monthly check: which Google leads became clients, and what they're worth.",
+          "Ideally, offline conversion imports, so Google learns which leads became clients and finds more like them.",
+        ],
+      },
+      {
+        type: "p",
+        text: "If you only track one thing, track lead to client by campaign. Leads to clients doesn't paint the full picture on its own, but it's the step most firms skip.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes that hide your real return",
+      },
+      {
+        type: "list",
+        items: [
+          "Counting page views or button clicks as conversions, which makes Google look better than it is.",
+          "Judging the campaign in week three, before it has enough data.",
+          "Ignoring clients who searched your firm's name later. Ask every new client how they found you.",
+          "Forgetting the management fee when working out the return.",
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want to know your real return?",
+        text: "Book a call and I'll walk you through how to connect your Google Ads to signed clients, so you know exactly what each client costs.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What's the average ROI of Google Ads for accountants?",
+            "It varies a lot by service and follow-up. Firms advertising high-value, recurring services with fast follow-up often reach 3x or more once campaigns settle in. Firms advertising personal returns often stay under 1x.",
+          ],
+          [
+            "How long does it take to see a return?",
+            "Usually 60 to 90 days. The first month is for learning which searches convert. Recurring clients keep adding value well after that.",
+          ],
+          [
+            "Should I measure ROI on revenue or profit?",
+            "Both. Revenue is easier to track, but profit tells you what you actually kept.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-ads-account-suspended-accountants",
+    tag: "Google Ads",
+    title: "How to Fix a Suspended Google Ads Account (for Accountants)",
+    date: "September 5, 2025",
+    excerpt: "Why accounting and tax firms get their Google Ads accounts suspended, how to appeal the right way, and what not to do while you wait.",
+    metaTitle: "Google Ads Account Suspended? A Fix Guide for Accountants",
+    metaDescription: "Why accounting firms' Google Ads accounts get suspended, how to read the notice, write an appeal that works, and avoid making the suspension worse.",
+    image: "/blog-google-ads-account-suspended-accountants.webp",
+    imageAlt: "How to fix a suspended Google Ads account for accounting and tax firms",
+    summary: [
+      "Read the suspension email first. It names the policy, and your appeal has to fix that exact issue.",
+      "Fix the problem, complete any verification Google asks for, then submit one clear appeal.",
+      "Don't open a new account. Google can suspend related and new accounts too, which makes it worse.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "A suspended Google Ads account is stressful. Your ads stop, the phone goes quiet, and Google's emails don't tell you much. I've had firm owners on calls who lost most of their lead flow overnight because of a suspension they didn't understand.",
+      },
+      {
+        type: "p",
+        text: "So here's what a suspension actually means, why accounting firms get hit, and how to get your account back.",
+      },
+      {
+        type: "h2",
+        text: "What a suspension means",
+      },
+      {
+        type: "p",
+        text: "When Google suspends an account, all ads in it stop running. You can still log in and see your reports. Google sends an email and an in-account notice that names the policy you're suspended for, with a link to appeal.",
+      },
+      {
+        type: "p",
+        text: "Google treats suspensions as permanent unless an appeal is approved. You have at least 6 months to appeal, but don't wait. Every week without ads is lost clients.",
+      },
+      {
+        type: "h2",
+        text: "Why accounting firms get suspended",
+      },
+      {
+        type: "h3",
+        text: "Circumventing systems",
+      },
+      {
+        type: "p",
+        text: "This is the one that scares people, because the notice is vague. It covers things like running multiple accounts to get around rules, or showing Google different content than visitors see. For accounting firms, it often comes from something innocent: an old account that was suspended years ago, a second account for the same business, or a landing page tool that redirects in a way Google doesn't like.",
+      },
+      {
+        type: "h3",
+        text: "Misrepresentation and unacceptable business practices",
+      },
+      {
+        type: "p",
+        text: "Tax firms need to be careful here. Ads or landing pages that look like they come from the IRS or CRA, promise to make tax debt disappear, or guarantee a refund can get flagged. So can a landing page with no clear business name, address or contact details.",
+      },
+      {
+        type: "h3",
+        text: "Billing and payment",
+      },
+      {
+        type: "p",
+        text: "A declined card, a payment method Google can't verify, or a sudden change in who pays can trigger a billing suspension. These are usually the easiest to fix: verify the payment method and appeal.",
+      },
+      {
+        type: "h3",
+        text: "Linked accounts",
+      },
+      {
+        type: "p",
+        text: "Accounts connected to a suspended account can be suspended too, including accounts using the same email, payment method or manager account. If an agency's manager account has a problem account in it, others linked to it can get caught up.",
+      },
+      {
+        type: "h2",
+        text: "How to fix it, step by step",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Read the email carefully.",
+            "Find the exact policy named. Your appeal has to address that policy, not a different one.",
+          ],
+          [
+            "Fix the actual problem first.",
+            "Update the landing page, remove the risky claim, add your business details, or remove the redirect. Appealing before you fix it wastes your appeal.",
+          ],
+          [
+            "Complete verification if Google asks.",
+            "Some advertisers must pass advertiser verification before they can appeal. If Google can't verify you after three attempts, you can't appeal, so get your documents right the first time.",
+          ],
+          [
+            "Submit one appeal.",
+            "Explain briefly what happened, what you changed, and why it won't happen again. Be honest and specific.",
+          ],
+          [
+            "Wait, and don't spam appeals.",
+            "Google says submitting too many appeals for the same suspension can stop them being processed. One clear appeal at a time.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "If the appeal is rejected, you can appeal again, but only once you've found something you missed the first time.",
+      },
+      {
+        type: "h2",
+        text: "What not to do",
+      },
+      {
+        type: "list",
+        items: [
+          "**Don't open a new account.** Google says new accounts created by a suspended advertiser may be suspended too. It also looks exactly like circumventing systems.",
+          "**Don't change payment methods mid-appeal** unless Google asks you to.",
+          "**Don't copy and paste a template appeal** that doesn't match what happened.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "What about Local Services Ads?",
+      },
+      {
+        type: "p",
+        text: "Local Services Ads (the ads with the \"Google Screened\" badge) have their own suspensions and appeal process. Firms often find these frustrating because the reasons are even less specific. Keep your license, insurance and business details up to date there, and appeal through the Local Services account, not the regular Google Ads account.",
+      },
+      {
+        type: "h2",
+        text: "How to avoid it next time",
+      },
+      {
+        type: "checklist",
+        items: [
+          "One Google Ads account per business, owned by the firm.",
+          "Landing pages with your firm name, address, phone number and privacy policy.",
+          "No promises of guaranteed outcomes, refunds or debt relief.",
+          "No wording or design that looks like a government agency.",
+          "A payment method that matches the business name on the account.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For how we set up accounts and campaigns from the start, see our [complete guide to Google Ads for accountants](/blog/google-ads-for-accountants).",
+      },
+      {
+        type: "cta",
+        title: "Account suspended and not sure why?",
+        text: "Book a call. I'll look at the notice and your landing pages with you and help you figure out what to fix before you appeal.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "How long does a Google Ads appeal take?",
+            "It varies. Some come back in a few days; others take longer, especially if verification is needed. Submit one complete appeal and wait for the email.",
+          ],
+          [
+            "Can I just create a new Google Ads account?",
+            "No. Google may suspend new accounts made by a suspended advertiser, and it can make your original suspension harder to reverse.",
+          ],
+          [
+            "Why was my account suspended for circumventing systems?",
+            "Common causes are multiple accounts for the same business, a link to a previously suspended account, or landing pages that redirect or show Google different content than visitors.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-ads-low-quality-leads-accountants",
+    tag: "Google Ads",
+    title: "How to Fix Low-Quality Leads From Google Ads (for Accountants)",
+    date: "August 22, 2025",
+    excerpt: "Getting price shoppers, free-advice seekers and wrong-fit calls from Google Ads? Here's why it happens to accounting firms and how to fix it.",
+    metaTitle: "Low-Quality Google Ads Leads? A Fix Guide for Accountants",
+    metaDescription: "Why accounting firms get price shoppers and wrong-fit leads from Google Ads, and the keyword, ad and form changes that bring in better clients.",
+    image: "/blog-google-ads-low-quality-leads-accountants.webp",
+    imageAlt: "How to fix low-quality leads from Google Ads for accounting firms",
+    summary: [
+      "Low-quality leads usually come from broad keywords, the wrong service, and ads that don't filter anyone out.",
+      "Check your search terms weekly, tighten match types, and turn off Search Partners and Display.",
+      "Filter in the ad and on the form, then tell Google which leads became clients.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "\"We're getting a lot of leads, but most of them aren't qualified.\" I hear some version of this on almost every sales call with a firm that already runs Google Ads. One firm I spoke with was spending about $10,000 a month and said most of the leads didn't fit the clients they actually wanted.",
+      },
+      {
+        type: "p",
+        text: "Now, the leads aren't random. Google is doing exactly what the account tells it to do. So let's fix what it's being told.",
+      },
+      {
+        type: "h2",
+        text: "Why it happens",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Broad keywords and match types.",
+            "Broad match and AI Max let Google decide what your keyword means. That's how \"corporate tax accountant\" ends up showing for \"free tax filing\" and \"accounting jobs\".",
+          ],
+          [
+            "Advertising the wrong service.",
+            "General \"accounting services\" or personal returns attract price shoppers by default.",
+          ],
+          [
+            "Ads that welcome everyone.",
+            "\"Free consultation\" with no price or criteria invites people looking for free advice.",
+          ],
+          [
+            "Counting junk as conversions.",
+            "If Google counts page views or every button click as a conversion, it gets very good at finding people who click buttons.",
+          ],
+          [
+            "Search Partners and Display.",
+            "These networks often bring cheaper clicks with much lower intent.",
+          ],
+        ],
+      },
+      {
+        type: "h2",
+        text: "The fixes",
+      },
+      {
+        type: "h3",
+        text: "1. Check your search terms every week",
+      },
+      {
+        type: "p",
+        text: "Open the search terms report and look at what people actually typed. You'll usually find some version of: free, cheap, jobs, salary, course, software, login, and other firms' names. Add them as negative keywords. Do this weekly for the first two months, then every two weeks.",
+      },
+      {
+        type: "h3",
+        text: "2. Tighten match types",
+      },
+      {
+        type: "p",
+        text: "Use exact and phrase match for your core keywords. Let broad match back in later, only on campaigns with good conversion tracking and enough volume to learn from.",
+      },
+      {
+        type: "h3",
+        text: "3. Turn off Search Partners and Display",
+      },
+      {
+        type: "p",
+        text: "For a search campaign, uncheck both in the campaign settings. You'll get fewer clicks, but the ones you get will come from people searching on Google.",
+      },
+      {
+        type: "h3",
+        text: "4. Advertise a specific, high-value service",
+      },
+      {
+        type: "p",
+        text: "A campaign for \"corporate tax return\" or \"back taxes help\" attracts a different person than one for \"accountant\". Pick the services where one client is worth thousands, not hundreds. We cover how to pick them in our [complete guide to Google Ads for accountants](/blog/google-ads-for-accountants).",
+      },
+      {
+        type: "h3",
+        text: "5. Filter in the ad itself",
+      },
+      {
+        type: "p",
+        text: "Your ad has two jobs: get the right people to click, and put off the wrong people. A click from someone who wants a free return costs the same as one from a business owner who's three years behind. Try lines like:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"For incorporated businesses and self-employed professionals\"",
+          "\"Corporate returns from $1,500\"",
+          "\"Not for simple personal returns\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "You'll get fewer clicks. That's the point.",
+      },
+      {
+        type: "h3",
+        text: "6. Add qualifying questions to your form",
+      },
+      {
+        type: "p",
+        text: "Two or three questions on your landing page form go a long way: what service they need, whether they own a business, and roughly what their revenue is. The wrong fits filter themselves out before they reach your calendar, and you can see who to call first.",
+      },
+      {
+        type: "h3",
+        text: "7. Fix your conversion tracking",
+      },
+      {
+        type: "p",
+        text: "Only count real leads: calls over 60 seconds, submitted forms and booked consultations. Remove anything else from your primary conversions.",
+      },
+      {
+        type: "h3",
+        text: "8. Tell Google which leads became clients",
+      },
+      {
+        type: "p",
+        text: "With offline conversion imports, your CRM tells Google which leads signed. Over time, Google bids more for searches that look like your actual clients and less for the price shoppers. For most firms, this is the biggest upgrade.",
+      },
+      {
+        type: "h2",
+        text: "Is it a lead problem or a follow-up problem?",
+      },
+      {
+        type: "p",
+        text: "Before you blame the leads, check how fast they're getting a call back. From my experience working with firms, leads that wait until the next day often look \"low quality\" because they've already booked with someone else and stop answering. Leads are a vanity metric if half of them fall through the cracks.",
+      },
+      {
+        type: "p",
+        text: "Try this for two weeks: call every form within 15 minutes and answer every call live. Then judge lead quality again.",
+      },
+      {
+        type: "h2",
+        text: "A simple weekly routine",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Review search terms and add negatives.",
+          "Check which keywords spent money with no leads.",
+          "Listen to a few call recordings.",
+          "Mark each lead as good fit, bad fit or no answer.",
+          "Once a month, match leads to signed clients by campaign.",
+        ],
+      },
+      {
+        type: "cta",
+        title: "Tired of price shoppers?",
+        text: "Book a call and I'll go through your search terms and lead forms with you and show you where the low-quality leads are coming from.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Why am I getting so many spam leads from Google Ads?",
+            "Usually from Search Partners, Display, or broad match. Turn off the extra networks, tighten match types, and add a qualifying question or two to your form.",
+          ],
+          [
+            "What negative keywords should accountants use?",
+            "Start with free, cheap, jobs, salary, course, software, login, and the names of tax software brands and competitors. Then add what you find in your search terms report each week.",
+          ],
+          [
+            "Will filtering leads lower my lead volume?",
+            "Yes, and that's fine. Fewer, better leads usually means more signed clients and less time wasted on calls.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "bing-ads-for-accountants",
+    tag: "Google Ads",
+    title: "Bing Ads for Accountants: The Complete Guide",
+    date: "August 8, 2025",
+    excerpt: "How accounting and tax firms can use Microsoft Advertising (Bing Ads) to reach business owners on desktop, often for less per click than Google.",
+    metaTitle: "Bing Ads for Accountants: The Complete Guide",
+    metaDescription: "How accounting firms use Bing Ads (Microsoft Advertising): who's on Bing, importing Google campaigns, LinkedIn profile targeting, budgets and tracking.",
+    image: "/blog-bing-ads-for-accountants.webp",
+    imageAlt: "Bing Ads for accountants: the complete guide to Microsoft Advertising",
+    summary: [
+      "Bing Ads (now Microsoft Advertising) shows your ads on Bing, Yahoo, DuckDuckGo and Microsoft's other properties.",
+      "The audience skews older, on desktop and at work, which suits business tax and bookkeeping services.",
+      "Start by importing a Google campaign that already works, then add LinkedIn profile targeting.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most accounting firms never touch Bing Ads. That's exactly why it can be worth a look. Fewer firms bidding means less competition for the same searches.",
+      },
+      {
+        type: "p",
+        text: "Now, Bing isn't a replacement for Google. It's a smaller network. But for some firms, it's a cheap way to pick up extra clients once Google is already working.",
+      },
+      {
+        type: "h2",
+        text: "What Bing Ads is now",
+      },
+      {
+        type: "p",
+        text: "Bing Ads was renamed Microsoft Advertising. It shows your search ads on Bing, plus partner search engines like Yahoo and DuckDuckGo, and across Microsoft's own products, including Copilot. You manage it all from one Microsoft Advertising account.",
+      },
+      {
+        type: "h2",
+        text: "Who's searching on Bing",
+      },
+      {
+        type: "p",
+        text: "Bing's share of search is small compared to Google's, but it's noticeably bigger on desktop. That matters for accountants. A lot of Bing searches happen on work computers, where Edge and Bing are the defaults.",
+      },
+      {
+        type: "p",
+        text: "In practice, the audience tends to skew older and more professional. That's a good fit for services like corporate tax, bookkeeping and tax planning, where the person searching is often a business owner at their desk. It's a weaker fit for younger individuals looking for a cheap personal return.",
+      },
+      {
+        type: "h2",
+        text: "Is Bing Ads worth it for accountants?",
+      },
+      {
+        type: "p",
+        text: "It's worth testing if:",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Your Google Ads campaigns are already profitable.",
+          "You sell business-focused services.",
+          "Your Google campaigns are limited by competition or cost per click, not budget.",
+        ],
+      },
+      {
+        type: "p",
+        text: "It's not worth it if your Google Ads aren't working yet. Bing won't fix a bad offer, slow follow-up or loose keywords. It'll just copy the same problems to a smaller network.",
+      },
+      {
+        type: "h2",
+        text: "How to set it up",
+      },
+      {
+        type: "h3",
+        text: "1. Import your Google campaigns",
+      },
+      {
+        type: "p",
+        text: "Microsoft Advertising can import campaigns straight from Google Ads, including keywords, ads and extensions. Import only campaigns that already work. Then review everything before turning it on, because some settings don't carry over cleanly.",
+      },
+      {
+        type: "h3",
+        text: "2. Check the settings after import",
+      },
+      {
+        type: "list",
+        items: [
+          "**Budget:** set it lower to start. Bing volume is smaller, so a Google budget may never spend.",
+          "**Locations:** confirm targeting is \"people in\" your area, not \"people interested in\" it.",
+          "**Networks:** decide whether to include the partner network. Start with Microsoft sites only if lead quality matters more than volume.",
+          "**Negative keywords:** bring your Google negative list across too.",
+        ],
+      },
+      {
+        type: "h3",
+        text: "3. Add LinkedIn profile targeting",
+      },
+      {
+        type: "p",
+        text: "This is Bing's best feature for accountants. Because Microsoft owns LinkedIn, you can layer LinkedIn profile data on top of search keywords: company, industry and job function, with job seniority being added in some markets. So a search for \"corporate tax accountant\" from a business owner or a finance manager can get a higher bid than the same search from someone else.",
+      },
+      {
+        type: "p",
+        text: "Start with bid adjustments rather than strict targeting. That way you still show to everyone, but you pay more for the people you want most.",
+      },
+      {
+        type: "h3",
+        text: "4. Set up conversion tracking",
+      },
+      {
+        type: "p",
+        text: "Install Microsoft's UET tag on your website and set up conversions for forms and booked calls. Use call tracking so you can see which calls came from Bing, separate from Google. Without this, you can't tell whether Bing is pulling its weight.",
+      },
+      {
+        type: "h2",
+        text: "Budget and expectations",
+      },
+      {
+        type: "p",
+        text: "Start small. For most firms, a few hundred dollars a month is enough to see whether Bing brings in leads in your market. Clicks are often cheaper than on Google, but volume is lower, so don't expect the same number of leads.",
+      },
+      {
+        type: "p",
+        text: "Give it 60 to 90 days, the same as any new campaign, and judge it on cost per signed client.",
+      },
+      {
+        type: "h2",
+        text: "Common mistakes",
+      },
+      {
+        type: "list",
+        items: [
+          "Importing every Google campaign, including the ones that don't work.",
+          "Leaving the imported Google budget, which won't spend and gives a false sense of scale.",
+          "Skipping UET and call tracking, then guessing whether it works.",
+          "Ignoring the search terms report. Bing's matching can be just as loose as Google's.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Your first 30 days",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Pick your best-performing Google campaign.",
+          "Import it into Microsoft Advertising.",
+          "Lower the budget and check location and network settings.",
+          "Add your negative keyword list.",
+          "Install the UET tag and set up call tracking.",
+          "Add LinkedIn profile bid adjustments for business owners and finance roles.",
+          "Review search terms weekly.",
+          "At day 30, compare cost per lead to Google.",
+        ],
+      },
+      {
+        type: "cta",
+        title: "Thinking about adding Bing?",
+        text: "Book a call. I'll look at your current paid search and tell you whether Bing is likely to add clients in your market.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Is Bing Ads cheaper than Google Ads for accountants?",
+            "Clicks are often cheaper because fewer firms bid on Bing, but there are fewer searches. Test it alongside Google, not instead of it.",
+          ],
+          [
+            "Can I copy my Google Ads campaigns to Bing?",
+            "Yes. Microsoft Advertising has a Google import tool. Review budgets, locations and networks after importing.",
+          ],
+          [
+            "Do Bing Ads show up in Copilot?",
+            "Microsoft shows ads across its search and AI products, including Copilot. Your search campaigns can appear there depending on your settings.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "meta-ads-account-restricted-accounting-firms",
+    tag: "Facebook Ads",
+    title: "How to Fix a Restricted Meta Ads Account (for Accounting Firms)",
+    date: "July 25, 2025",
+    excerpt: "Your Meta ad account got restricted. Here's why it happens to accounting and tax firms, how to request a review, and how to stay out of trouble after.",
+    metaTitle: "Meta Ads Account Restricted? A Fix Guide for Accounting Firms",
+    metaDescription: "Why accounting and tax firms get Meta ad accounts restricted, how to request a review in Account Quality, and what to change so it doesn't happen again.",
+    image: "/blog-meta-ads-account-restricted-accounting-firms.webp",
+    imageAlt: "How to fix a restricted Meta ads account for accounting and tax firms",
+    summary: [
+      "Check Account Quality first. It tells you what's restricted and why, and where to request a review.",
+      "Tax ads get flagged for implying someone's financial situation, promising outcomes, or the wrong ad category.",
+      "Don't open a new ad account to get around it. Fix the issue, request one review, and keep records.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Meta is strict with anything that looks like financial services, and tax and accounting ads land right in that zone. I've seen a client's ad account deactivated because one ad implied a guarantee. One ad, and the whole account went down.",
+      },
+      {
+        type: "p",
+        text: "So if your account got restricted, you're not alone. Here's how to get it back.",
+      },
+      {
+        type: "h2",
+        text: "First, find out what's actually restricted",
+      },
+      {
+        type: "p",
+        text: "A restriction can apply to an ad, an ad account, your personal profile, a Page or the whole Business Account. Each one is handled a little differently. Open Account Quality (now part of Business Support Home in Meta Business Suite) and look at:",
+      },
+      {
+        type: "list",
+        items: [
+          "Which asset is restricted.",
+          "The reason Meta gives.",
+          "Whether there's a \"Request review\" option.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Only admins can request a review, so make sure the right person is logged in.",
+      },
+      {
+        type: "h2",
+        text: "Why accounting and tax firms get restricted",
+      },
+      {
+        type: "h3",
+        text: "Implying someone's personal financial situation",
+      },
+      {
+        type: "p",
+        text: "Meta doesn't allow ads that assert or imply personal attributes, and that includes financial status. \"Are you behind on your taxes?\" or \"Drowning in tax debt?\" talks directly about the reader's finances. Rewrite to talk about the situation instead: \"Help for business owners with unfiled returns.\"",
+      },
+      {
+        type: "h3",
+        text: "Promising outcomes",
+      },
+      {
+        type: "p",
+        text: "Guaranteed refunds, guaranteed savings, or \"we'll make your IRS problem go away\" can get ads rejected and accounts restricted. This is the one that took down my client's account.",
+      },
+      {
+        type: "h3",
+        text: "The wrong special ad category",
+      },
+      {
+        type: "p",
+        text: "Meta requires advertisers based in or targeting the US to use the Financial products and services special ad category for ads in that category. That category limits some targeting options. If Meta decides your campaign belongs there and you didn't select it, ads can get rejected. If you advertise to US audiences and get flagged, select it rather than fight it.",
+      },
+      {
+        type: "h3",
+        text: "Account and payment issues",
+      },
+      {
+        type: "p",
+        text: "New ad accounts that spend a lot quickly, failed payments, or logins from unusual places can all trigger restrictions that have nothing to do with your ads. These are usually solved with identity or payment verification.",
+      },
+      {
+        type: "h2",
+        text: "How to request a review",
+      },
+      {
+        type: "olist",
+        items: [
+          [
+            "Fix the problem first.",
+            "Edit or delete the flagged ads and check your landing page for the same wording.",
+          ],
+          [
+            "Open Account Quality.",
+            "Go to the restricted asset and select Request review.",
+          ],
+          [
+            "Follow the steps.",
+            "Meta may ask you to confirm your identity or business. Use documents that match your business name exactly.",
+          ],
+          [
+            "Keep it short and factual.",
+            "Say what was flagged, what you changed, and that you've reviewed the policy.",
+          ],
+          [
+            "Wait for the decision.",
+            "Don't keep submitting while a review is open.",
+          ],
+        ],
+      },
+      {
+        type: "p",
+        text: "Act quickly. You generally have about 180 days to request a review, and accounts that stay restricted can end up permanently disabled.",
+      },
+      {
+        type: "h2",
+        text: "What not to do",
+      },
+      {
+        type: "list",
+        items: [
+          "**Don't create a new ad account or Business Account to get around it.** Meta can see the connection, and it can turn a temporary restriction into a permanent ban.",
+          "**Don't run the same ad copy on another account.** Fix the copy first.",
+          "**Don't use someone else's profile to keep advertising** without being added properly to the business.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "How to stay out of trouble",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Write about situations, not the reader's finances (\"business owners with unfiled returns\", not \"your tax debt\").",
+          "No guarantees, refunds or outcome promises.",
+          "Use the Financial products and services category for US audiences when it applies.",
+          "Keep your landing page consistent with your ad, with your firm name and contact details.",
+          "Verify your Business Account before you scale spend.",
+          "Add a second admin so you're never locked out.",
+        ],
+      },
+      {
+        type: "p",
+        text: "For how we structure Facebook campaigns for accounting firms from the start, see our [complete guide to Facebook ads for accountants](/blog/facebook-ads-for-accountants).",
+      },
+      {
+        type: "cta",
+        title: "Account restricted and stuck?",
+        text: "Book a call. I'll look at the notice and your ads with you and help you work out what to change before you request a review.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "How long does a Meta account review take?",
+            "It varies from a day to a few weeks. Submit one request with the fix already made and wait for the decision.",
+          ],
+          [
+            "Do accounting firms have to use the special ad category?",
+            "If you're based in or targeting the US and your ads fall under financial products and services, Meta requires it. Tax and accounting ads are often treated that way.",
+          ],
+          [
+            "Can I appeal again if the review fails?",
+            "Sometimes, depending on what Meta shows in Account Quality. Only do it if you've found and fixed something new.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "claude-seo-for-accountants",
+    tag: "GEO (AI SEO)",
+    title: "Claude SEO for Accountants: How to Get Recommended by Claude",
+    date: "November 14, 2025",
+    excerpt: "How Claude finds and cites websites, and what accounting and tax firms can do to show up when someone asks Claude for an accountant.",
+    metaTitle: "Claude SEO for Accountants: Get Recommended by Claude",
+    metaDescription: "How Claude's web search works and what accounting firms can do to get cited: Brave Search, crawler access, clear service pages and third-party mentions.",
+    image: "/blog-claude-seo-for-accountants.webp",
+    imageAlt: "Claude SEO for accountants: how to get your firm recommended by Claude",
+    summary: [
+      "When Claude searches the web, it uses Brave Search. If you don't show up in Brave, Claude can't cite you.",
+      "Claude searches less often than ChatGPT, mostly for local, comparison and \"best\" type questions.",
+      "Allow Claude's crawlers, build clear service and location pages, and earn mentions on other sites.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "More business owners are asking AI tools for recommendations. Two of my biggest leads this year came from ChatGPT. Claude works differently from ChatGPT, though, so it's worth understanding how it finds firms.",
+      },
+      {
+        type: "h2",
+        text: "How Claude finds websites",
+      },
+      {
+        type: "p",
+        text: "When Claude decides a question needs current information, it searches the web and cites its sources. Anthropic lists Brave Search as its web search provider. So for Claude, ranking in Brave Search matters more than ranking in Google or Bing.",
+      },
+      {
+        type: "p",
+        text: "That's the big difference. Most firms have never checked how they show up on Brave. Go to search.brave.com and search for your main services and city. That's roughly what Claude sees.",
+      },
+      {
+        type: "h2",
+        text: "When Claude searches (and when it doesn't)",
+      },
+      {
+        type: "p",
+        text: "Claude doesn't search for every question. One study reported by Search Engine Land found Claude used web search in about 37% of prompts, compared to about 90% for ChatGPT. It searched most when the prompt asked about rankings, comparisons, locations or anything recent.",
+      },
+      {
+        type: "p",
+        text: "For accountants, that's good news. The questions that matter to you are exactly the ones that trigger a search:",
+      },
+      {
+        type: "list",
+        items: [
+          "\"Best CPA for small businesses in Austin\"",
+          "\"Accountant who handles back taxes near me\"",
+          "\"Cross-border tax accountant for US citizens in Canada\"",
+        ],
+      },
+      {
+        type: "p",
+        text: "General questions like \"what is a 1099\" usually get answered from Claude's own knowledge, with no citations.",
+      },
+      {
+        type: "h2",
+        text: "Step 1: Let Claude's crawlers in",
+      },
+      {
+        type: "p",
+        text: "Check your robots.txt file. Anthropic uses ClaudeBot for training, Claude-SearchBot for search and Claude-User when a person asks Claude to fetch a page. If you block them, you're making it harder to be found.",
+      },
+      {
+        type: "p",
+        text: "Brave's own crawler follows the rules you set for Googlebot, so if Google can't crawl a page, Brave won't either.",
+      },
+      {
+        type: "h2",
+        text: "Step 2: Make your service pages easy to quote",
+      },
+      {
+        type: "p",
+        text: "AI tools pull from pages that answer a question clearly. For each main service, have a page that says in plain words:",
+      },
+      {
+        type: "checklist",
+        items: [
+          "What the service is and who it's for.",
+          "Where you serve (city, state, or remote across the US and Canada).",
+          "What it costs, or at least a starting price.",
+          "What makes you different, in one or two sentences.",
+          "A short FAQ with real questions clients ask.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A page titled \"Services\" with a list of 20 bullet points is hard to cite. A page called \"Back Tax Help for Business Owners in Dallas\" is easy.",
+      },
+      {
+        type: "h2",
+        text: "Step 3: Get mentioned on other sites",
+      },
+      {
+        type: "p",
+        text: "AI tools trust what other sites say about you. Reviews, local directories, industry associations, podcast guest spots and articles that mention your firm all help. People don't trust companies, people trust people, and AI tools work the same way. A firm mentioned in five trusted places looks more credible than one that only talks about itself.",
+      },
+      {
+        type: "h2",
+        text: "Step 4: Keep your details consistent",
+      },
+      {
+        type: "p",
+        text: "Your firm name, address, phone number and services should match across your website, Google Business Profile, Bing Places, Apple Business Connect and directories. Mismatched details make it harder for any AI tool to be confident it has the right firm.",
+      },
+      {
+        type: "p",
+        text: "We cover the same groundwork for ChatGPT in our [ChatGPT SEO guide for accountants](/blog/chatgpt-seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Step 5: Track it",
+      },
+      {
+        type: "p",
+        text: "You can test manually by asking Claude the questions your clients would ask, every month, and noting who it recommends. That gets tedious fast. Tools like [Search Atlas](nofollow:https://searchatlas.com) track how often AI tools mention and cite your firm across many prompts, which makes it much easier to see if your changes are working.",
+      },
+      {
+        type: "cta",
+        title: "Want to know if AI tools recommend your firm?",
+        text: "Book a call and I'll show you how your firm shows up in Claude, ChatGPT and Google's AI answers, and what to fix first.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "Does Claude use Google search results?",
+            "No. Anthropic lists Brave Search as Claude's web search provider, so Brave rankings matter most.",
+          ],
+          [
+            "Should I block ClaudeBot?",
+            "Blocking ClaudeBot only affects training. Claude-SearchBot and Claude-User are the ones tied to search and live page fetches. Most firms that want to be found should allow them.",
+          ],
+          [
+            "Is Claude SEO different from regular SEO?",
+            "The basics are the same: clear pages, crawl access, reviews and mentions. The difference is checking Brave Search, and writing pages that answer local and comparison questions directly.",
+          ],
+        ],
+      },
+    ],
+  },
+  {
+    slug: "google-ai-search-aeo-for-accountants",
+    tag: "GEO (AI SEO)",
+    title: "Google AI Search (AEO) for Accountants: How to Show Up in AI Overviews",
+    date: "October 31, 2025",
+    excerpt: "How Google's AI Overviews and AI Mode pick sources, and what accounting and tax firms can do to get cited in Google's AI answers.",
+    metaTitle: "Google AI Search (AEO) for Accountants: AI Overviews Guide",
+    metaDescription: "How accounting firms get cited in Google AI Overviews and AI Mode: indexing, answer-first pages, FAQs, Google Business Profile, reviews and tracking.",
+    image: "/blog-google-ai-search-aeo-for-accountants.webp",
+    imageAlt: "Google AI search (AEO) for accountants: how to show up in AI Overviews and AI Mode",
+    summary: [
+      "Google's AI Overviews and AI Mode are built on its normal ranking systems. Good SEO is still the foundation.",
+      "To be cited, a page has to be indexed and eligible for a snippet. Then it has to answer the question clearly.",
+      "Answer-first pages, real FAQs, a strong Google Business Profile and reviews do most of the work.",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Search \"how much does a CPA charge for a business tax return\" and Google often answers before you scroll. That's an AI Overview. Google's AI Mode goes further and turns search into a conversation. Both cite websites. The question is whether one of them is yours.",
+      },
+      {
+        type: "p",
+        text: "This is what people call AEO, answer engine optimization. Now, it sounds new, but most of it is SEO done properly.",
+      },
+      {
+        type: "h2",
+        text: "How Google picks sources for AI answers",
+      },
+      {
+        type: "p",
+        text: "Google says its AI features are built on its core ranking and quality systems, so its usual SEO guidance still applies. To be shown as a supporting link, a page has to be indexed and eligible to appear in Google Search with a snippet.",
+      },
+      {
+        type: "p",
+        text: "So if your site has technical problems, thin pages or no clear answers, fix those first. There's no special AI trick that skips them.",
+      },
+      {
+        type: "h2",
+        text: "What accountants can do",
+      },
+      {
+        type: "h3",
+        text: "1. Answer the question in the first two sentences",
+      },
+      {
+        type: "p",
+        text: "AI Overviews pull short, direct answers. Put the answer first, then explain. Instead of a long intro about your firm's history, start with: \"Most CPAs charge $1,000 to $3,000 for a small business tax return, depending on complexity.\"",
+      },
+      {
+        type: "h3",
+        text: "2. Build pages around real client questions",
+      },
+      {
+        type: "p",
+        text: "Look at the \"People also ask\" box for your services, and at the questions clients ask on sales calls. Each important question deserves a clear answer on your site, either on its own page or in a section of a service page.",
+      },
+      {
+        type: "list",
+        items: [
+          "\"How far back can I file unfiled tax returns?\"",
+          "\"Do I need a CPA for an S corp?\"",
+          "\"What happens if I don't file a T2 on time?\"",
+        ],
+      },
+      {
+        type: "h3",
+        text: "3. Add a short FAQ to each service page",
+      },
+      {
+        type: "p",
+        text: "Four to six real questions, answered in two or three sentences each. Keep answers in plain text on the page, not hidden behind images or accordions that don't load. If you add FAQ structured data, make sure it matches what's visible on the page.",
+      },
+      {
+        type: "h3",
+        text: "4. Strengthen your Google Business Profile",
+      },
+      {
+        type: "p",
+        text: "For local searches, Google's AI answers lean on Business Profiles and reviews. Make sure your categories, services, hours and description are complete, and ask happy clients for reviews that mention the service they used.",
+      },
+      {
+        type: "h3",
+        text: "5. Show you're the real thing",
+      },
+      {
+        type: "p",
+        text: "Accounting is a high-trust vertical. Add author names with credentials to articles, a real About page, your license or designation where relevant, and real client results. Pages that show experience are easier for Google to trust and cite.",
+      },
+      {
+        type: "h3",
+        text: "6. Keep important information current",
+      },
+      {
+        type: "p",
+        text: "Tax content goes stale fast. Update deadlines, thresholds and IRS or CRA rules each year, and change the date when you do.",
+      },
+      {
+        type: "h2",
+        text: "How to track it",
+      },
+      {
+        type: "p",
+        text: "Google counts traffic from AI Overviews and AI Mode inside the regular Web search numbers in Search Console. It doesn't split them out, so watch for pages that gain impressions on question-style searches.",
+      },
+      {
+        type: "p",
+        text: "To see whether you're actually being cited, you need a separate tool. [Search Atlas](nofollow:https://searchatlas.com) tracks your visibility in AI answers across Google and other AI tools, so you can see which questions mention you and which mention your competitors.",
+      },
+      {
+        type: "h2",
+        text: "AEO vs. GEO",
+      },
+      {
+        type: "p",
+        text: "You'll see both terms. AEO usually means showing up in answer features like Google's AI Overviews. GEO, generative engine optimization, usually means AI chat tools like ChatGPT and Claude. The work overlaps a lot. If you want the ChatGPT side, start with our [ChatGPT SEO guide for accountants](/blog/chatgpt-seo-for-accountants).",
+      },
+      {
+        type: "h2",
+        text: "Quick checklist",
+      },
+      {
+        type: "checklist",
+        items: [
+          "Key pages indexed in Google Search Console.",
+          "Each service page answers the main question in its first two sentences.",
+          "A real FAQ on every service page.",
+          "Google Business Profile complete, with recent reviews.",
+          "Author names and credentials on articles.",
+          "Tax figures and deadlines updated this year.",
+          "AI visibility tracked monthly.",
+        ],
+      },
+      {
+        type: "cta",
+        title: "Want to see where Google's AI answers mention you?",
+        text: "Book a call and I'll show you how your firm shows up in AI Overviews, ChatGPT and Claude, and the pages to fix first.",
+        label: "Book a strategy call",
+        to: "/strategy",
+      },
+      {
+        type: "faq",
+        items: [
+          [
+            "What is AEO for accountants?",
+            "Answer engine optimization means structuring your site so Google's AI Overviews and AI Mode can quote and cite it. It's built on regular SEO.",
+          ],
+          [
+            "Can I opt in to AI Overviews?",
+            "There's no opt-in. If your page is indexed and eligible for a snippet, it can be used. Google does give site owners controls to limit how content appears in its AI features.",
+          ],
+          [
+            "Do AI Overviews reduce clicks to my site?",
+            "Often, for simple questions. But being the cited source still builds trust, and people who click through tend to be further along.",
+          ],
+        ],
       },
     ],
   },

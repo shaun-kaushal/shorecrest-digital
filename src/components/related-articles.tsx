@@ -11,10 +11,13 @@ export function RelatedArticles({
   title,
   intro,
   slugs,
+  showMoreLink = true,
 }: {
   title: string;
   intro: string;
   slugs: string[];
+  /** Silo pages link to one article only, so they can hide the blog link. */
+  showMoreLink?: boolean;
 }) {
   const posts = slugs
     .map((slug) => getBlogPost(slug))
@@ -30,8 +33,12 @@ export function RelatedArticles({
           <p className={`mt-[18px] text-lg ${INK_SOFT}`}>{intro}</p>
         </div>
         <ul
-          className={`mt-12 grid gap-6 sm:grid-cols-2 ${
-            posts.length >= 3 ? "lg:grid-cols-3" : "mx-auto max-w-[760px]"
+          className={`mt-12 grid gap-6 ${
+            posts.length === 1
+              ? "mx-auto max-w-[400px]"
+              : posts.length >= 3
+                ? "sm:grid-cols-2 lg:grid-cols-3"
+                : "mx-auto max-w-[760px] sm:grid-cols-2"
           }`}
         >
           {posts.map((post) => (
@@ -40,11 +47,13 @@ export function RelatedArticles({
             </li>
           ))}
         </ul>
-        <div className="mt-12 text-center">
-          <Link to="/blog" className="btn-gold">
-            View more articles
-          </Link>
-        </div>
+        {showMoreLink && (
+          <div className="mt-12 text-center">
+            <Link to="/blog" className="btn-gold">
+              View more articles
+            </Link>
+          </div>
+        )}
       </div>
     </section>
   );

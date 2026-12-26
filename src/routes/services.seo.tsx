@@ -140,6 +140,14 @@ const callIncludes = [
 
 const faqs: [string, string][] = [
   [
+    "What does an SEO agency for accountants do?",
+    "We pick the specialty your firm should own in search, rewrite your service pages, build location and question pages, fix technical issues, earn links and track which pages bring in consultations. The goal is clients from Google without paying per click.",
+  ],
+  [
+    "Why hire an SEO agency that specializes in accountants?",
+    "General SEO agencies chase traffic. We specialize in accounting, bookkeeping and tax firms, so we target the searches that turn into high-value clients, not the ones that bring in price shoppers.",
+  ],
+  [
     "What does Google SEO include?",
     "Positioning your firm around a clear specialty, rewriting your website around your clients’ problems, a strong page for every service you want to grow, content that answers the questions clients search, your Google Business Profile and reviews, and the backlinks and internal links that build authority.",
   ],
@@ -168,15 +176,15 @@ const faqs: [string, string][] = [
 export const Route = createFileRoute("/services/seo")({
   head: () =>
     pageHead({
-      title: "Google SEO for Accounting Firms | Shorecrest Digital",
+      title: "SEO Agency for Accountants | Shorecrest Digital",
       description:
-        "Rank on Google for the services you want to grow. Google SEO for Enrolled Agents, tax, CPA and accounting firms across the US and Canada.",
+        "Shorecrest is an SEO agency for accountants. We help Enrolled Agents, tax, CPA and accounting firms across the US and Canada rank on Google for the services they want to grow.",
       path: "/services/seo",
       jsonLd: [
         serviceJsonLd({
-          name: "Google SEO for Accounting Firms",
+          name: "SEO Agency for Accountants",
           serviceType: "Search engine optimization",
-          description: "Rank on Google for the services you want to grow. Google SEO for Enrolled Agents, tax, CPA and accounting firms across the US and Canada.",
+          description: "Shorecrest is an SEO agency for accountants. We help Enrolled Agents, tax, CPA and accounting firms across the US and Canada rank on Google for the services they want to grow.",
           path: "/services/seo",
         }),
         breadcrumbJsonLd([
@@ -192,9 +200,9 @@ function GoogleSeoPage() {
   return (
     <main>
       <ServiceHero
-        eyebrow="Google SEO For Accounting Firms"
-        title="Get Found On Google By The Clients You Want Most"
-        lede="Business owners search Google before they call an accountant. We help Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada rank for the services they want to grow, so the right clients find them first."
+        eyebrow="SEO Agency For Accountants"
+        title="The SEO Agency For Accountants Who Want To Be Found First"
+        lede="We’re an SEO agency for accountants. Business owners search Google before they call an accountant. We help Enrolled Agents, tax firms, CPA firms and accounting firms across the US and Canada rank for the services they want to grow, so the right clients find them first."
         badges={["Google Search Rankings", "Google Business Profile", "Service & Content Pages"]}
         visual={<MapPackMockup />}
       />
@@ -241,7 +249,7 @@ function GoogleSeoPage() {
         />
       </Transparency>
       <WhyShorecrest
-        title="Why Shorecrest For Google SEO?"
+        title="Why Accountants Choose Shorecrest As Their SEO Agency"
         intro="We don’t chase every keyword. We make your firm the obvious answer on Google for the clients you want most."
         items={whyUs}
         testimonial={{
@@ -257,15 +265,12 @@ function GoogleSeoPage() {
         }}
       />
       <TaxServices title="SEO Works For The Services You Want More Of" />
-      <ServiceRelatedLinks current="/services/seo" cases={["/results/mybookly", "/results/hoang-dieu-cpa", "/results/streamline-accounting"]} />
+      <ServiceRelatedLinks current="/services/seo" cases={["/results/mybookly", "/results/hoang-dieu-cpa", "/results/streamline-accounting"]} hideOtherServices />
       <RelatedArticles
-        title="Google SEO Guides For Accounting Firms"
-        intro="Practical reads on getting found on Google and turning visitors into consultations."
-        slugs={[
-          "review-gating-accounting-firms",
-          "gbp-phone-calls",
-          "accounting-website-conversion",
-        ]}
+        title="Doing SEO Yourself?"
+        intro="Our complete guide covers the keywords, pages, local SEO and links we use for accounting firms."
+        slugs={["seo-for-accountants"]}
+        showMoreLink={false}
       />
       <BookCall
         title="See Where Your Firm Ranks Today"

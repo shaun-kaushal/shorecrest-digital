@@ -133,6 +133,14 @@ const callIncludes = [
 
 const faqs: [string, string][] = [
   [
+    "What does a Facebook ads agency for accountants do?",
+    "We pick the services and clients to target, build the offer, write and script the ads, produce the creative, set up lead forms with screening questions and manage the campaigns every week. You get screened consultations with business owners, without running Ads Manager yourself.",
+  ],
+  [
+    "Why hire a Facebook ads agency that specializes in accountants?",
+    "Meta is strict with financial services ads, and tax ads are easy to get flagged. We specialize in accounting, bookkeeping and tax firms, so we know which offers work, how to write compliant copy and how to screen out the wrong leads.",
+  ],
+  [
     "How are Facebook leads different from Google Ads leads?",
     "Google Ads reaches people who are already searching for an accountant. Facebook reaches business owners who know they have a problem but haven’t started looking yet. That means less competition, but the ad and the offer have to do more of the work, which is why we match every campaign to how urgent the problem feels.",
   ],
@@ -161,15 +169,15 @@ const faqs: [string, string][] = [
 export const Route = createFileRoute("/services/facebook-ads")({
   head: () =>
     pageHead({
-      title: "Facebook Ads for Accounting Firms | Shorecrest Digital",
+      title: "Facebook Ads Agency for Accountants | Shorecrest Digital",
       description:
-        "Facebook and Instagram ads that reach business owners before they start shopping for an accountant, with every lead screened before it reaches you.",
+        "Shorecrest is a Facebook ads agency for accountants. We run Facebook and Instagram ads that reach business owners before they shop around, with every lead screened.",
       path: "/services/facebook-ads",
       jsonLd: [
         serviceJsonLd({
-          name: "Facebook Ads for Accounting Firms",
+          name: "Facebook Ads Agency for Accountants",
           serviceType: "Facebook and Instagram advertising",
-          description: "Facebook and Instagram ads that reach business owners before they start shopping for an accountant, with every lead screened before it reaches you.",
+          description: "Shorecrest is a Facebook ads agency for accountants. We run Facebook and Instagram ads that reach business owners before they shop around, with every lead screened.",
           path: "/services/facebook-ads",
         }),
         breadcrumbJsonLd([
@@ -185,9 +193,9 @@ function FacebookAdsPage() {
   return (
     <main>
       <ServiceHero
-        eyebrow="Facebook & Instagram Ads For Accounting Firms"
-        title="Reach Business Owners Before They Start Shopping For An Accountant"
-        lede="Most business owners don’t search for a new accountant until something goes wrong with the IRS or the CRA. We put your firm in front of them on Facebook and Instagram first, with offers built around the clients you want and every lead screened before it reaches your calendar."
+        eyebrow="Facebook Ads Agency For Accountants"
+        title="The Facebook Ads Agency For Accountants Who Want Owners Before They Shop Around"
+        lede="We’re a Facebook ads agency for accountants. Most business owners don’t search for a new accountant until something goes wrong with the IRS or the CRA. We put your firm in front of them on Facebook and Instagram first, with offers built around the clients you want and every lead screened before it reaches your calendar."
         badges={["Facebook & Instagram Ads", "Lead Screening", "Fast Follow-Up"]}
         visual={<LeadScreeningMockup />}
       />
@@ -229,7 +237,7 @@ function FacebookAdsPage() {
         />
       </Transparency>
       <WhyShorecrest
-        title="Why Shorecrest For Facebook Ads?"
+        title="Why Accountants Choose Shorecrest As Their Facebook Ads Agency"
         intro="We don’t just run ads. We build the offer, the creative, the screening and the follow-up so the right clients end up on your calendar."
         items={whyUs}
         testimonial={{
@@ -245,15 +253,12 @@ function FacebookAdsPage() {
         }}
       />
       <TaxServices title="Facebook Ads Work For The Services You Want More Of" />
-      <ServiceRelatedLinks current="/services/facebook-ads" cases={["/results/t-ledger-accounting", "/results/mybookly", "/results/streamline-accounting"]} />
+      <ServiceRelatedLinks current="/services/facebook-ads" cases={["/results/t-ledger-accounting", "/results/mybookly", "/results/streamline-accounting"]} hideOtherServices />
       <RelatedArticles
-        title="Facebook Ads Guides For Accounting Firms"
-        intro="Practical reads on the offers and follow-up that turn Facebook leads into clients."
-        slugs={[
-          "facebook-ads-for-accountants",
-          "accounting-firm-offers",
-          "facebook-ads-vs-google-ads-vs-seo",
-        ]}
+        title="Running Facebook Ads Yourself?"
+        intro="Our complete guide covers the offers, targeting, creative and lead screening we use for accounting firms."
+        slugs={["facebook-ads-for-accountants"]}
+        showMoreLink={false}
       />
       <BookCall
         title="See What Facebook Ads Could Do For Your Firm"

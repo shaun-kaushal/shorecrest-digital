@@ -3,7 +3,6 @@ import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useState } from "react";
 import {
   AUTHOR,
-  blogPosts,
   getBlogPost,
   LEGACY_SLUGS,
   getToc,
@@ -11,11 +10,14 @@ import {
   slugify,
   stripLinks,
   INLINE_LINK,
+  INLINE_BOLD,
+  NOFOLLOW_PREFIX,
   type BlogBlock,
   type BlogPost,
 } from "@/lib/blog-posts";
 import { absUrl, faqJsonLd, pageHead } from "@/lib/seo";
 import { BlogRelatedLinks } from "@/components/related-links";
+import { siloLinks } from "@/lib/silos";
 import shaun from "@/assets/shaun-kaushal-avatar.webp";
 
 export const Route = createFileRoute("/blog/$slug")({
@@ -30,11 +32,12 @@ export const Route = createFileRoute("/blog/$slug")({
     }
     const post = getBlogPost(params.slug);
     if (!post) throw notFound();
-    const index = blogPosts.findIndex((p) => p.slug === params.slug);
+    // Prev / next follow the article's silo circle (see src/lib/silos.ts).
+    const links = siloLinks(params.slug);
     return {
       post,
-      prev: index < blogPosts.length - 1 ? blogPosts[index + 1] : null,
-      next: index > 0 ? blogPosts[index - 1] : null,
+      prev: links?.prev ? (getBlogPost(links.prev) ?? null) : null,
+      next: links?.next ? (getBlogPost(links.next) ?? null) : null,
     };
   },
   head: ({ loaderData, params }) => {
@@ -138,25 +141,40 @@ function Dial({
   );
 }
 
-/** Renders article text, turning [anchor](/path) markup into links. */
+/** Renders article text, turning [anchor](/path) and **bold** markup into elements. */
 function RichText({ text }: { text: string }) {
   const parts: React.ReactNode[] = [];
+  const pattern = new RegExp(`${INLINE_LINK.source}|${INLINE_BOLD.source}`, "g");
   let last = 0;
-  for (const m of text.matchAll(INLINE_LINK)) {
+  for (const m of text.matchAll(pattern)) {
     const i = m.index ?? 0;
     if (i > last) parts.push(text.slice(last, i));
-    const [, label, href] = m;
-    const external = /^https?:/.test(href);
-    parts.push(
-      <a
-        key={i}
-        href={href}
-        {...(external ? { target: "_blank", rel: "noopener" } : {})}
-        className="font-semibold text-[#7a5a14] underline decoration-[#a8823a]/60 underline-offset-4 hover:decoration-[#a8823a]"
-      >
-        {label}
-      </a>,
-    );
+    if (m[3] !== undefined) {
+      parts.push(
+        <strong key={i} className="font-semibold text-cream-foreground">
+          {m[3]}
+        </strong>,
+      );
+    } else {
+      const label = m[1];
+      const nofollow = m[2].startsWith(NOFOLLOW_PREFIX);
+      const href = nofollow ? m[2].slice(NOFOLLOW_PREFIX.length) : m[2];
+      const external = /^https?:/.test(href);
+      const rel = [nofollow ? "nofollow" : "", external ? "noopener" : ""]
+        .filter(Boolean)
+        .join(" ");
+      parts.push(
+        <a
+          key={i}
+          href={href}
+          {...(external ? { target: "_blank" } : {})}
+          {...(rel ? { rel } : {})}
+          className="font-semibold text-[#7a5a14] underline decoration-[#a8823a]/60 underline-offset-4 hover:decoration-[#a8823a]"
+        >
+          {label}
+        </a>,
+      );
+    }
     last = i + m[0].length;
   }
   if (!parts.length) return <>{text}</>;
