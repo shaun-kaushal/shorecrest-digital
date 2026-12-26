@@ -15,13 +15,15 @@ import {
   type Step,
   type Testimonial,
 } from "@/components/service-landing";
+import { IndustryLeadCard, type IndustryLead } from "@/components/industry-hero-visual";
 
 /* One template for every "Industries" page. Each page passes its own copy. */
 
 export type PersonaHero =
   | { kind: "photo"; image: HeroImage }
   | { kind: "stat"; firm: string; stat: string; statLabel: string; detail: string }
-  | { kind: "steps"; title: string; steps: string[] };
+  | { kind: "steps"; title: string; steps: string[] }
+  | { kind: "lead"; lead: IndustryLead };
 
 export type PersonaData = {
   eyebrow: string;
@@ -98,6 +100,7 @@ const callIncludes = [
 ];
 
 function HeroCard({ hero }: { hero: Exclude<PersonaHero, { kind: "photo" }> }) {
+  if (hero.kind === "lead") return <IndustryLeadCard lead={hero.lead} />;
   return (
     <figure className="relative mx-auto w-full max-w-[440px]">
       <div className="rounded-[14px] border border-white/10 bg-navy p-8 shadow-[10px_10px_0_0_var(--color-gold)] sm:p-10">

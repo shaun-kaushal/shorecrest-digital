@@ -151,7 +151,7 @@ const base: PersonaData = {
       "Yes. We also work with CPA firms, tax preparation firms, cross-border firms, tax resolution firms and tax planning firms."
     ]
   ],
-  "hero": { kind: "photo", image: { src: "/wajahat-t-ledger.webp", alt: "Wajahat Ajmal, Owner of T-Ledger Accounting", width: 300, height: 300, caption: "T-Ledger Accounting", subcaption: "Wajahat Ajmal, Owner", stat: "4.1x", statLabel: "Return in 90 days" } },
+  "hero": { kind: "lead", lead: {"initials": "JM", "name": "New lead: James M.", "source": "From Google search", "channel": "search", "answers": [["Situation", "IRS notice received"], ["Unfiled years", "3"], ["Business owner", "Yes, self-employed"]], "booked": "Qualified · consult booked", "when": "Monday, 11:00 AM", "pill": "4.1x return in 90 days"} },
   "testimonial": wajahat,
   "steps": defaultSteps
 };

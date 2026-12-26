@@ -12,6 +12,7 @@ import {
   type Solution,
   type Step,
 } from "@/components/service-landing";
+import { IndustryLeadCard } from "@/components/industry-hero-visual";
 import { answerFor, callTextFor, copyFor } from "@/components/persona-copy";
 
 const problems = [
@@ -184,16 +185,7 @@ function CpaFirmsPage() {
         title="A Steady Flow Of Business Tax Clients, Without Relying On Referrals"
         lede="Most CPA firms grow on referrals, and referrals don’t show up on schedule. We build the marketing that brings in higher-value business clients on a predictable basis, so partners spend their time on billable work instead of chasing the next engagement."
         badges={["Facebook & Instagram Ads", "Google Ads", "SEO & AI SEO"]}
-        image={{
-          src: "/ada-zhang-streamline.webp",
-          alt: "Ada Z., Director at Streamline Accounting",
-          width: 760,
-          height: 953,
-          caption: "Streamline Accounting",
-          subcaption: "Ada Z., Director",
-          stat: "3.9x",
-          statLabel: "Return in 90 days",
-        }}
+        visual={<IndustryLeadCard lead={{"initials": "MK", "name": "New lead: Michael K.", "source": "From Google search", "channel": "search", "answers": [["Entity", "Corporation"], ["Revenue", "$1M to $5M"], ["Needs", "Year-round tax + advisory"]], "booked": "Qualified · partner call booked", "when": "Thursday, 2:00 PM", "pill": "3.9x return in 90 days"}} />}
       />
       <Problems
         title="Why Growing A CPA Firm Is Harder Than It Should Be"

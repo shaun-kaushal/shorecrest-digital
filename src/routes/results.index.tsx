@@ -79,39 +79,14 @@ function ResultsIndex() {
         </div>
       </section>
 
-      <section className="mx-auto max-w-3xl px-6 pt-16 text-center">
-        <h2 className="text-3xl">How to read these case studies</h2>
-        <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-          Each case study covers one firm: who they are, the problem they had
-          getting new clients, what we built and what happened. Results come
-          from the firm's own booked consultations and signed clients, so the
-          numbers reflect real business and not clicks or impressions.
-        </p>
-        <p className="mt-4 text-base leading-relaxed text-muted-foreground">
-          Every firm and market is different, and these results are not a
-          guarantee. They show what a focused system can do when the offer,
-          the ads and the follow-up all work together. Two of the studies came
-          from Google Ads, one from Facebook Ads and one from a full website,
-          Google Ads and SEO program.
-        </p>
-      </section>
-
-      <section className="mx-auto max-w-5xl px-6 pt-12 pb-16">
-        <ul className="space-y-6">
+      <section className="mx-auto max-w-5xl px-6 pt-16 pb-16">
+        <ul className="grid gap-6 md:grid-cols-2">
           {caseStudies.map((study) => (
             <li key={study.to}>
               <Link
                 to={study.to}
-                className="group grid overflow-hidden rounded-lg border border-border bg-navy transition-colors hover:border-gold/50 sm:grid-cols-[420px_1fr]"
+                className="group block h-full overflow-hidden rounded-lg border border-border bg-navy transition-colors hover:border-gold/50"
               >
-                <div
-                  aria-hidden="true"
-                  className="hero-bg flex h-48 items-center justify-center border-b border-border px-8 text-center sm:h-full sm:min-h-[230px] sm:border-r sm:border-b-0"
-                >
-                  <span className="font-display text-3xl leading-tight text-gold sm:text-4xl">
-                    {study.label}
-                  </span>
-                </div>
                 <div className="p-6 sm:p-8">
                   <p className="text-xs font-semibold uppercase tracking-[0.14em] text-muted-foreground">
                     {study.date} · {study.label}

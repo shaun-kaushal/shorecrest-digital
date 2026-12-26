@@ -151,7 +151,7 @@ const base: PersonaData = {
       "Yes. We also work with CPA firms, Enrolled Agents, tax preparation firms, cross-border firms and tax planning firms."
     ]
   ],
-  "hero": { kind: "steps", title: "How An Urgent Lead Becomes A Client", steps: ["Ad names the situation", "Prospect fills a short survey", "Lead is screened for fit", "Fast follow-up within minutes", "Consultation on your calendar"] },
+  "hero": { kind: "lead", lead: {"initials": "DW", "name": "New lead: Dana W.", "source": "Called from your ad", "channel": "call", "answers": [["Situation", "Balance owed to the IRS"], ["Notices received", "Yes"], ["Unfiled years", "2"]], "booked": "Qualified · consult booked", "when": "Today, 4:00 PM", "pill": "Follow-up within minutes"} },
   "testimonial": wajahat,
   "steps": defaultSteps
 };

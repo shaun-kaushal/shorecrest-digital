@@ -151,7 +151,7 @@ const base: PersonaData = {
       "Yes. We also work with CPA firms, Enrolled Agents, cross-border firms, tax resolution firms and tax planning firms."
     ]
   ],
-  "hero": { kind: "photo", image: { src: "/danny-mybookly.webp", alt: "Danny Khanna, Managing Director at MyBookly", width: 640, height: 853, caption: "MyBookly", subcaption: "Danny Khanna, Managing Director", stat: "4.2x", statLabel: "Return in 90 days" } },
+  "hero": { kind: "lead", lead: {"initials": "SL", "name": "New lead: Sarah L.", "source": "From your Facebook ad", "channel": "form", "answers": [["Return type", "Business + personal"], ["Current preparer", "Looking to switch"], ["Entity", "LLC, 2 owners"]], "booked": "Qualified · consult booked", "when": "Wednesday, 3:30 PM", "pill": "4.2x return in 90 days"} },
   "testimonial": danny,
   "steps": defaultSteps
 };

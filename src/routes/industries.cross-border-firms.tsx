@@ -151,7 +151,7 @@ const base: PersonaData = {
       "Yes. We also work with CPA firms, Enrolled Agents, tax preparation firms, tax resolution firms and tax planning firms."
     ]
   ],
-  "hero": { kind: "stat", firm: "Hoang Dieu CPA", stat: "12", statLabel: "Consultation requests in 45 days", detail: "BC cross-border tax firm, from Google Ads" },
+  "hero": { kind: "lead", lead: {"initials": "AT", "name": "New lead: Alex T.", "source": "From Google search", "channel": "search", "answers": [["Situation", "US citizen in Canada"], ["Filings needed", "1040 + T1"], ["Foreign accounts", "Yes, FBAR"]], "booked": "Qualified · consult booked", "when": "Thursday, 1:00 PM", "pill": "12 consults in 45 days"} },
   "testimonial": ada,
   "steps": defaultSteps
 };
