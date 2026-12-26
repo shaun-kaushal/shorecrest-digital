@@ -2,7 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { pageHead, organizationJsonLd } from "@/lib/seo";
 import shaun from "@/assets/shaun-kaushal-shorecrest.webp";
 import { WistiaVideo } from "@/components/wistia-video";
-import { RelatedArticles } from "@/components/related-articles";
 
 export const Route = createFileRoute("/")({
   head: () =>
@@ -589,6 +588,19 @@ function Home() {
                 qualified business owners on your calendar, and a system you
                 own.
               </p>
+              <p>
+                {/* Client Acquisition silo: the home page links to its hub article only */}
+                If you’d rather start on your own, I put everything we’ve
+                learned into one playbook:{" "}
+                <Link
+                  to="/blog/$slug"
+                  params={{ slug: "marketing-for-accounting-firms" }}
+                  className="font-semibold text-gold underline underline-offset-4 hover:text-foreground"
+                >
+                  marketing for accounting firms
+                </Link>
+                .
+              </p>
             </div>
             <Link to="/strategy" className="btn-gold mt-[30px]">
               Let’s work together
@@ -613,13 +625,6 @@ function Home() {
           </figure>
         </div>
       </section>
-      {/* Client Acquisition silo: the home page links to its hub article only */}
-      <RelatedArticles
-        title="New To Marketing Your Firm?"
-        intro="Start with our playbook on what actually brings in clients, from picking a niche to following up fast."
-        slugs={["marketing-for-accounting-firms"]}
-        showMoreLink={false}
-      />
     </main>
   );
 }

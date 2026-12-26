@@ -58,8 +58,7 @@ export function SiteFooter() {
             <p className="mt-5 max-w-sm leading-relaxed text-muted-foreground">
               Shorecrest Digital is a boutique growth agency for Enrolled Agents,
               tax firms, CPA firms and accounting firms across the United States and
-              Canada, helping firm owners grow their book of business through client
-              acquisition strategies.
+              Canada.
             </p>
           </div>
           <nav aria-label="Footer" className="contents">
